@@ -122,7 +122,6 @@ export function Accounting() {
   const { track, scene, current, go } = useStageScroll(stages.length);
   return (
     <section className="firm" id="agents" tabIndex={-1}>
-      <small>Shown here: an accounting firm</small>
       <h2>Agents do the chasing. Your team makes the calls.</h2>
       <p>
         This is how we would set it up. Each agent has one job, hands work on in
