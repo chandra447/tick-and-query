@@ -189,13 +189,22 @@ const ways = [
   },
 ];
 const firstJobs = [
-  ["Accounting", "Chase missing documents and sort what comes in."],
   [
-    "Construction",
-    "Compare supplier invoices with orders and flag differences.",
+    "Compare invoices with orders",
+    "For example, supplier invoices in construction, with differences flagged.",
   ],
-  ["Trades", "Draft follow-ups for quotes that haven’t had an answer."],
-  ["Wholesale", "Turn emailed orders into drafts for someone to check."],
+  [
+    "Chase missing documents",
+    "For example, at an accounting firm, then sort what comes in.",
+  ],
+  [
+    "Follow up quotes",
+    "For example, draft replies for a trade business when a quote gets no answer.",
+  ],
+  [
+    "Turn emailed orders into drafts",
+    "For example, at a wholesaler, for someone to check.",
+  ],
 ];
 export function Ways({ choices, mark }) {
   return (
@@ -218,13 +227,16 @@ export function Ways({ choices, mark }) {
       </div>
       <h3>A first job could be</h3>
       <dl className="firstJobs">
-        {firstJobs.map(([trade, job]) => (
-          <div key={trade}>
-            <dt>{trade}</dt>
-            <dd>{job}</dd>
+        {firstJobs.map(([job, example]) => (
+          <div key={job}>
+            <dt>{job}</dt>
+            <dd>{example}</dd>
           </div>
         ))}
       </dl>
+      <p className="otherJob">
+        Is a different job eating your time? <a href="#talk">Tell us about it</a>.
+      </p>
     </section>
   );
 }

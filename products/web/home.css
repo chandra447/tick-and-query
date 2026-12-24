@@ -472,6 +472,16 @@
   font-size: 17px;
   text-wrap: pretty;
 }
+.home .otherJob {
+  margin-top: 28px;
+  font-size: 18px;
+}
+.otherJob a {
+  color: var(--iris);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .home .system > p {
   max-width: 64ch;
 }
