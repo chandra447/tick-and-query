@@ -43,9 +43,9 @@
       h1 {
         position: absolute;
         left: 64px;
-        top: 168px;
+        top: 152px;
         margin: 0;
-        font-size: 92px;
+        font-size: 90px;
         line-height: 1;
         letter-spacing: -0.055em;
         font-weight: 640;
@@ -55,26 +55,53 @@
         left: 64px;
         bottom: 48px;
         margin: 0;
-        font-size: 29px;
+        font-size: 34px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
         color: #dcd3f5;
       }
-      .shapes {
+      .panel {
         position: absolute;
-        right: 40px;
-        top: 130px;
-        width: 500px;
+        right: 48px;
+        top: 186px;
+        width: 546px;
+        box-sizing: border-box;
+        padding: 26px;
+        display: grid;
+        gap: 14px;
+        border-radius: 26px;
+        background: #ffffff14;
+        box-shadow:
+          inset 0 0 0 1.5px #ffffff2e,
+          0 30px 60px #0d052666;
       }
-      span {
-        position: absolute;
-        right: 58px;
-        top: 482px;
-        padding: 11px 18px;
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 20px;
+        border-radius: 14px;
+        background: #ffffff17;
+        font-size: 31px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        white-space: nowrap;
+      }
+      .row svg {
+        flex: none;
+      }
+      .ask {
         background: #fff275;
         color: #191822;
-        border-radius: 5px;
-        font-weight: 680;
-        font-size: 25px;
-        transform: rotate(-2deg);
+        font-weight: 700;
+      }
+      .agent {
+        position: absolute;
+        right: 34px;
+        top: 34px;
+        width: 178px;
+        overflow: visible;
+        filter: drop-shadow(0 10px 18px #0d052688);
       }
     </style>
   </head>
@@ -89,33 +116,61 @@
       Tick and Query
     </div>
     <h1>Keep the<br />decisions.<br />Hand over<br />the rest.</h1>
-    <svg
-      class="shapes"
-      viewBox="0 0 620 470"
-      fill="none"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      stroke="url(#light)"
-    >
-      <linearGradient
-        id="light"
-        gradientUnits="userSpaceOnUse"
-        x1="60"
-        y1="40"
-        x2="520"
-        y2="430"
-      >
-        <stop stop-color="#b698ff" />
-        <stop offset="0.5" stop-color="#7a4bee" />
-        <stop offset="1" stop-color="#5529cc" />
+    <div class="panel">
+      <div class="row">
+        <svg
+          width="30"
+          height="30"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="#c9b5ff"
+          stroke-width="3.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M4 13l5 5L20 6" /></svg
+        >Reminder sent
+      </div>
+      <div class="row">
+        <svg
+          width="30"
+          height="30"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="#c9b5ff"
+          stroke-width="3.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M4 13l5 5L20 6" /></svg
+        >Bank statement filed
+      </div>
+      <div class="row ask">Amounts differ. Can you check?</div>
+    </div>
+    <!-- The "searching" eyes from mascot.jsx, held still. -->
+    <svg class="agent" viewBox="4 4 56 56">
+      <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#fff" />
+        <stop offset="0.5" stop-color="#d8cbff" />
+        <stop offset="1" stop-color="#9576e8" />
       </linearGradient>
-      <path d="M40 256L164 396L360 128" stroke-width="66" />
+      <circle cx="31.4" cy="31.4" r="14.5" fill="#150931" />
       <path
-        d="M456 152C452 36 588 36 582 152C578 226 512 218 512 300V358"
-        stroke-width="48"
+        fill="url(#body)"
+        d="M52.64464 39.36448A22.74 22.74 0 1 0 39.36448 52.64464L36.00288 43.70584A13.19 13.19 0 1 1 43.70584 36.00288Z"
+      />
+      <path
+        fill="#8a5cff"
+        d="M55.37464 42.09448A22.74 22.74 0 0 1 42.09448 55.37464L38.73288 46.43584A13.19 13.19 0 0 0 46.43584 38.73288Z"
+      />
+      <path
+        d="M26.4 27V35M36.4 27V35"
+        fill="none"
+        stroke="#fff275"
+        stroke-width="3.7"
+        stroke-linecap="round"
       />
     </svg>
-    <span>Amounts differ ?</span>
-    <p>AI agents for small businesses. Melbourne.</p>
+    <p>AI agents for small businesses</p>
   </body>
 </html>

@@ -273,6 +273,11 @@ assert.doesNotMatch(spoken, /\b(I|me|my|mine|myself|made-up)\b/i);
 const origin = new URL(
   process.env.SITE_URL || "https://tick-and-query.tickandquery.workers.dev",
 ).origin;
+// Apps cache the image by address, so a new image gets a new one.
+const cardVersion = createHash("sha256")
+  .update(readFileSync("public/share.jpg"))
+  .digest("hex")
+  .slice(0, 8);
 const shareCard = {
   name: "share-card",
   transformIndexHtml(page, { path }) {
@@ -293,7 +298,7 @@ const shareCard = {
       property("og:url", url),
       property("og:title", head.querySelector("title").textContent),
       property("og:description", description),
-      property("og:image", `${origin}/share.jpg`),
+      property("og:image", `${origin}/share.jpg?v=${cardVersion}`),
       property("og:image:type", "image/jpeg"),
       property("og:image:width", "1200"),
       property("og:image:height", "630"),
