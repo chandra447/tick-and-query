@@ -158,14 +158,14 @@ const signInBeats = [
   [2000, "Staff use their usual login", "waiting"],
   [1900, "Entra ID checks who it is", "focused"],
   [2200, "Their group sets what they see", "happy"],
-  [3200, "Sign-off stays with seniors", "happy"],
+  [3200, "Sign-off stays with managers", "happy"],
 ];
 function SignIn({ beat }) {
   return (
     <div className="signScene">
       <Agent mood={signInBeats[beat][2]} />
       <div className="card">
-        <b>{beat < 2 ? "Entra ID" : "Junior accountant"}</b>
+        <b>{beat < 2 ? "Entra ID" : "Team member"}</b>
         <m.span
           className="login"
           data-done={beat > 1 || undefined}
@@ -246,7 +246,7 @@ const scenes = {
     SignIn,
     signInBeats,
     3,
-    "A junior accountant signs in with Entra ID. They can open client files but cannot sign off a file.",
+    "A team member signs in with Entra ID. They can open client files but cannot sign off a file.",
   ],
   balance: [
     Balance,

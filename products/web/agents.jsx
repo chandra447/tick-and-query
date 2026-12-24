@@ -5,7 +5,7 @@ import { Choice } from "./enquiry.jsx";
 import { Mascot } from "./mascot.jsx";
 import { Scene } from "./scenes.jsx";
 
-// One scripted file moving through an accounting firm.
+// One scripted file moving through a business.
 // Each message: who, whether they are a person, what they say, and whether it is a question.
 const stages = [
   {
@@ -44,29 +44,29 @@ const stages = [
   {
     name: "Prepare",
     mood: "focused",
-    text: "Agents gather the documents and point out what to check. The aim is for a junior accountant to prepare more of the file before a senior reviews it.",
+    text: "Agents gather the documents and point out what to check. The aim is for a team member to prepare more of the file before a manager reviews it.",
     messages: [
-      ["Junior accountant", true, "Checked with the client. $408 is right."],
+      ["Team member", true, "Checked with the client. $408 is right."],
       [
         "Preparing agent",
         false,
         "File drafted. Two balances moved more than last quarter. Source documents linked. Can you explain them?",
         true,
       ],
-      ["Junior accountant", true, "Notes added to both. Ready for review."],
+      ["Team member", true, "Notes added to both. Ready for review."],
     ],
   },
   {
     name: "Sign off",
     mood: "happy",
-    text: "A senior reviews the file, changes what needs changing and signs it off. We leave this step to a person.",
+    text: "A manager reviews the file, changes what needs changing and signs it off. We leave this step to a person.",
     messages: [
       [
         "Preparing agent",
         false,
-        "File, notes and open questions are ready for a senior.",
+        "File, notes and open questions are ready for a manager.",
       ],
-      ["Senior accountant", true, "Changed one note. Signed off."],
+      ["Manager", true, "Changed one note. Signed off."],
       [
         "Activity log",
         false,
@@ -247,7 +247,7 @@ const chain = [
   "needed for the",
   ["Task", "Quarterly file"],
   "which follows the",
-  ["Rule", "A senior signs off"],
+  ["Rule", "A manager signs off"],
 ];
 const parts = [
   [
