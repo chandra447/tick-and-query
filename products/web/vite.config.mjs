@@ -268,8 +268,9 @@ for (const [from, to] of voice) {
   spoken = spoken.replaceAll(from, to);
 }
 assert.doesNotMatch(spoken, /\b(I|me|my|mine|myself|made-up)\b/i);
-// Preview cards need full addresses. Change this one line if the domain changes.
-const origin = "https://tickandquery.com";
+// Preview cards need full addresses that already work. Change this to
+// https://tickandquery.com when that domain is connected.
+const origin = "https://tick-and-query.tickandquery.workers.dev";
 const shareCard = {
   name: "share-card",
   transformIndexHtml(page, { path }) {
