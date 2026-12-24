@@ -285,12 +285,12 @@ function Home() {
             who. We start from the result you want, such as less retyping or
             quicker replies.
           </p>
-          <h3>He has done this at scale.</h3>
+          <h3>He has built AI agents before.</h3>
           <p>
-            Chandra has built AI agents and systems that real customers use at
-            scale, and is an expert in machine learning. He knows where these
-            projects usually go wrong, so we plan for it before we build: what
-            the agent can do alone, when it asks a person, and how we test it.
+            In his work for employers, Chandra has built AI agents and machine
+            learning models. That work is private, so it isn’t shown here.
+            Before we build, we agree with you what the agent can do alone, when
+            it asks a person, and how we test it.
           </p>
         </div>
       </section>

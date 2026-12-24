@@ -11,7 +11,7 @@ const stages = [
   {
     name: "Chase",
     mood: "searching",
-    text: "An agent tracks what each client still needs to send. The usual reminders go out on their own. Anything unusual comes to you.",
+    text: "An agent tracks what each client still needs to send. The usual reminders go out on their own, and it is designed to bring unusual cases to you.",
     messages: [
       [
         "Chasing agent",
