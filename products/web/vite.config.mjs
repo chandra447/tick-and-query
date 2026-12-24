@@ -268,9 +268,11 @@ for (const [from, to] of voice) {
   spoken = spoken.replaceAll(from, to);
 }
 assert.doesNotMatch(spoken, /\b(I|me|my|mine|myself|made-up)\b/i);
-// Preview cards need full addresses that already work. Change this to
-// https://tickandquery.com when that domain is connected.
-const origin = "https://tick-and-query.tickandquery.workers.dev";
+// Preview cards need full addresses that already work. SITE_URL is a GitHub
+// Actions variable; local builds use the address below.
+const origin = new URL(
+  process.env.SITE_URL || "https://tick-and-query.tickandquery.workers.dev",
+).origin;
 const shareCard = {
   name: "share-card",
   transformIndexHtml(page, { path }) {
