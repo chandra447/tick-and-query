@@ -9,7 +9,13 @@ npm run build
 npm run preview
 ```
 
-Deploy from `products/web` after a build:
+## Deploying
+
+Every pull request is built and checked. Every push to `main` is built, checked and deployed to Cloudflare by `.github/workflows/site.yml`.
+
+It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Without the token it builds but does not deploy.
+
+To deploy by hand from `products/web` after a build:
 
 ```sh
 npx wrangler@4.177.0 deploy
