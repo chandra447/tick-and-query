@@ -1,5 +1,3 @@
-# Cloudflare preview addresses stay out of search results. The real domain is unaffected.
-https://:project.pages.dev/*
-  X-Robots-Tag: noindex
-https://:version.:project.pages.dev/*
+# The Cloudflare test address stays out of search results. The real domain is unaffected.
+https://:worker.:account.workers.dev/*
   X-Robots-Tag: noindex

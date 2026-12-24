@@ -12,5 +12,5 @@ npm run preview
 Deploy from `products/web` after a build:
 
 ```sh
-npx wrangler@4.177.0 pages deploy dist --project-name tick-and-query --branch main
+npx wrangler@4.177.0 deploy
 ```
