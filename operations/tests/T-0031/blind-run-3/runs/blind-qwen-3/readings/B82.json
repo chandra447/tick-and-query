@@ -1,0 +1,281 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 128"
+  },
+  "account_number": {
+   "line": 13,
+   "state": "stated",
+   "value": "00004648"
+  },
+  "bsb": {
+   "line": 12,
+   "state": "stated",
+   "value": "000-122"
+  },
+  "due_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "Tue 15 Dec 2026"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$139.00"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "Tue 1 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "PC5155"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2403"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7004"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$1,390.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plinthworth Concrete Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$1,529.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$1,390.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "N25/20 premix concrete"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$278.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:50:22+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001559,
+  "name": "Qwen3.8 Flash",
+  "seconds": 24.56,
+  "tokens": {
+   "input": 3636,
+   "output": 2156,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0392,
+    0.0472,
+    0.9186,
+    0.037
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Plinthworth Concrete Pty Ltd   Terms: due   Tue 15 Dec 2026"
+  },
+  {
+   "box": [
+    0.0407,
+    0.0878,
+    0.9172,
+    0.0253
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": "ABN oo ooo o00 128   Doc. number   PC5155",
+   "text": "ABN oo 000 000 128   Doc. number   PC5155"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1211,
+    0.9186,
+    0.0289
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@plinthworth.example   Site job   J-2403"
+  },
+  {
+   "box": [
+    0.625,
+    0.1639,
+    0.3328,
+    0.023
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Customer PO   PO-7004"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1805,
+    0.1047,
+    0.0228
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "box": [
+    0.6249,
+    0.2009,
+    0.3329,
+    0.0212
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Tax date   Tue 1 Dec 2026"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2196,
+    0.2108,
+    0.0208
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0407,
+    0.2977,
+    0.9172,
+    0.0246
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Item   Quantity   UOM   Rate ex GST   Total ex GST"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3465,
+    0.9157,
+    0.0215
+   ],
+   "n": 9,
+   "page": 1,
+   "second_look": "N25/20 premix concrete   m3   $278.00   $1,390.00",
+   "text": "N25/20 premix concrete   5   m3   $278.00   $1,390.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4106,
+    0.9115,
+    0.0329
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Pay by direct credit   Ex GST   $1,390.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4497,
+    0.9142,
+    0.0287
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Plinthworth Concrete Pty Ltd   Add GST   $139.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4867,
+    0.913,
+    0.0343
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Branch (BSB): 000-122   Ine GST   $1,529.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5191,
+    0.1366,
+    0.0191
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Account no: 00004648"
+  },
+  {
+   "box": [
+    0.0436,
+    0.6612,
+    0.1366,
+    0.0205
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Delivery docket: DD25464"
+  },
+  {
+   "box": [
+    0.0451,
+    0.6879,
+    0.0872,
+    0.0168
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Terms: as agreed"
+  },
+  {
+   "box": [
+    0.8634,
+    0.9589,
+    0.1134,
+    0.0205
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

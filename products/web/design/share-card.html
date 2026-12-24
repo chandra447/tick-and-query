@@ -1,0 +1,121 @@
+<!doctype html>
+<!-- Source of public/share.jpg. Open with the site running and capture at 1200 x 630. -->
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @font-face {
+        font-family: DM;
+        src: url(/node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2);
+        font-weight: 100 1000;
+      }
+      @font-face {
+        font-family: Telugu;
+        src: url(/node_modules/@fontsource/noto-sans-telugu/files/noto-sans-telugu-latin-600-normal.woff2);
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+        position: relative;
+        overflow: hidden;
+        color: #fffcf5;
+        background: radial-gradient(
+          circle at 78% 48%,
+          #5a30b8,
+          #24134e 52%,
+          #150931
+        );
+        font-family: DM, sans-serif;
+      }
+      .brand {
+        position: absolute;
+        left: 64px;
+        top: 52px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font:
+          600 40px Telugu,
+          sans-serif;
+      }
+      h1 {
+        position: absolute;
+        left: 64px;
+        top: 168px;
+        margin: 0;
+        font-size: 92px;
+        line-height: 1;
+        letter-spacing: -0.055em;
+        font-weight: 640;
+      }
+      p {
+        position: absolute;
+        left: 64px;
+        bottom: 48px;
+        margin: 0;
+        font-size: 29px;
+        color: #dcd3f5;
+      }
+      .shapes {
+        position: absolute;
+        right: 40px;
+        top: 130px;
+        width: 500px;
+      }
+      span {
+        position: absolute;
+        right: 58px;
+        top: 482px;
+        padding: 11px 18px;
+        background: #fff275;
+        color: #191822;
+        border-radius: 5px;
+        font-weight: 680;
+        font-size: 25px;
+        transform: rotate(-2deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="brand">
+      <img
+        src="/@fs/BRAND/ring-mark-dark-approximate.svg"
+        width="66"
+        height="66"
+        alt=""
+      />
+      Tick and Query
+    </div>
+    <h1>Keep the<br />decisions.<br />Hand over<br />the rest.</h1>
+    <svg
+      class="shapes"
+      viewBox="0 0 620 470"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke="url(#light)"
+    >
+      <linearGradient
+        id="light"
+        gradientUnits="userSpaceOnUse"
+        x1="60"
+        y1="40"
+        x2="520"
+        y2="430"
+      >
+        <stop stop-color="#b698ff" />
+        <stop offset="0.5" stop-color="#7a4bee" />
+        <stop offset="1" stop-color="#5529cc" />
+      </linearGradient>
+      <path d="M40 256L164 396L360 128" stroke-width="66" />
+      <path
+        d="M456 152C452 36 588 36 582 152C578 226 512 218 512 300V358"
+        stroke-width="48"
+      />
+    </svg>
+    <span>Amounts differ ?</span>
+    <p>AI agents for small businesses. Melbourne.</p>
+  </body>
+</html>

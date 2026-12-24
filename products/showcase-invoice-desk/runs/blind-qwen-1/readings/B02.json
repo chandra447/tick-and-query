@@ -1,0 +1,279 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 15,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 14,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "14 January 2027"
+  },
+  "gst": {
+   "line": 10,
+   "state": "stated",
+   "value": "$79.20"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "15 December 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "V-2118"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2403"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7025"
+  },
+  "subtotal": {
+   "line": 9,
+   "state": "stated",
+   "value": "$792.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 11,
+   "state": "stated",
+   "value": "$871.20"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 8,
+    "state": "stated",
+    "value": "$792.00"
+   },
+   "description": {
+    "line": 8,
+    "state": "stated",
+    "value": "TPS cable 2.5mm T+E (100m roll)"
+   },
+   "quantity": {
+    "line": 8,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 8,
+    "state": "stated",
+    "value": "$132.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:19:48+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000984,
+  "name": "Qwen3.8 Flash",
+  "seconds": 13.81,
+  "tokens": {
+   "input": 3499,
+   "output": 977,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0575,
+    0.0363,
+    0.8871,
+    0.0278
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tax Invoice   Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.7248,
+    0.0669,
+    0.2177,
+    0.0145
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN: 00 000 000 135"
+  },
+  {
+   "box": [
+    0.6571,
+    0.0872,
+    0.2854,
+    0.0145
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1147,
+    0.308,
+    0.0161
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "To: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0697,
+    0.1654,
+    0.8091,
+    0.0134
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Reference   Dated   Due   Purchase order   Project / job"
+  },
+  {
+   "box": [
+    0.0698,
+    0.1918,
+    0.7598,
+    0.0146
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "V-2118   15 December 2026 14 January 2027 PO-7025   J-2403"
+  },
+  {
+   "box": [
+    0.0534,
+    0.2687,
+    0.8891,
+    0.0162
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Details   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3052,
+    0.885,
+    0.0165
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "TPS cable 2.5mm T+E (100m rol1)   6   rol1   $132.00   $792.00"
+  },
+  {
+   "box": [
+    0.5791,
+    0.3576,
+    0.3655,
+    0.0189
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Total ex GST   $792.00"
+  },
+  {
+   "box": [
+    0.5975,
+    0.3861,
+    0.3473,
+    0.0215
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "GST amount   $79.20"
+  },
+  {
+   "box": [
+    0.5647,
+    0.4167,
+    0.38,
+    0.0212
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Total inc GST   $871.20"
+  },
+  {
+   "box": [
+    0.076,
+    0.4941,
+    0.1602,
+    0.0131
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Direct deposit"
+  },
+  {
+   "box": [
+    0.076,
+    0.5218,
+    0.306,
+    0.0102
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.078,
+    0.5435,
+    0.2279,
+    0.0118
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "BSB number: 000-125"
+  },
+  {
+   "box": [
+    0.076,
+    0.5669,
+    0.2053,
+    0.0116
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Account: 00004785"
+  },
+  {
+   "box": [
+    0.4127,
+    0.9622,
+    0.1725,
+    0.0131
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

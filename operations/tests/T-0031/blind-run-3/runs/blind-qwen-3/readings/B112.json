@@ -1,0 +1,337 @@
+{
+ "fields": {
+  "abn": {
+   "line": 8,
+   "state": "stated",
+   "value": "00 000 000 107"
+  },
+  "account_number": {
+   "line": 20,
+   "state": "stated",
+   "value": "00004237"
+  },
+  "bsb": {
+   "line": 19,
+   "state": "stated",
+   "value": "000-113"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "18 December 2026"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "$163.90"
+  },
+  "invoice_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "4 December 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "QT-4148"
+  },
+  "job_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7011"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "$1,639.00"
+  },
+  "supplier_name": {
+   "line": 18,
+   "state": "stated",
+   "value": "Quollbrook Timber Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "$1,802.90"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "$1,639.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "Structural ply 2400x1200x17"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "22"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "$74.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:46:28+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00132,
+  "name": "Qwen3.8 Flash",
+  "seconds": 20.62,
+  "tokens": {
+   "input": 3642,
+   "output": 1646,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0267,
+    0.0362,
+    0.417,
+    0.0296
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Quollbrook   Tax Invoice"
+  },
+  {
+   "box": [
+    0.0267,
+    0.064,
+    0.0842,
+    0.0189
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Timber"
+  },
+  {
+   "box": [
+    0.0246,
+    0.0828,
+    0.499,
+    0.0305
+   ],
+   "n": 3,
+   "page": 1,
+   "second_look": "Pty   Sold to Example Builder Pty Ltd",
+   "text": "Pty   Soldto Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0267,
+    0.1163,
+    0.5852,
+    0.0247
+   ],
+   "n": 4,
+   "page": 1,
+   "second_look": "Ltd",
+   "text": "Ltd   J-2408"
+  },
+  {
+   "box": [
+    0.2916,
+    0.1265,
+    0.0637,
+    0.016
+   ],
+   "n": 5,
+   "page": 1,
+   "second_look": "Site job   J-2408",
+   "text": "Site job"
+  },
+  {
+   "box": [
+    0.2935,
+    0.1497,
+    0.3328,
+    0.0165
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Doc. number   QT-4148"
+  },
+  {
+   "box": [
+    0.2936,
+    0.1742,
+    0.3327,
+    0.0164
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Customer PO   PO-7011"
+  },
+  {
+   "box": [
+    0.0246,
+    0.1829,
+    0.1396,
+    0.0147
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "ABN 00 000 000 107"
+  },
+  {
+   "box": [
+    0.0246,
+    0.1991,
+    0.6674,
+    0.0174
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "accounts@quollbrook.example   Terms: due   18 December 2026"
+  },
+  {
+   "box": [
+    0.2956,
+    0.2224,
+    0.3882,
+    0.0163
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Tax date   4 December 2026"
+  },
+  {
+   "box": [
+    0.2854,
+    0.2904,
+    0.6735,
+    0.0179
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Item   Quantity UOM   Rate ex GST   Total ex GST"
+  },
+  {
+   "box": [
+    0.2895,
+    0.3223,
+    0.6716,
+    0.0207
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Structural ply 2400x1200x17   22 sheet   $74.50   $1,639.00"
+  },
+  {
+   "box": [
+    0.5603,
+    0.3687,
+    0.3968,
+    0.0199
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Ex GST   $1,639.00"
+  },
+  {
+   "box": [
+    0.5605,
+    0.3982,
+    0.3964,
+    0.0176
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Add GST   $163.90"
+  },
+  {
+   "box": [
+    0.5585,
+    0.4269,
+    0.3986,
+    0.0242
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Inc GST   $1,802.90"
+  },
+  {
+   "box": [
+    0.2977,
+    0.5727,
+    0.0862,
+    0.0087
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Trade account"
+  },
+  {
+   "box": [
+    0.0267,
+    0.6875,
+    0.0719,
+    0.0131
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Remit to"
+  },
+  {
+   "box": [
+    0.0267,
+    0.718,
+    0.1848,
+    0.0145
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Quollbrook Timber Pty Ltd"
+  },
+  {
+   "box": [
+    0.0267,
+    0.7412,
+    0.1663,
+    0.0147
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Branch (BSB): 000-113"
+  },
+  {
+   "box": [
+    0.0267,
+    0.7659,
+    0.1602,
+    0.0132
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Account no: 00004237"
+  },
+  {
+   "box": [
+    0.8439,
+    0.9724,
+    0.1232,
+    0.0147
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

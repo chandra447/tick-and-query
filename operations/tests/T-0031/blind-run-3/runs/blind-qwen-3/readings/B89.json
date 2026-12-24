@@ -1,0 +1,294 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 163"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00005333"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-137"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "26 / 10 / 2026"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "$23.76"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "19 / 10 / 2026"
+  },
+  "invoice_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PQ2889"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7009"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "$237.60"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plasterquoll Linings Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$261.36"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "$237.60"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Plasterboard 10mm 2400x1200"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "12"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "$19.80"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:53:05+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00124,
+  "name": "Qwen3.8 Flash",
+  "seconds": 19.15,
+  "tokens": {
+   "input": 3652,
+   "output": 1472,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0493,
+    0.0363,
+    0.6324,
+    0.0248
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd"
+  },
+  {
+   "box": [
+    0.0493,
+    0.0698,
+    0.5236,
+    0.0131
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": "ABN 00 000 000   163   accounts@plasterquoll.example",
+   "text": "ABN 00 000 000 163   accountseplasterquoll.example"
+  },
+  {
+   "box": [
+    0.0595,
+    0.1047,
+    0.8131,
+    0.0131
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "EFT: Plasterquoll Linings Pty Ltd   BSB code: 000-137   Account number: 00005333"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1541,
+    0.5339,
+    0.0177
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.0493,
+    0.1846,
+    0.4969,
+    0.0131
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2205,
+    0.6654,
+    0.011
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "our ref   Raised   Your PO",
+   "text": "Our ref   Raised   Your Po"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2427,
+    0.69,
+    0.0148
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "PQ2889   19 / 10 / 2026   PO-7009"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2759,
+    0.3737,
+    0.0119
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Please pay by   Your job"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2979,
+    0.3758,
+    0.0133
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "26 / 10 / 2026   J-2401"
+  },
+  {
+   "box": [
+    0.0575,
+    0.359,
+    0.8851,
+    0.0161
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Product   ety   Unit   Price (ex)   Value",
+   "text": "Product   Qty Unit   Price (ex)   Value"
+  },
+  {
+   "box": [
+    0.0595,
+    0.392,
+    0.8831,
+    0.0183
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Plasterboard 10mm 2400x1200   12   sheet   $19.80   $237.60",
+   "text": "Plasterboard 10mm 2400x1200   12 sheet   $19.80   $237.60"
+  },
+  {
+   "box": [
+    0.577,
+    0.4372,
+    0.3636,
+    0.018
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Net amount   $237.60"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4678,
+    0.3594,
+    0.015
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST   $23.76"
+  },
+  {
+   "box": [
+    0.577,
+    0.4956,
+    0.3634,
+    0.0189
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Gross amount   $261.36"
+  },
+  {
+   "box": [
+    0.0493,
+    0.7194,
+    0.154,
+    0.0118
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Sales rep: Priya"
+  },
+  {
+   "box": [
+    0.0493,
+    0.7382,
+    0.2793,
+    0.0106
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Deliver to: 14 Example Street"
+  },
+  {
+   "box": [
+    0.7947,
+    0.9738,
+    0.1725,
+    0.0116
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 156"
+  },
+  "account_number": {
+   "line": 13,
+   "state": "stated",
+   "value": "00005196"
+  },
+  "bsb": {
+   "line": 12,
+   "state": "stated",
+   "value": "000-134"
+  },
+  "due_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "Sat 16 Jan 2027"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$38.88"
+  },
+  "invoice_date": {
+   "line": 3,
+   "state": "stated",
+   "value": "Thu 17 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "TF-8441"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2403"
+  },
+  "po_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "PO-7038"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$432.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Tilefinch Tiles Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$470.88"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$432.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Porcelain floor tile 600x600 grey"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "9"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$48.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:55:04+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001049,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.52,
+  "tokens": {
+   "input": 3643,
+   "output": 1070,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0392,
+    0.0491,
+    0.9186,
+    0.0351
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd   Please pay by   Sat 16 Jan 2027"
+  },
+  {
+   "box": [
+    0.0407,
+    0.0882,
+    0.9173,
+    0.0235
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 156   Your PO   PO-7038"
+  },
+  {
+   "box": [
+    0.0407,
+    0.1232,
+    0.9172,
+    0.0267
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@tilefinch.example   Raised   Thu 17 Dec 2026"
+  },
+  {
+   "box": [
+    0.625,
+    0.1661,
+    0.3329,
+    0.021
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Our ref   TF-8441"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1828,
+    0.3052,
+    0.0205
+   ],
+   "n": 5,
+   "page": 1,
+   "second_look": "TAX INVOICE/STATEMENT OF SUPPLY",
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.6249,
+    0.2012,
+    0.3344,
+    0.0246
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Your job   J-2403"
+  },
+  {
+   "box": [
+    0.0391,
+    0.2168,
+    0.211,
+    0.0242
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2995,
+    0.9186,
+    0.0229
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Item   Quantit   UOM   Rate ex GST   Total ex GST",
+   "text": "Item   Quantity   UOM   Rate ex GST   Total ex GST"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3424,
+    0.9187,
+    0.0278
+   ],
+   "n": 9,
+   "page": 1,
+   "second_look": "Porcelain floor tile 600x600 grey   m2   $48.00   $432.00",
+   "text": "Porcelain floor tile 600x600 grey   9   m2   $48.00   $432.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4084,
+    0.9128,
+    0.0351
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Pay by direct credit   Net amount   $432.00"
+  },
+  {
+   "box": [
+    0.0422,
+    0.4476,
+    0.9157,
+    0.0308
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd   GST   $38.88"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4867,
+    0.9142,
+    0.0329
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "BSB code: 000-134   Gross amount   $470.88"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5191,
+    0.1628,
+    0.0191
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Account number: 00005196"
+  },
+  {
+   "box": [
+    0.0451,
+    0.6631,
+    0.1555,
+    0.0166
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Deliver to: 27 Madeup Avenue"
+  },
+  {
+   "box": [
+    0.0465,
+    0.6879,
+    0.1148,
+    0.0168
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Customer code: EXB70"
+  },
+  {
+   "box": [
+    0.8779,
+    0.9609,
+    0.0988,
+    0.0166
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

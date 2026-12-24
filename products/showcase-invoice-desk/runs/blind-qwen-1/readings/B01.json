@@ -1,0 +1,312 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 107"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004237"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-113"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "28-12-2026"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$45.86"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "14-12-2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "QT-1530"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7031"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$458.60"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Quollbrook Timber Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$504.46"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 8,
+    "state": "stated",
+    "value": "$223.20"
+   },
+   "description": {
+    "line": 8,
+    "state": "stated",
+    "value": "Treated pine decking 90x22x5400"
+   },
+   "quantity": {
+    "line": 8,
+    "state": "stated",
+    "value": "8"
+   },
+   "unit_price": {
+    "line": 8,
+    "state": "stated",
+    "value": "$27.90"
+   }
+  },
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$235.40"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "MGP10 pine framing 90x45x4800"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "11"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$21.40"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:19:31+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001257,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.57,
+  "tokens": {
+   "input": 3648,
+   "output": 1511,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0534,
+    0.0387,
+    0.7756,
+    0.0852
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tax Invoice   Quollbrook Timber Pty Ltd"
+  },
+  {
+   "box": [
+    0.6416,
+    0.067,
+    0.1889,
+    0.0262
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN: 00 000 000 107"
+  },
+  {
+   "box": [
+    0.584,
+    0.0849,
+    0.2503,
+    0.0331
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@quollbrook.example"
+  },
+  {
+   "box": [
+    0.064,
+    0.1507,
+    0.2695,
+    0.0366
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "To: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0834,
+    0.1652,
+    0.6815,
+    0.0637
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice Number   Invoice Date   Due Date   PO Number   Job Number"
+  },
+  {
+   "box": [
+    0.0863,
+    0.191,
+    0.6636,
+    0.066
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "QT-1530   14-12-2026   28-12-2026   PO-7031   J-2405"
+  },
+  {
+   "box": [
+    0.0845,
+    0.2565,
+    0.7728,
+    0.0691
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Description   Qty   Unit   Unit price   Amount"
+  },
+  {
+   "box": [
+    0.0891,
+    0.2907,
+    0.7708,
+    0.0724
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Treated pine decking 90x22x5400   8   each   $27.90   $223.20"
+  },
+  {
+   "box": [
+    0.0911,
+    0.3241,
+    0.7745,
+    0.0738
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "MGP10 pine framing 90x45x4800   11   each   $21.40   $235.40"
+  },
+  {
+   "box": [
+    0.5953,
+    0.375,
+    0.278,
+    0.0347
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Subtotal   $458.60"
+  },
+  {
+   "box": [
+    0.5881,
+    0.4026,
+    0.2891,
+    0.0354
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST (10%)   $45.86"
+  },
+  {
+   "box": [
+    0.6348,
+    0.4294,
+    0.2479,
+    0.0305
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Total   $504.46"
+  },
+  {
+   "box": [
+    0.1351,
+    0.5453,
+    0.1617,
+    0.0239
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Our bank account"
+  },
+  {
+   "box": [
+    0.1389,
+    0.5647,
+    0.2312,
+    0.0302
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Quollbrook Timber Pty Ltd"
+  },
+  {
+   "box": [
+    0.1409,
+    0.5937,
+    0.1295,
+    0.0232
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "BSB: 000-113"
+  },
+  {
+   "box": [
+    0.1445,
+    0.6047,
+    0.2544,
+    0.0325
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Account Number: 00004237"
+  },
+  {
+   "box": [
+    0.4845,
+    0.9251,
+    0.1519,
+    0.0231
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

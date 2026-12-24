@@ -1,0 +1,259 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 114"
+  },
+  "account_number": {
+   "line": 13,
+   "state": "stated",
+   "value": "00004374"
+  },
+  "bsb": {
+   "line": 12,
+   "state": "stated",
+   "value": "000-116"
+  },
+  "due_date": {
+   "line": 3,
+   "state": "stated",
+   "value": "Sun 3 Jan 2027"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$269.00"
+  },
+  "invoice_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "Sun 20 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "ZW-31773"
+  },
+  "job_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7032"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$2,690.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$2,959.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$2,690.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Hot water unit 315L electric"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "2"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$1,345.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:20:26+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001284,
+  "name": "Qwen3.8 Flash",
+  "seconds": 18.93,
+  "tokens": {
+   "input": 3623,
+   "output": 1575,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0333,
+    0.0471,
+    0.926,
+    0.0471
+   ],
+   "n": 1,
+   "page": 1,
+   "second_look": "Zedwater Plumbing Supplies Pty Ltd   RaisedR   Sun 20 Dec 2026",
+   "text": "Zedwater Plumbing Supplies Pty Ltd   Raised   Sun 20 Dec 2026"
+  },
+  {
+   "box": [
+    0.0392,
+    0.0875,
+    0.9217,
+    0.0256
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 114   Your job   J-2408"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1211,
+    0.9186,
+    0.0269
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@zedwater.example   Please pay by   Sun 3 Jan 2027"
+  },
+  {
+   "box": [
+    0.6263,
+    0.1655,
+    0.3317,
+    0.0202
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Our ref   ZW-31773"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1828,
+    0.2703,
+    0.0205
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.625,
+    0.2011,
+    0.3329,
+    0.0206
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Your PO   PO-7032"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2218,
+    0.1628,
+    0.0164
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0407,
+    0.2975,
+    0.9172,
+    0.0249
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Patouba   Qty   UoM   Price   Line amoun",
+   "text": "Particulars   Qty   UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3419,
+    0.9173,
+    0.0307
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Hot water unit 315L electric   2   each   $1,345.00   $2,690.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4085,
+    0.9143,
+    0.035
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Pay by direct credit   Net amount   $2,690.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4495,
+    0.9158,
+    0.029
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Zedwater Plumbing Supplies Pty Ltd   GST   $269.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4884,
+    0.9143,
+    0.0335
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "BSB code: 000-116   Gross amount   $2,959.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5191,
+    0.1308,
+    0.0191
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Account number: 00004374"
+  },
+  {
+   "box": [
+    0.8924,
+    0.9589,
+    0.0858,
+    0.0186
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

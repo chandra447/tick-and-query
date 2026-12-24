@@ -1,0 +1,290 @@
+{
+ "fields": {
+  "abn": {
+   "line": 3,
+   "state": "stated",
+   "value": "00 000 000 149"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00005059"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-131"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "12.1.2027"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "6.00"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "13.12.2026"
+  },
+  "invoice_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "SK-3206"
+  },
+  "job_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7027"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "60.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Skipperoo Waste Hire Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "66.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "60.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Extra hire day skip bin"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "15.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:15:08+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000975,
+  "name": "Qwen3.8 Flash",
+  "seconds": 13.25,
+  "tokens": {
+   "input": 3631,
+   "output": 915,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0554,
+    0.0363,
+    0.8891,
+    0.0233
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Example Builder Pty Ltd   Skipperoo Waste Hire Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.064,
+    0.8891,
+    0.0189
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Accounts payable   accounts@skipperoo.example"
+  },
+  {
+   "box": [
+    0.77,
+    0.0858,
+    0.1725,
+    0.0145
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "ABN 00 000 000 149"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1352,
+    0.2136,
+    0.0174
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1788,
+    0.6242,
+    0.0148
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Job code: J-2401   Invoice #: SK-3206"
+  },
+  {
+   "box": [
+    0.0575,
+    0.2064,
+    0.6366,
+    0.016
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Date of issue: 13.12.2026   Payable by: 12.1.2027"
+  },
+  {
+   "box": [
+    0.0554,
+    0.234,
+    0.1745,
+    0.0148
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Order ref: PO-7027"
+  },
+  {
+   "box": [
+    0.0636,
+    0.2932,
+    0.8707,
+    0.0149
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Particulars   Qty   UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0637,
+    0.3227,
+    0.8727,
+    0.0191
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Extra hire day skip bin   4   day   15.00   60.00"
+  },
+  {
+   "box": [
+    0.5441,
+    0.3692,
+    0.3925,
+    0.0194
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Goods total (ex GST)   60.00"
+  },
+  {
+   "box": [
+    0.5462,
+    0.3983,
+    0.3881,
+    0.0174
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST 10%   6.00"
+  },
+  {
+   "box": [
+    0.5462,
+    0.4271,
+    0.3901,
+    0.0221
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Balance due   66.00"
+  },
+  {
+   "box": [
+    0.0554,
+    0.8371,
+    0.3614,
+    0.0132
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Remittance slip: return with payment"
+  },
+  {
+   "box": [
+    0.0554,
+    0.8618,
+    0.8871,
+    0.0161
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Skipperoo Waste Hire Pty Ltd   Invoice #: SK-3206"
+  },
+  {
+   "box": [
+    0.0553,
+    0.8845,
+    0.1194,
+    0.016
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "BSB: 000-131"
+  },
+  {
+   "box": [
+    0.0575,
+    0.907,
+    0.1335,
+    0.0131
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Acc: 00005059"
+  },
+  {
+   "box": [
+    0.8049,
+    0.9724,
+    0.1622,
+    0.0147
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

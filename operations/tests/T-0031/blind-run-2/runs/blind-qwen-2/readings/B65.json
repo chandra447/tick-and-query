@@ -1,0 +1,274 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 114"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00004374"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-116"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "09/12/26"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "$59.10"
+  },
+  "invoice_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "02/12/26"
+  },
+  "invoice_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "ZW-31322"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PO-7002"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "$591.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$650.10"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "$591.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Copper pipe 20mm x 6m"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "$98.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:21:58+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001111,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.33,
+  "tokens": {
+   "input": 3615,
+   "output": 1211,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0493,
+    0.0363,
+    0.768,
+    0.0248
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  {
+   "box": [
+    0.0492,
+    0.0678,
+    0.4828,
+    0.0153
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": "ABN 00 000 000 114   accounts@zedwater.example",
+   "text": "ABN 00 000 000 114 accounts@zedwater.example"
+  },
+  {
+   "box": [
+    0.0616,
+    0.1059,
+    0.8152,
+    0.0135
+   ],
+   "n": 3,
+   "page": 1,
+   "second_look": "EFT: Zedwater Plumbing Supplies Pty Itd   BSB: 000-116 |A/c no.: 00004374",
+   "text": "EFT: Zedwater Plumbing Supplies Pty Ltd | BSB: 000-116   1 A/c no.: 00004374"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1553,
+    0.2053,
+    0.0165
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.0493,
+    0.1846,
+    0.4969,
+    0.0131
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2223,
+    0.6653,
+    0.0103
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Due on   NO.   Job no.",
+   "text": "Due on   No.   Job no."
+  },
+  {
+   "box": [
+    0.0595,
+    0.2427,
+    0.6776,
+    0.0145
+   ],
+   "n": 7,
+   "page": 1,
+   "second_look": "09/12/26   ZW-31322   5-2404",
+   "text": "09/12/26   ZW-31322   J-2404"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2759,
+    0.3901,
+    0.0106
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Date   P/O number"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2977,
+    0.3902,
+    0.0135
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "02/12/26   PO-7002"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3604,
+    0.885,
+    0.0147
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Particulars   ety   UoM   Price   Line amount",
+   "text": "Particulars   Qty UOM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3905,
+    0.8873,
+    0.0199
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Copper pipe 20mm x 6m   6   length   $98.50   $591.00",
+   "text": "Copper pipe 20mm x   6m   6 length   $98.50   $591.00"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4358,
+    0.3615,
+    0.0194
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Total before GST   $591.00"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4651,
+    0.3614,
+    0.0191
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Goods & services tax   $59.10"
+  },
+  {
+   "box": [
+    0.577,
+    0.4954,
+    0.3635,
+    0.0193
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "TOTAL PAYABLE   $650.10"
+  },
+  {
+   "box": [
+    0.7947,
+    0.9724,
+    0.1725,
+    0.0131
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

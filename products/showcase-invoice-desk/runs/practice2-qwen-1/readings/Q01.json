@@ -1,0 +1,334 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 156"
+  },
+  "account_number": {
+   "line": 18,
+   "state": "stated",
+   "value": "00005196"
+  },
+  "bsb": {
+   "line": 17,
+   "state": "stated",
+   "value": "000-134"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "30 Dec 2026"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "102.40"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "30 Nov 2026"
+  },
+  "invoice_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "TF-3301"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2406"
+  },
+  "po_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "PO-7008"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "1,024.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Tilefinch Tiles Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "$1,126.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "480.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Porcelain floor tile 600x600 grey"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "10"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "48.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "544.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "Wall tile 300x600 gloss white"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "16"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "34.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:05:31+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001514,
+  "name": "Qwen3.8 Flash",
+  "seconds": 22.95,
+  "tokens": {
+   "input": 3545,
+   "output": 2090,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0554,
+    0.0318,
+    0.3634,
+    0.0235
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1047,
+    0.8296,
+    0.0291
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 156   TAX INVOICE"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1279,
+    0.2628,
+    0.016
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@tilefinch.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1846,
+    0.4189,
+    0.016
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Bill to: Tallowgum Homes (made-up builder)"
+  },
+  {
+   "box": [
+    0.0534,
+    0.2294,
+    0.2649,
+    0.0177
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice number: TF-3301"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2571,
+    0.2731,
+    0.0177
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Invoice date: 30 Nov 2026"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2847,
+    0.2382,
+    0.0176
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Due date: 30 Dec 2026"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3124,
+    0.1417,
+    0.0161
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "PO: PO-7008"
+  },
+  {
+   "box": [
+    0.0533,
+    0.3399,
+    0.1336,
+    0.0165
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Job: J-2406"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3931,
+    0.8668,
+    0.0226
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Description   Qty   Unit price   Amount"
+  },
+  {
+   "box": [
+    0.0534,
+    0.4287,
+    0.8399,
+    0.0176
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Porcelain floor tile 600x600 grey   10   48.00   480.00"
+  },
+  {
+   "box": [
+    0.0534,
+    0.4608,
+    0.8379,
+    0.0218
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Wall tile 300x600 gloss white   16   34.00   544.00"
+  },
+  {
+   "box": [
+    0.6095,
+    0.5236,
+    0.3128,
+    0.0222
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Subtotal   1,024.00"
+  },
+  {
+   "box": [
+    0.6098,
+    0.5537,
+    0.2916,
+    0.0204
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST 10%   102.40"
+  },
+  {
+   "box": [
+    0.6097,
+    0.5839,
+    0.331,
+    0.0215
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Total   $1,126.40"
+  },
+  {
+   "box": [
+    0.0554,
+    0.6599,
+    0.2444,
+    0.0174
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Pay by bank transfer"
+  },
+  {
+   "box": [
+    0.0553,
+    0.6884,
+    0.1399,
+    0.0185
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "BSB: 000-134"
+  },
+  {
+   "box": [
+    0.0554,
+    0.7151,
+    0.2854,
+    0.0174
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Account number: 00005196"
+  },
+  {
+   "box": [
+    0.0554,
+    0.9491,
+    0.4209,
+    0.0132
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice for a demonstration. Not a real business."
+  }
+ ]
+}

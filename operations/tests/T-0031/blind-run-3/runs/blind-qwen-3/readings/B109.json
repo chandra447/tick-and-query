@@ -1,0 +1,325 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 156"
+  },
+  "account_number": {
+   "line": 15,
+   "state": "stated",
+   "value": "00005196"
+  },
+  "bsb": {
+   "line": 14,
+   "state": "stated",
+   "value": "000-134"
+  },
+  "due_date": {
+   "line": 2,
+   "state": "stated",
+   "value": "28 December 2026"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "$117.40"
+  },
+  "invoice_date": {
+   "line": 3,
+   "state": "stated",
+   "value": "14 December 2026"
+  },
+  "invoice_number": {
+   "line": 1,
+   "state": "stated",
+   "value": "TF-8681"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7028"
+  },
+  "subtotal": {
+   "line": 11,
+   "state": "stated",
+   "value": "$1,174.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Tilefinch Tiles Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$1,291.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$1,056.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Waterproofing membrane 15L"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$176.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "$118.00"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Tile adhesive 20kg"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "$29.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:45:30+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001127,
+  "name": "Qwen3.8 Flash",
+  "seconds": 16.14,
+  "tokens": {
+   "input": 3672,
+   "output": 1225,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0392,
+    0.0513,
+    0.9201,
+    0.0352
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd   Invoice #   TF-8681"
+  },
+  {
+   "box": [
+    0.0378,
+    0.0881,
+    0.9201,
+    0.0272
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 156   Payable by   28 December 2026"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1232,
+    0.9215,
+    0.0274
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@tilefinch.example   Date of issue   14 December 2026"
+  },
+  {
+   "box": [
+    0.6264,
+    0.1638,
+    0.333,
+    0.0234
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Order ref   PO-7028"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1847,
+    0.1192,
+    0.0208
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.6249,
+    0.2011,
+    0.3344,
+    0.0249
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Job code   J-2404"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2218,
+    0.2049,
+    0.0205
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0407,
+    0.2995,
+    0.9187,
+    0.0252
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Goods / services   Qty   U/M   Each   Ext. price"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3446,
+    0.9172,
+    0.0294
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Waterproofing membrane 15L   6   drum   $176.00   $1,056.00"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3819,
+    0.9186,
+    0.037
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Tile adhesive 20kg   bag   $29.50   $118.00",
+   "text": "Tile adhesive 20kg   4   bag   $29.50   $118.00"
+  },
+  {
+   "box": [
+    0.6512,
+    0.4471,
+    0.3113,
+    0.0412
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Goods total (ex GST)   $1,174.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4682,
+    0.141,
+    0.0227
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Pay by direct credit"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4963,
+    0.9144,
+    0.0295
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd   GST 10%   $117.40"
+  },
+  {
+   "box": [
+    0.045,
+    0.5333,
+    0.9129,
+    0.0359
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "BSB: 000-134   Balance due   $1,291.40"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5647,
+    0.0901,
+    0.0185
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Acc: 00005196"
+  },
+  {
+   "box": [
+    0.8605,
+    0.6242,
+    0.0683,
+    0.0575
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "filed"
+  },
+  {
+   "box": [
+    0.0451,
+    0.6631,
+    0.0959,
+    0.0166
+   ],
+   "n": 17,
+   "page": 1,
+   "second_look": "Terms: strictly net   TLLEK",
+   "text": "Terms: strictly net"
+  },
+  {
+   "box": [
+    0.8692,
+    0.9589,
+    0.1076,
+    0.0186
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

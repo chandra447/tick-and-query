@@ -1,0 +1,334 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 170"
+  },
+  "account_number": {
+   "line": 18,
+   "state": "stated",
+   "value": "00005470"
+  },
+  "bsb": {
+   "line": 16,
+   "state": "stated",
+   "value": "000-140"
+  },
+  "due_date": {
+   "line": 5,
+   "state": "stated",
+   "value": "21.12.26"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "$109.20"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "07.12.26"
+  },
+  "invoice_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "DP-3452"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7010"
+  },
+  "subtotal": {
+   "line": 11,
+   "state": "stated",
+   "value": "$1,092.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Dabchick Paints Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "$1,201.20"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$840.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Interior low sheen white 15L"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$168.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "$252.00"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Undercoat sealer 15L"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "2"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "$126.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:23:37+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001304,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.99,
+  "tokens": {
+   "input": 3549,
+   "output": 1641,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0575,
+    0.0305,
+    0.4394,
+    0.0248
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.064,
+    0.1992,
+    0.0116
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 170"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1147,
+    0.8892,
+    0.0265
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Inv#:   DP-3452"
+  },
+  {
+   "box": [
+    0.5872,
+    0.1391,
+    0.3574,
+    0.0194
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Date issued:   07.12.26"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1627,
+    0.8892,
+    0.022
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Bill to: Example Builder Pty Ltd   Pay by:   21.12.26"
+  },
+  {
+   "box": [
+    0.0554,
+    0.186,
+    0.8892,
+    0.0206
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "accounts@dabchick.example   Your order no.:   PO-7010"
+  },
+  {
+   "box": [
+    0.5851,
+    0.2133,
+    0.3595,
+    0.0195
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Job ref:   3-2405"
+  },
+  {
+   "box": [
+    0.0534,
+    0.2899,
+    0.8933,
+    0.0206
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Item   Quantity   UOM   Rate   Line total"
+  },
+  {
+   "box": [
+    0.0534,
+    0.3278,
+    0.8914,
+    0.0196
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Interior low sheen white 15L   5   drum   $168.00   $840.00"
+  },
+  {
+   "box": [
+    0.0554,
+    0.366,
+    0.8891,
+    0.018
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Undercoat sealer 15L   2   drum   $126.00   $252.00"
+  },
+  {
+   "box": [
+    0.5483,
+    0.42,
+    0.3963,
+    0.0205
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Sub-total ex GST   $1,092.00"
+  },
+  {
+   "box": [
+    0.6817,
+    0.4506,
+    0.2628,
+    0.0174
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "GST   $109.20"
+  },
+  {
+   "box": [
+    0.538,
+    0.4807,
+    0.4067,
+    0.0212
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Amount payable   $1,201.20"
+  },
+  {
+   "box": [
+    0.076,
+    0.5552,
+    0.154,
+    0.016
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Direct deposit"
+  },
+  {
+   "box": [
+    0.076,
+    0.5812,
+    0.1992,
+    0.0135
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.076,
+    0.6047,
+    0.1437,
+    0.0148
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "BSB: 000-140"
+  },
+  {
+   "box": [
+    0.6028,
+    0.5858,
+    0.2767,
+    0.0791
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "RECEIVED"
+  },
+  {
+   "box": [
+    0.076,
+    0.6276,
+    0.2053,
+    0.0148
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Acct No.: 00005470"
+  },
+  {
+   "box": [
+    0.4086,
+    0.9622,
+    0.1807,
+    0.016
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

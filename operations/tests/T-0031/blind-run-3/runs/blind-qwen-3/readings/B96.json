@@ -1,0 +1,293 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00004922"
+  },
+  "bsb": {
+   "line": 12,
+   "state": "stated",
+   "value": "000-128"
+  },
+  "due_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "Thu 7 Jan 2027"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$44.00"
+  },
+  "invoice_date": {
+   "line": 3,
+   "state": "stated",
+   "value": "Tue 8 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "GR03122"
+  },
+  "job_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "J-2406"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7016"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$440.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$484.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$440.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Roof insulation blanket R1.8"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$88.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:55:19+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001178,
+  "name": "Qwen3.8 Flash",
+  "seconds": 16.43,
+  "tokens": {
+   "input": 3631,
+   "output": 1348,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0378,
+    0.0491,
+    0.9216,
+    0.0392
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd   Please pay by   Thu 7 Jan 2027"
+  },
+  {
+   "box": [
+    0.0378,
+    0.0877,
+    0.923,
+    0.0273
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 142   Your job   J-2406"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1211,
+    0.9215,
+    0.0287
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@gablemoor.example   Raised   Tue 8 Dec 2026"
+  },
+  {
+   "box": [
+    0.625,
+    0.1621,
+    0.3344,
+    0.0232
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Your PO   PO-7016"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1786,
+    0.2733,
+    0.0268
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.625,
+    0.201,
+    0.3358,
+    0.023
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Our ref   GR03122"
+  },
+  {
+   "box": [
+    0.0363,
+    0.2155,
+    0.1672,
+    0.0268
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0363,
+    0.2993,
+    0.923,
+    0.023
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Hem   Quantity   UOM   Rate ex GST   Total ex GST",
+   "text": "Item   Quantity   UOM   Rate ex GST   Total ex GST"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3428,
+    0.9201,
+    0.025
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Roof insulation blanket R1.8   5   roll   $88.00   $440.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4101,
+    0.9157,
+    0.0358
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Pay by direct credit   Net amount   $440.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4516,
+    0.9157,
+    0.0268
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd   GST   $44.00"
+  },
+  {
+   "box": [
+    0.0435,
+    0.4821,
+    0.9145,
+    0.036
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "BSB code: 000-128",
+   "text": "BSB code: 000-128   $484.00"
+  },
+  {
+   "box": [
+    0.6541,
+    0.4949,
+    0.0887,
+    0.0209
+   ],
+   "n": 13,
+   "page": 1,
+   "second_look": "Gross amount   $484.00",
+   "text": "Gross amount"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5191,
+    0.1308,
+    0.0191
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Account number: 00004922"
+  },
+  {
+   "box": [
+    0.0451,
+    0.6631,
+    0.0567,
+    0.0146
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Sales rep: Jo"
+  },
+  {
+   "box": [
+    0.0465,
+    0.6897,
+    0.061,
+    0.0126
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Trade account"
+  },
+  {
+   "box": [
+    0.8924,
+    0.9589,
+    0.0858,
+    0.0205
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

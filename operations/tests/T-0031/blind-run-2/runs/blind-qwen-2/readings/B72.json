@@ -1,0 +1,292 @@
+{
+ "fields": {
+  "abn": {
+   "line": 3,
+   "state": "stated",
+   "value": "00 000 000 121"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004511"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-119"
+  },
+  "due_date": {
+   "line": 5,
+   "state": "stated",
+   "value": "13.12.2026"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "105.60"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "6.12.2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "IB/2661"
+  },
+  "job_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7023"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "1,056.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Ironbarkle Steel Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "1,161.60"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "1,056.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "SL82 reo mesh, sheet"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "11"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "96.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:24:04+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001436,
+  "name": "Qwen3.8 Flash",
+  "seconds": 22.46,
+  "tokens": {
+   "input": 3642,
+   "output": 1892,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.092,
+    0.0426,
+    0.8543,
+    0.0373
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Example Builder Pty Ltd   Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.0926,
+    0.0653,
+    0.8531,
+    0.035
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Accounts payable   accounts@ironbarkle.example"
+  },
+  {
+   "box": [
+    0.7781,
+    0.1008,
+    0.1661,
+    0.0189
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "ABN Oo 000 000 121"
+  },
+  {
+   "box": [
+    0.0885,
+    0.1352,
+    0.167,
+    0.0189
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "box": [
+    0.0885,
+    0.1771,
+    0.5674,
+    0.0265
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Terms: due: 13.12.2026   Site job: J-2404"
+  },
+  {
+   "box": [
+    0.0885,
+    0.2035,
+    0.6223,
+    0.0289
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Tax date: 6.12.2026   Doc. number: IB/2661"
+  },
+  {
+   "box": [
+    0.0839,
+    0.2288,
+    0.2027,
+    0.0214
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Customer PO: PO-7023"
+  },
+  {
+   "box": [
+    0.0946,
+    0.2892,
+    0.8331,
+    0.0324
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Particulars   Qty   UOM   Price   Line amount",
+   "text": "Particulars   Qty UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.088,
+    0.3203,
+    0.8356,
+    0.0344
+   ],
+   "n": 9,
+   "page": 1,
+   "second_look": "SL82 reo mesh, sheet   11   sheet   96.00   1,056.00",
+   "text": "SL82 reo mesh, sheet   11 sheet   96.00   1,056.00"
+  },
+  {
+   "box": [
+    0.5432,
+    0.3748,
+    0.3764,
+    0.0249
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Ex GST   1,056.00"
+  },
+  {
+   "box": [
+    0.5433,
+    0.4041,
+    0.3763,
+    0.0233
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Add GST   105.60"
+  },
+  {
+   "box": [
+    0.5433,
+    0.4317,
+    0.3764,
+    0.0264
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Inc GST   1,161.60"
+  },
+  {
+   "box": [
+    0.0598,
+    0.8195,
+    0.347,
+    0.0214
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Remittance slip: return with payment"
+  },
+  {
+   "box": [
+    0.0556,
+    0.8432,
+    0.8544,
+    0.0334
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd   Doc. number: IB/2661"
+  },
+  {
+   "box": [
+    0.0557,
+    0.8643,
+    0.1947,
+    0.0212
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Branch (BSB): 000-119"
+  },
+  {
+   "box": [
+    0.0577,
+    0.8872,
+    0.1883,
+    0.0181
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Account no: 00004511"
+  },
+  {
+   "box": [
+    0.7726,
+    0.968,
+    0.1549,
+    0.0174
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

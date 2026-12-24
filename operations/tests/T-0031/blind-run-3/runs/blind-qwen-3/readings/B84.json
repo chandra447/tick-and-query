@@ -1,0 +1,389 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 149"
+  },
+  "account_number": {
+   "line": 21,
+   "state": "stated",
+   "value": "00005059"
+  },
+  "bsb": {
+   "line": 20,
+   "state": "stated",
+   "value": "000-131"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "01-Jan-27"
+  },
+  "gst": {
+   "line": 16,
+   "state": "stated",
+   "value": "$324.50"
+  },
+  "invoice_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "18-Dec-26"
+  },
+  "invoice_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "SK-5468"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "PO-7037"
+  },
+  "subtotal": {
+   "line": 15,
+   "state": "stated",
+   "value": "$3,245.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Skipperoo Waste Hire Pty Ltd"
+  },
+  "total": {
+   "line": 17,
+   "state": "stated",
+   "value": "$3,569.50"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "$3,200.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Skip bin 9m3 clean fill"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "$640.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 14,
+    "state": "stated",
+    "value": "$45.00"
+   },
+   "description": {
+    "line": 13,
+    "state": "stated",
+    "value": "Extra hire day skip bin"
+   },
+   "quantity": {
+    "line": 14,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 14,
+    "state": "stated",
+    "value": "$15.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:51:26+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001046,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.28,
+  "tokens": {
+   "input": 3666,
+   "output": 1055,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.2608,
+    0.0435,
+    0.4784,
+    0.0235
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Skipperoo Waste Hire Pty Ltd"
+  },
+  {
+   "box": [
+    0.4004,
+    0.0727,
+    0.1992,
+    0.0161
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 149"
+  },
+  {
+   "box": [
+    0.3696,
+    0.0916,
+    0.2567,
+    0.0145
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@skipperoo.example"
+  },
+  {
+   "box": [
+    0.4086,
+    0.1234,
+    0.1828,
+    0.0221
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.2156,
+    0.1599,
+    0.2752,
+    0.016
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "For: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.2176,
+    0.1874,
+    0.5648,
+    0.0163
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Due on   01-Jan-27"
+  },
+  {
+   "box": [
+    0.2177,
+    0.2105,
+    0.5648,
+    0.0163
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "No.   SK-5468"
+  },
+  {
+   "box": [
+    0.2156,
+    0.2324,
+    0.5669,
+    0.0167
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "P/O number   PO-7037"
+  },
+  {
+   "box": [
+    0.2114,
+    0.2557,
+    0.5729,
+    0.0162
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Job no.   J-2408"
+  },
+  {
+   "box": [
+    0.2177,
+    0.2756,
+    0.5669,
+    0.0199
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Date   18-Dec-26"
+  },
+  {
+   "box": [
+    0.2156,
+    0.3169,
+    0.2628,
+    0.019
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Skip bin 9m3 clean fill"
+  },
+  {
+   "box": [
+    0.2361,
+    0.3371,
+    0.5483,
+    0.0236
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "5 each @ $640.00   $3,200.00"
+  },
+  {
+   "box": [
+    0.2177,
+    0.3676,
+    0.2587,
+    0.019
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Extra hire day skip bin"
+  },
+  {
+   "box": [
+    0.232,
+    0.3865,
+    0.5524,
+    0.0192
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "3 day @ $15.00   $45.00"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4312,
+    0.569,
+    0.0242
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Total before GST   $3,245.00"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4589,
+    0.569,
+    0.0227
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Goods & services tax   $324.50"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4882,
+    0.5688,
+    0.0263
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "TOTAL PAYABLE   $3,569.50"
+  },
+  {
+   "box": [
+    0.2156,
+    0.5451,
+    0.154,
+    0.0161
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Bank transfer"
+  },
+  {
+   "box": [
+    0.2156,
+    0.5653,
+    0.2813,
+    0.019
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Skipperoo Waste Hire Pty Ltd"
+  },
+  {
+   "box": [
+    0.2176,
+    0.5897,
+    0.1337,
+    0.0169
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "BSB: 000-131"
+  },
+  {
+   "box": [
+    0.2177,
+    0.6134,
+    0.1786,
+    0.0145
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "A/c no.: 00005059"
+  },
+  {
+   "box": [
+    0.2177,
+    0.8282,
+    0.1273,
+    0.0119
+   ],
+   "n": 22,
+   "page": 1,
+   "text": "Sales rep: Matt"
+  },
+  {
+   "box": [
+    0.2197,
+    0.8474,
+    0.2608,
+    0.0103
+   ],
+   "n": 23,
+   "page": 1,
+   "text": "Deliver to: 112 Invented Parade"
+  },
+  {
+   "box": [
+    0.7947,
+    0.9724,
+    0.1725,
+    0.0147
+   ],
+   "n": 24,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

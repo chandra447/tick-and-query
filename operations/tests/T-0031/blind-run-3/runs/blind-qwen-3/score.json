@@ -1,0 +1,88 @@
+{
+ "by_type": {
+  "bank_changed": {
+   "caught": 4,
+   "planted": 4
+  },
+  "duplicate": {
+   "caught": 4,
+   "planted": 4
+  },
+  "job": {
+   "caught": 4,
+   "planted": 4
+  },
+  "over_po": {
+   "caught": 4,
+   "planted": 4
+  },
+  "po": {
+   "caught": 4,
+   "planted": 4
+  },
+  "wrong_total": {
+   "caught": 4,
+   "planted": 4
+  }
+ },
+ "caught": 24,
+ "clean": 16,
+ "false_alarm_range": [
+  0.1102,
+  0.5866
+ ],
+ "false_alarms": [
+  {
+   "flags": [
+    "Supplier name was read as \"Ironbarkle Steel Pty Ltd\", but that is not in the text of the line shown."
+   ],
+   "invoice_id": "B118"
+  },
+  {
+   "flags": [
+    "Item 1 was not found on purchase order PO-7022."
+   ],
+   "invoice_id": "B81"
+  },
+  {
+   "flags": [
+    "Item 1 was not found on purchase order PO-7004."
+   ],
+   "invoice_id": "B82"
+  },
+  {
+   "flags": [
+    "Item 2 was not found on purchase order PO-7014."
+   ],
+   "invoice_id": "B83"
+  },
+  {
+   "flags": [
+    "Item 1 was not found on purchase order PO-7036."
+   ],
+   "invoice_id": "B85"
+  }
+ ],
+ "field_errors": [
+  {
+   "field": "invoice_date",
+   "invoice_id": "B88",
+   "outcome": "said_missing",
+   "printed": "Tue 1 Dec 2026",
+   "read": null
+  }
+ ],
+ "fields": {
+  "not_stated_right": 1,
+  "right": 686,
+  "said_missing": 1
+ },
+ "invoices": 40,
+ "key_sha256": "ba7d9a1a50a7b6e17de6e442a7891cc9ae50619eedf78e68633607a098e3a21a",
+ "miss_range": [
+  0.0,
+  0.1425
+ ],
+ "misses": [],
+ "planted": 24
+}

@@ -1,0 +1,391 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 23,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 22,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "31-Dec-26"
+  },
+  "gst": {
+   "line": 16,
+   "state": "stated",
+   "value": "$75.12"
+  },
+  "invoice_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "17-Dec-26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "V-3164"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2403"
+  },
+  "po_number": {
+   "line": 10,
+   "state": "stated",
+   "value": "PO-7025"
+  },
+  "subtotal": {
+   "line": 15,
+   "state": "stated",
+   "value": "$751.20"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 18,
+   "state": "stated",
+   "value": "$826.32"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "$528.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Cable TPS 2.5mm twin earth 100m"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "$132.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 14,
+    "state": "stated",
+    "value": "$223.20"
+   },
+   "description": {
+    "line": 13,
+    "state": "stated",
+    "value": "LED downlight 9W warm white"
+   },
+   "quantity": {
+    "line": 14,
+    "state": "stated",
+    "value": "12"
+   },
+   "unit_price": {
+    "line": 14,
+    "state": "stated",
+    "value": "$18.60"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:16:15+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001722,
+  "name": "Qwen3.8 Flash",
+  "seconds": 31.23,
+  "tokens": {
+   "input": 3754,
+   "output": 2465,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.3827,
+    0.0908,
+    0.2972,
+    0.0381
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.4689,
+    0.121,
+    0.1302,
+    0.0168
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 135"
+  },
+  {
+   "box": [
+    0.4457,
+    0.1351,
+    0.173,
+    0.0184
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.3402,
+    0.1541,
+    0.3744,
+    0.0341
+   ],
+   "n": 4,
+   "page": 1,
+   "second_look": "TAX INVOICE/ STATEMENT OF SUPPLY",
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.3051,
+    0.1783,
+    0.183,
+    0.0214
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "For: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.3041,
+    0.2035,
+    0.4425,
+    0.0305
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Our ref   V-3164"
+  },
+  {
+   "box": [
+    0.3033,
+    0.2219,
+    0.4433,
+    0.0281
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Your job   J-2403"
+  },
+  {
+   "box": [
+    0.3021,
+    0.2398,
+    0.4454,
+    0.0291
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Raised   17-Dec-26"
+  },
+  {
+   "box": [
+    0.2993,
+    0.2581,
+    0.4473,
+    0.0269
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Please pay by   31-Dec-26"
+  },
+  {
+   "box": [
+    0.3002,
+    0.2776,
+    0.4464,
+    0.0277
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Your PO   PO-7025"
+  },
+  {
+   "box": [
+    0.2937,
+    0.3086,
+    0.253,
+    0.0231
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Cable TPS 2.5mm twin earth 100m"
+  },
+  {
+   "box": [
+    0.3111,
+    0.3266,
+    0.4375,
+    0.0266
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "4 roll @S132.00   $528.00",
+   "text": "4 roll @ $132.00   $528.00"
+  },
+  {
+   "box": [
+    0.2937,
+    0.3515,
+    0.2293,
+    0.0195
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "LED downlight 9W warm white"
+  },
+  {
+   "box": [
+    0.3099,
+    0.3706,
+    0.4386,
+    0.0233
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "12 each @ $18.60   $223.20"
+  },
+  {
+   "box": [
+    0.2885,
+    0.4069,
+    0.4601,
+    0.0235
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Net amount   $751.20"
+  },
+  {
+   "box": [
+    0.6996,
+    0.4401,
+    0.0471,
+    0.0138
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "$75.12"
+  },
+  {
+   "box": [
+    0.2865,
+    0.4317,
+    0.0331,
+    0.0116
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "GST"
+  },
+  {
+   "box": [
+    0.6823,
+    0.4637,
+    0.0663,
+    0.016
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "$826.32"
+  },
+  {
+   "box": [
+    0.2865,
+    0.4576,
+    0.115,
+    0.0118
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Gross amount"
+  },
+  {
+   "box": [
+    0.2827,
+    0.5058,
+    0.0994,
+    0.0118
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Bank transfer"
+  },
+  {
+   "box": [
+    0.2802,
+    0.5236,
+    0.1959,
+    0.0181
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.2788,
+    0.5465,
+    0.1306,
+    0.0102
+   ],
+   "n": 22,
+   "page": 1,
+   "text": "BSB code: 000-125"
+  },
+  {
+   "box": [
+    0.2788,
+    0.5653,
+    0.1832,
+    0.0118
+   ],
+   "n": 23,
+   "page": 1,
+   "text": "Account number: 00004785"
+  },
+  {
+   "box": [
+    0.7895,
+    0.8939,
+    0.1111,
+    0.0116
+   ],
+   "n": 24,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 17,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 16,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "8 Jan 2027"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "79.00"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "9 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "V-2188"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2407"
+  },
+  "po_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "PO-7015"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "790.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$869.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "790.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Switchboard 24 pole flush"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "2"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "395.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T07:52:58+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000903,
+  "name": "Qwen3.8 Flash",
+  "seconds": 11.91,
+  "tokens": {
+   "input": 3470,
+   "output": 813,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0554,
+    0.0376,
+    0.4517,
+    0.0235
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1047,
+    0.803,
+    0.0269
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 135   TAX INVOICE"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1279,
+    0.2936,
+    0.016
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1846,
+    0.4066,
+    0.016
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Bill to: Tallowgum Homes (made-up builder)"
+  },
+  {
+   "box": [
+    0.0534,
+    0.2311,
+    0.2526,
+    0.0148
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice number: V-2188"
+  },
+  {
+   "box": [
+    0.0534,
+    0.2587,
+    0.2649,
+    0.0131
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Invoice date: 9 Dec 2026"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2863,
+    0.23,
+    0.0145
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Due date: 8 Jan 2027"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3124,
+    0.1458,
+    0.0161
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "PO: PO-7015"
+  },
+  {
+   "box": [
+    0.0554,
+    0.34,
+    0.1294,
+    0.0161
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Job: J-2407"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3922,
+    0.8585,
+    0.0221
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Description   Qty   Unit price   Amount"
+  },
+  {
+   "box": [
+    0.0554,
+    0.4272,
+    0.8357,
+    0.0163
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Switchboard 24 pole flush   2   395.00   790.00"
+  },
+  {
+   "box": [
+    0.6096,
+    0.4892,
+    0.294,
+    0.024
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Subtotal   790.00"
+  },
+  {
+   "box": [
+    0.6117,
+    0.5197,
+    0.2798,
+    0.0231
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST 10%   79.00"
+  },
+  {
+   "box": [
+    0.6099,
+    0.5491,
+    0.3061,
+    0.0224
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Total   $869.00"
+  },
+  {
+   "box": [
+    0.0554,
+    0.6276,
+    0.2279,
+    0.0165
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Pay by bank transfer"
+  },
+  {
+   "box": [
+    0.0554,
+    0.6541,
+    0.1458,
+    0.016
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "BSB: 000-125"
+  },
+  {
+   "box": [
+    0.0554,
+    0.6817,
+    0.2854,
+    0.016
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Account number: 00004785"
+  },
+  {
+   "box": [
+    0.0575,
+    0.9491,
+    0.4168,
+    0.0132
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Made-up invoice for a demonstration. Not a real business."
+  }
+ ]
+}

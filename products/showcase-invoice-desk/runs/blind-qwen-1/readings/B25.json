@@ -1,0 +1,312 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 121"
+  },
+  "account_number": {
+   "line": 18,
+   "state": "stated",
+   "value": "00007326"
+  },
+  "bsb": {
+   "line": 17,
+   "state": "stated",
+   "value": "000-911"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "29 Dec 2026"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "243.00"
+  },
+  "invoice_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "15 Dec 2026"
+  },
+  "invoice_number": {
+   "line": null,
+   "state": "not_stated",
+   "value": null
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2403"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7033"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "2,430.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Ironbarkle Steel Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "2,673.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "2,430.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Universal beam 200UB25 6m"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "486.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:26:31+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000883,
+  "name": "Qwen3.8 Flash",
+  "seconds": 11.48,
+  "tokens": {
+   "input": 3513,
+   "output": 757,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.3183,
+    0.0347,
+    0.3614,
+    0.0249
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.2875,
+    0.0669,
+    0.423,
+    0.0174
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 121 | accounts@ironbarkle.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1133,
+    0.7536,
+    0.022
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Project /job   J-2403"
+  },
+  {
+   "box": [
+    0.5236,
+    0.1365,
+    0.3019,
+    0.0176
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Purchase Order   PO-7033"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1494,
+    0.0905,
+    0.0137
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Customer:"
+  },
+  {
+   "box": [
+    0.5216,
+    0.1599,
+    0.2917,
+    0.0174
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Reference   IB/1791"
+  },
+  {
+   "box": [
+    0.0554,
+    0.17,
+    0.2053,
+    0.0147
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.5216,
+    0.1846,
+    0.3347,
+    0.016
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Dated   15 Dec 2026"
+  },
+  {
+   "box": [
+    0.5216,
+    0.2105,
+    0.3348,
+    0.015
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Due   29 Dec 2026"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2733,
+    0.8892,
+    0.0174
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Details   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3081,
+    0.8891,
+    0.0218
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Universal beam 200UB25 6m   5   each   486.00   2,430.00"
+  },
+  {
+   "box": [
+    0.6037,
+    0.3629,
+    0.3411,
+    0.0241
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Total ex GST   2,430.00"
+  },
+  {
+   "box": [
+    0.6078,
+    0.3938,
+    0.3368,
+    0.0191
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST amount   243.00"
+  },
+  {
+   "box": [
+    0.5934,
+    0.4226,
+    0.3513,
+    0.024
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Total inc GST   2,673.00"
+  },
+  {
+   "box": [
+    0.076,
+    0.5,
+    0.1684,
+    0.0131
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Our bank account"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5259,
+    0.1828,
+    0.0148
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.076,
+    0.5494,
+    0.2012,
+    0.0147
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "BSB number: 000-911"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5727,
+    0.1786,
+    0.0132
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Account: 00007326"
+  },
+  {
+   "box": [
+    0.423,
+    0.9622,
+    0.152,
+    0.0131
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

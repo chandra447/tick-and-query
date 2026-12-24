@@ -1,0 +1,271 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "6 November 2026"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "$7.44"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "23 October 2026"
+  },
+  "invoice_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "V2055"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PO-7005"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "$74.40"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$81.84"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "$74.40"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "LED downlight 9W warm white"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "$18.60"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:19:22+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001067,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.1,
+  "tokens": {
+   "input": 3597,
+   "output": 1122,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0452,
+    0.0347,
+    0.5277,
+    0.0294
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.0472,
+    0.0698,
+    0.4271,
+    0.0145
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 135 accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.0594,
+    0.103,
+    0.5485,
+    0.02
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "EFT: Voltwombat Electrical Pty Ltd | BSB: 000-125 | Acc: 00004785"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1524,
+    0.1786,
+    0.0194
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1829,
+    0.3676,
+    0.0165
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0575,
+    0.2178,
+    0.688,
+    0.0179
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Date of issue   Job code   Payable by"
+  },
+  {
+   "box": [
+    0.0575,
+    0.2412,
+    0.768,
+    0.0176
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "23 October 2026   J-2405   6 November 2026"
+  },
+  {
+   "box": [
+    0.0575,
+    0.273,
+    0.3739,
+    0.0166
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Order ref   Invoice#",
+   "text": "Orderref   Invoice #"
+  },
+  {
+   "box": [
+    0.0594,
+    0.2948,
+    0.3637,
+    0.0179
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "PO-7005   V2055"
+  },
+  {
+   "box": [
+    0.0553,
+    0.3586,
+    0.8914,
+    0.0184
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Particulars   Qty   UoM   Price   Line amount",
+   "text": "Particulars   Qty UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3893,
+    0.8892,
+    0.0207
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "LED downlight 9W warm white   4   each   $18.60   $74.40",
+   "text": "LED downlight 9W warm white   4 each   $18.60   $74.40"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4358,
+    0.3616,
+    0.0223
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Goods total (ex GST)   $74.40"
+  },
+  {
+   "box": [
+    0.577,
+    0.4636,
+    0.3635,
+    0.0249
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST 10%   $7.44"
+  },
+  {
+   "box": [
+    0.579,
+    0.4941,
+    0.3656,
+    0.025
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Balance due   $81.84"
+  },
+  {
+   "box": [
+    0.8214,
+    0.9724,
+    0.1458,
+    0.0131
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

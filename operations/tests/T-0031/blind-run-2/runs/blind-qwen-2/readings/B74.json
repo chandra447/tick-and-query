@@ -1,0 +1,293 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 163"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00005333"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-137"
+  },
+  "due_date": {
+   "line": 3,
+   "state": "stated",
+   "value": "21 / 12 / 2026"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "15.78"
+  },
+  "invoice_date": {
+   "line": 2,
+   "state": "stated",
+   "value": "14 / 12 / 2026"
+  },
+  "invoice_number": {
+   "line": 1,
+   "state": "stated",
+   "value": "PQ4036"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2406"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7029"
+  },
+  "subtotal": {
+   "line": 11,
+   "state": "stated",
+   "value": "157.80"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plasterquoll Linings Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "173.58"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "43.80"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Cornice cove 90mm 4.8m"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "14.60"
+   }
+  },
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "114.00"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Jointing compound (20 kg)"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "38.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:24:49+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001324,
+  "name": "Qwen3.8 Flash",
+  "seconds": 20.71,
+  "tokens": {
+   "input": 3652,
+   "output": 1652,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0392,
+    0.0491,
+    0.9215,
+    0.0351
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd   No.   PQ4036"
+  },
+  {
+   "box": [
+    0.0378,
+    0.0901,
+    0.9216,
+    0.0231
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 163   Date   14 / 12/2026"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1232,
+    0.9216,
+    0.0251
+   ],
+   "n": 3,
+   "page": 1,
+   "second_look": "accounts@plasterquoll.example   Due on   21 / 12 /2026",
+   "text": "accounts@plasterquoll.example   Due on   21 / 12/2026"
+  },
+  {
+   "box": [
+    0.625,
+    0.1622,
+    0.3329,
+    0.0228
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "P/O number   PO-7029"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1826,
+    0.0858,
+    0.025
+   ],
+   "n": 5,
+   "page": 1,
+   "second_look": "Invoice (tax)   pоб поmbс",
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.625,
+    0.2011,
+    0.3358,
+    0.0227
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Job no.   J-2406"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2196,
+    0.1642,
+    0.0208
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2976,
+    0.9201,
+    0.0248
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Ранни   UOM   Price   Lne amoun",
+   "text": "Particulars   Qty   UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3429,
+    0.9186,
+    0.0267
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Cornice cove 90mm 4.8m   3   length   14.60   43.80"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3877,
+    0.9201,
+    0.0254
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Jointing compound (20 kg)   3   bucket   38.00   114.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4529,
+    0.916,
+    0.0358
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Pay by direct credit   Total before GST   157.80"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4925,
+    0.9142,
+    0.0311
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd   Goods & services tax   15.78"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5339,
+    0.9143,
+    0.033
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-137   TOTAL PAYABLE   173.58"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5647,
+    0.0858,
+    0.0164
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "A/c no.: 00005333"
+  },
+  {
+   "box": [
+    0.8939,
+    0.9589,
+    0.0843,
+    0.0186
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

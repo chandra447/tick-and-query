@@ -1,0 +1,328 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "Mon 28 Dec 2026"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "66.00"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "Mon 21 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "V-3034"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PO-7009"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "660.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "726.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "660.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Cable TPS 2.5mm twin earth 100m"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "132.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:23:27+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001214,
+  "name": "Qwen3.8 Flash",
+  "seconds": 18.51,
+  "tokens": {
+   "input": 3691,
+   "output": 1405,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0452,
+    0.0347,
+    0.5277,
+    0.0278
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.0472,
+    0.0698,
+    0.4271,
+    0.0145
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": "ABN 00 000 000 135 accounts@voltwombat.example",
+   "text": "ABN 00 000 000 135accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.0595,
+    0.1047,
+    0.6879,
+    0.016
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "EFT: Voltwombat Electrical Pty Ltd | BSB code: 000-125 | Account number: 00004785"
+  },
+  {
+   "box": [
+    0.0452,
+    0.1524,
+    0.5359,
+    0.0194
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1829,
+    0.3676,
+    0.0176
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2208,
+    0.6654,
+    0.0148
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Please pay by   Raised   Your job",
+   "text": "Please payby   Raised   Your job"
+  },
+  {
+   "box": [
+    0.0595,
+    0.241,
+    0.6654,
+    0.0178
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Mon 28 Dec 2026   Mon 21 Dec 2026   J-2401"
+  },
+  {
+   "box": [
+    0.0595,
+    0.276,
+    0.3635,
+    0.0104
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Our ref   Your PO"
+  },
+  {
+   "box": [
+    0.0574,
+    0.2963,
+    0.3862,
+    0.015
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "V-3034   PO-7009"
+  },
+  {
+   "box": [
+    0.0595,
+    0.3588,
+    0.8871,
+    0.018
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Particulars   Qty   UoM   Price   Line amount",
+   "text": "Particulars   Qty UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3904,
+    0.8871,
+    0.0187
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Cable TPS 2.5mm twin earth 100m   5   roll   132.00   660.00",
+   "text": "Cable TPS 2.5mm twin earth 100m   5 roll   132.00   660.00"
+  },
+  {
+   "box": [
+    0.5769,
+    0.4371,
+    0.3657,
+    0.018
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Net amount   660.00"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4666,
+    0.3634,
+    0.0174
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST   66.00"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4939,
+    0.3636,
+    0.0254
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Gross amount   726.00"
+  },
+  {
+   "box": [
+    0.0575,
+    0.8953,
+    0.3162,
+    0.0102
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Risk passes on delivery; title passes on payment in full."
+  },
+  {
+   "box": [
+    0.0554,
+    0.9053,
+    0.3676,
+    0.0106
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Shortages or damage must be notified within five business days."
+  },
+  {
+   "box": [
+    0.0575,
+    0.9171,
+    0.2834,
+    0.0103
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Restocking charges may apply to retumed goods."
+  },
+  {
+   "box": [
+    0.0554,
+    0.9288,
+    0.2669,
+    0.0089
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Interest may be charged on overdue accounts."
+  },
+  {
+   "box": [
+    0.0554,
+    0.9388,
+    0.2094,
+    0.0106
+   ],
+   "n": 19,
+   "page": 1,
+   "second_look": "Thank you for your business. E&0E.",
+   "text": "Thank you for your business. E&OE."
+  },
+  {
+   "box": [
+    0.8214,
+    0.9724,
+    0.1458,
+    0.0131
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

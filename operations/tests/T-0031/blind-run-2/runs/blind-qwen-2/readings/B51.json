@@ -1,0 +1,320 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "Mon 14 Dec 2026"
+  },
+  "gst": {
+   "line": 17,
+   "state": "stated",
+   "value": "$197.50"
+  },
+  "invoice_date": {
+   "line": 11,
+   "state": "stated",
+   "value": "Mon 30 Nov 2026"
+  },
+  "invoice_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "V-2834"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 11,
+   "state": "stated",
+   "value": "PO-7015"
+  },
+  "subtotal": {
+   "line": 16,
+   "state": "stated",
+   "value": "$1,975.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 18,
+   "state": "stated",
+   "value": "$2,172.50"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 15,
+    "state": "stated",
+    "value": "$1,975.00"
+   },
+   "description": {
+    "line": 14,
+    "state": "stated",
+    "value": "Switchboard 24 pole flush"
+   },
+   "quantity": {
+    "line": 14,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 15,
+    "state": "stated",
+    "value": "$395.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:17:38+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001838,
+  "name": "Qwen3.8 Flash",
+  "seconds": 32.42,
+  "tokens": {
+   "input": 3630,
+   "output": 2753,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0683,
+    0.0348,
+    0.5591,
+    0.0366
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.0705,
+    0.0674,
+    0.4228,
+    0.025
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": ":ABN 00000000 135 accounts@voltwombat.example",
+   "text": "ABN oo 000 000 135: accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.0808,
+    0.1047,
+    0.6722,
+    0.0248
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "EFT: Voltwombat Electrical Pty Ltd | Branch (BSB): 000-125 | Account no: 00004785"
+  },
+  {
+   "box": [
+    0.0669,
+    0.1541,
+    0.1602,
+    0.0177
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "box": [
+    0.0669,
+    0.1846,
+    0.3671,
+    0.0174
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0791,
+    0.2209,
+    0.3935,
+    0.0145
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Terms: due",
+   "text": "Terms: due   Doc. number"
+  },
+  {
+   "box": [
+    0.6611,
+    0.2278,
+    0.0632,
+    0.0138
+   ],
+   "n": 7,
+   "page": 1,
+   "second_look": "Site job . (",
+   "text": "Site job"
+  },
+  {
+   "box": [
+    0.0771,
+    0.2412,
+    0.3627,
+    0.0225
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Mon 14 Dec 2026   V-2834"
+  },
+  {
+   "box": [
+    0.6592,
+    0.25,
+    0.071,
+    0.016
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "J-2404"
+  },
+  {
+   "box": [
+    0.0771,
+    0.2747,
+    0.3692,
+    0.0133
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Customer PO   Tax date:",
+   "text": "Customer PO   Tax date ."
+  },
+  {
+   "box": [
+    0.075,
+    0.2949,
+    0.4585,
+    0.0205
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "PO-7015   Mon 30 Nov 2026",
+   "text": "PO-7015   Mọn 30 Nov 2026"
+  },
+  {
+   "box": [
+    0.071,
+    0.359,
+    0.5538,
+    0.0206
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Particulars   Qty UoM"
+  },
+  {
+   "box": [
+    0.7363,
+    0.3676,
+    0.2069,
+    0.0119
+   ],
+   "n": 13,
+   "page": 1,
+   "second_look": "Price Line amount",
+   "text": "Price   Line amount."
+  },
+  {
+   "box": [
+    0.071,
+    0.391,
+    0.5441,
+    0.0176
+   ],
+   "n": 14,
+   "page": 1,
+   "second_look": "Switchboard 24 pole flush   each",
+   "text": "Switchboard 24 pole flush   5 each"
+  },
+  {
+   "box": [
+    0.7138,
+    0.3992,
+    0.2254,
+    0.0165
+   ],
+   "n": 15,
+   "page": 1,
+   "second_look": "5   $395.00   $1,975.00",
+   "text": "$395.00   $1,975.00"
+  },
+  {
+   "box": [
+    0.5781,
+    0.4432,
+    0.3512,
+    0.0197
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Ex GST   $1,975.00"
+  },
+  {
+   "box": [
+    0.5759,
+    0.4705,
+    0.3531,
+    0.0193
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Add GST   $197.50"
+  },
+  {
+   "box": [
+    0.5761,
+    0.4985,
+    0.3509,
+    0.0233
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Inc GST   $2,172.50"
+  },
+  {
+   "box": [
+    0.785,
+    0.9694,
+    0.1582,
+    0.0161
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

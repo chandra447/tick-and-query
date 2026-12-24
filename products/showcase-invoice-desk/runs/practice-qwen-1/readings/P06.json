@@ -1,0 +1,334 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 170"
+  },
+  "account_number": {
+   "line": 18,
+   "state": "stated",
+   "value": "00005470"
+  },
+  "bsb": {
+   "line": 17,
+   "state": "stated",
+   "value": "000-140"
+  },
+  "due_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "7/01/27"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "138.60"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "8/12/26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "DP-3260"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": null,
+   "state": "not_stated",
+   "value": null
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "1,386.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Dabchick Paints Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "$1,524.60"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "1,008.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Interior low sheen white 15L"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "168.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "378.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "Undercoat sealer 15L"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "126.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T07:52:45+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000948,
+  "name": "Qwen3.8 Flash",
+  "seconds": 12.46,
+  "tokens": {
+   "input": 3556,
+   "output": 882,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.126,
+    0.0657,
+    0.3986,
+    0.0342
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.1226,
+    0.1267,
+    0.2094,
+    0.019
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 170"
+  },
+  {
+   "box": [
+    0.6587,
+    0.1497,
+    0.1845,
+    0.0191
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.125,
+    0.1512,
+    0.2857,
+    0.0174
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "accounts@dabchick.example"
+  },
+  {
+   "box": [
+    0.1205,
+    0.1997,
+    0.4793,
+    0.0272
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Bill to: Tallowgum Homes (made-up builder)"
+  },
+  {
+   "box": [
+    0.1184,
+    0.2424,
+    0.1837,
+    0.0194
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Inv #: DP-3260"
+  },
+  {
+   "box": [
+    0.1165,
+    0.2676,
+    0.1737,
+    0.0185
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Date: 8/12/26"
+  },
+  {
+   "box": [
+    0.1165,
+    0.2933,
+    0.2551,
+    0.0201
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Payment due: 7/01/27"
+  },
+  {
+   "box": [
+    0.1151,
+    0.3182,
+    0.2063,
+    0.0176
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Site/Job: J-2405"
+  },
+  {
+   "box": [
+    0.113,
+    0.369,
+    0.7546,
+    0.0352
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Description   ety   Unit price Amount"
+  },
+  {
+   "box": [
+    0.1126,
+    0.398,
+    0.7644,
+    0.0366
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Interior low sheen white 15L   6   168.00   1,008.00"
+  },
+  {
+   "box": [
+    0.1087,
+    0.4296,
+    0.7466,
+    0.0358
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Undercoat sealer 15L   3   126.00   378.00"
+  },
+  {
+   "box": [
+    0.5972,
+    0.5029,
+    0.2917,
+    0.0218
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Subtotal   1,386.00"
+  },
+  {
+   "box": [
+    0.5952,
+    0.5302,
+    0.2699,
+    0.0221
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST 108   138.60"
+  },
+  {
+   "box": [
+    0.5933,
+    0.5567,
+    0.3036,
+    0.0233
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Total   $1,524.60"
+  },
+  {
+   "box": [
+    0.0992,
+    0.6134,
+    0.244,
+    0.0174
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Pay by bank transfer"
+  },
+  {
+   "box": [
+    0.0972,
+    0.6381,
+    0.1468,
+    0.0145
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "BSB: 000-140"
+  },
+  {
+   "box": [
+    0.0947,
+    0.6625,
+    0.2946,
+    0.0205
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Account number: 00005470"
+  },
+  {
+   "box": [
+    0.0848,
+    0.9001,
+    0.4891,
+    0.0245
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice for a demonstration. Not a real business."
+  }
+ ]
+}

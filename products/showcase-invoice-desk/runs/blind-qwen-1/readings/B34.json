@@ -1,0 +1,312 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 128"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004648"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-122"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "17/12/2026"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$322.80"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "03/12/2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PC1963"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7014"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$3,228.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plinthworth Concrete Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$3,550.80"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 8,
+    "state": "stated",
+    "value": "$2,508.00"
+   },
+   "description": {
+    "line": 8,
+    "state": "stated",
+    "value": "Concrete N32 20mm"
+   },
+   "quantity": {
+    "line": 8,
+    "state": "stated",
+    "value": "8"
+   },
+   "unit_price": {
+    "line": 8,
+    "state": "stated",
+    "value": "$301.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$720.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Pump hire boom 28m"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$240.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:28:34+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000978,
+  "name": "Qwen3.8 Flash",
+  "seconds": 12.1,
+  "tokens": {
+   "input": 3530,
+   "output": 954,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0512,
+    0.0363,
+    0.8933,
+    0.0309
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tax Invoice   Plinthworth Concrete Pty Ltd"
+  },
+  {
+   "box": [
+    0.7659,
+    0.064,
+    0.1807,
+    0.019
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN: 00 000 000 128"
+  },
+  {
+   "box": [
+    0.6879,
+    0.0843,
+    0.2587,
+    0.0174
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@plinthworth.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1163,
+    0.2444,
+    0.0161
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "To: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0678,
+    0.1626,
+    0.7864,
+    0.0179
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice Number   Invoice Date   Due Date   PO Number   Job Number"
+  },
+  {
+   "box": [
+    0.0718,
+    0.1885,
+    0.7476,
+    0.0195
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "PC1963   03/12/2026   17/12/2026   PO-7014   J-2401"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2671,
+    0.8913,
+    0.0192
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Description   Qty   Unit   Unit price   Amount"
+  },
+  {
+   "box": [
+    0.0534,
+    0.3036,
+    0.8933,
+    0.0222
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Concrete N32 20mm   8   m3   $301.00   $2,508.00"
+  },
+  {
+   "box": [
+    0.0534,
+    0.3398,
+    0.8953,
+    0.0195
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Pump hire boom 28m   3   hour   $240.00   $720.00"
+  },
+  {
+   "box": [
+    0.6447,
+    0.3934,
+    0.3021,
+    0.0256
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Subtotal   $3,228.00"
+  },
+  {
+   "box": [
+    0.6324,
+    0.4244,
+    0.3142,
+    0.0218
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST (10%)   $322.80"
+  },
+  {
+   "box": [
+    0.6756,
+    0.4543,
+    0.2692,
+    0.0259
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Total   $3,550.80"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5318,
+    0.191,
+    0.0165
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Please pay by EFT to"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5565,
+    0.2218,
+    0.0148
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Plinthworth Concrete Pty Ltd"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5782,
+    0.1211,
+    0.0177
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "BSB: 000-122"
+  },
+  {
+   "box": [
+    0.076,
+    0.6047,
+    0.2505,
+    0.0148
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Account Number: 00004648"
+  },
+  {
+   "box": [
+    0.423,
+    0.9635,
+    0.152,
+    0.0147
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

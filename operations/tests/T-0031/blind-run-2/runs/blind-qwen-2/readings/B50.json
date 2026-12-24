@@ -1,0 +1,270 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00004922"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-128"
+  },
+  "due_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "25/12/26"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "$37.80"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "11/12/26"
+  },
+  "invoice_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "GR01733"
+  },
+  "job_number": {
+   "line": 1,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "PO-7126"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$378.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "$415.80"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$378.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Gutter, quad 115 x 6.0m"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "7"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$54.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:17:20+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001226,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.59,
+  "tokens": {
+   "input": 3622,
+   "output": 1452,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0375,
+    0.0471,
+    0.9204,
+    0.0353
+   ],
+   "n": 1,
+   "page": 1,
+   "second_look": "Gablemoor Roofing Pty Itd   Job code   J-2405",
+   "text": "Gablemoor Roofing Pty Ltd   Job code   J-2405"
+  },
+  {
+   "box": [
+    0.0407,
+    0.0899,
+    0.9172,
+    0.0193
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 142   Invoice #   GR01733"
+  },
+  {
+   "box": [
+    0.0407,
+    0.1211,
+    0.9172,
+    0.0248
+   ],
+   "n": 3,
+   "page": 1,
+   "second_look": "accounts@gablemoor.example   order ref   PO-7126",
+   "text": "accounts@gablemoor.example   Order ref   PO-7126"
+  },
+  {
+   "box": [
+    0.6264,
+    0.1636,
+    0.3315,
+    0.0218
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Payable by   25/12/26"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1828,
+    0.1134,
+    0.0186
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.625,
+    0.2012,
+    0.3328,
+    0.0209
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Date of issue   11/12/26"
+  },
+  {
+   "box": [
+    0.0407,
+    0.2196,
+    0.2791,
+    0.0186
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0407,
+    0.2993,
+    0.9157,
+    0.0215
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Particulars   Qty   UOM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0422,
+    0.3468,
+    0.9143,
+    0.0209
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Gutter, quad 115 x 6.0m   7   length   $54.00   $378.00"
+  },
+  {
+   "box": [
+    0.6541,
+    0.4081,
+    0.3039,
+    0.0257
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Goods total (ex GST)   $378.00"
+  },
+  {
+   "box": [
+    0.0465,
+    0.4209,
+    0.1715,
+    0.0185
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Pay by direct credit"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4476,
+    0.9142,
+    0.0267
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd   GST 10%   $37.80"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4884,
+    0.9129,
+    0.0315
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-128   Balance due   $415.80"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5175,
+    0.1047,
+    0.0185
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Acc: 00004922"
+  },
+  {
+   "box": [
+    0.8561,
+    0.9609,
+    0.1206,
+    0.0166
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

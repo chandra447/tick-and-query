@@ -1,0 +1,347 @@
+{
+ "fields": {
+  "abn": {
+   "line": 8,
+   "state": "stated",
+   "value": "00 000 000 121"
+  },
+  "account_number": {
+   "line": 21,
+   "state": "stated",
+   "value": "00004511"
+  },
+  "bsb": {
+   "line": 20,
+   "state": "stated",
+   "value": "000-119"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "16 December 2026"
+  },
+  "gst": {
+   "line": 16,
+   "state": "stated",
+   "value": "$110.40"
+  },
+  "invoice_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "2 December 2026"
+  },
+  "invoice_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "IB/2226"
+  },
+  "job_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "J-2460"
+  },
+  "po_number": {
+   "line": 11,
+   "state": "stated",
+   "value": "PO-7003"
+  },
+  "subtotal": {
+   "line": 15,
+   "state": "stated",
+   "value": "$1,104.00"
+  },
+  "supplier_name": {
+   "line": 19,
+   "state": "stated",
+   "value": "Ironbarkle Steel Pty Ltd"
+  },
+  "total": {
+   "line": 17,
+   "state": "stated",
+   "value": "$1,214.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 14,
+    "state": "stated",
+    "value": "$1,104.00"
+   },
+   "description": {
+    "line": 14,
+    "state": "stated",
+    "value": "Steel post 89x89x5 SHS 3m"
+   },
+   "quantity": {
+    "line": 14,
+    "state": "stated",
+    "value": "8"
+   },
+   "unit_price": {
+    "line": 14,
+    "state": "stated",
+    "value": "$138.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:15:38+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001934,
+  "name": "Qwen3.8 Flash",
+  "seconds": 36.78,
+  "tokens": {
+   "input": 3654,
+   "output": 2948,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0263,
+    0.0459,
+    0.4697,
+    0.0241
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Ironbarkle   TAX INVOICE"
+  },
+  {
+   "box": [
+    0.0285,
+    0.0727,
+    0.0732,
+    0.0189
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Steel"
+  },
+  {
+   "box": [
+    0.2927,
+    0.0887,
+    0.2724,
+    0.0174
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "Sold to Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0285,
+    0.0988,
+    0.0488,
+    0.0218
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Pty"
+  },
+  {
+   "box": [
+    0.0305,
+    0.125,
+    0.5834,
+    0.0192
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Ltd   Job code   J-2460"
+  },
+  {
+   "box": [
+    0.2945,
+    0.1524,
+    0.419,
+    0.0214
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Payable by   16 December 2026"
+  },
+  {
+   "box": [
+    0.2924,
+    0.1788,
+    0.3275,
+    0.0169
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice #   IB/2226"
+  },
+  {
+   "box": [
+    0.0325,
+    0.1918,
+    0.1606,
+    0.0118
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "ABN 00 000 000 121"
+  },
+  {
+   "box": [
+    0.2967,
+    0.2018,
+    0.4065,
+    0.0148
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Date of issue   2 December 2026"
+  },
+  {
+   "box": [
+    0.0305,
+    0.2108,
+    0.2093,
+    0.0116
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "accounts@ironbarkle.example"
+  },
+  {
+   "box": [
+    0.2947,
+    0.2267,
+    0.3374,
+    0.0161
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Order ref   PO-7003"
+  },
+  {
+   "box": [
+    0.628,
+    0.2922,
+    0.3192,
+    0.0161
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Qty UoM   Price Line amount"
+  },
+  {
+   "box": [
+    0.2927,
+    0.298,
+    0.0874,
+    0.0102
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Particulars"
+  },
+  {
+   "box": [
+    0.2903,
+    0.3223,
+    0.6549,
+    0.0231
+   ],
+   "n": 14,
+   "page": 1,
+   "second_look": "Steel post 89x89x5 SHS 3m   8   each   $138.00   $1,104.00",
+   "text": "Steel post 89x89x5 SHS 3m   8 each   $138.00   $1,104.00"
+  },
+  {
+   "box": [
+    0.5589,
+    0.3689,
+    0.3863,
+    0.0177
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Goods total (ex GST)   $1,104.00"
+  },
+  {
+   "box": [
+    0.5589,
+    0.3962,
+    0.3865,
+    0.0182
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "GST 10%   $110.40"
+  },
+  {
+   "box": [
+    0.561,
+    0.424,
+    0.3863,
+    0.0212
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Balance due   $1,214.40"
+  },
+  {
+   "box": [
+    0.0427,
+    0.6888,
+    0.0874,
+    0.0147
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Remit to"
+  },
+  {
+   "box": [
+    0.0407,
+    0.718,
+    0.1992,
+    0.0145
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.0427,
+    0.7427,
+    0.1199,
+    0.0145
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "BSB: 000-119"
+  },
+  {
+   "box": [
+    0.0427,
+    0.7659,
+    0.126,
+    0.0147
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Аcс: 00004511"
+  },
+  {
+   "box": [
+    0.8232,
+    0.9622,
+    0.1402,
+    0.016
+   ],
+   "n": 22,
+   "page": 1,
+   "second_look": "Made-up invoice.",
+   "text": "Made-up invoice"
+  }
+ ]
+}

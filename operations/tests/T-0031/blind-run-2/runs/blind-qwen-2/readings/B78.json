@@ -1,0 +1,291 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 156"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00005196"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-134"
+  },
+  "due_date": {
+   "line": 2,
+   "state": "stated",
+   "value": "Fri 1 Jan 2027"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "86.40"
+  },
+  "invoice_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "Wed 2 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "TF-6648"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2403"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7038"
+  },
+  "subtotal": {
+   "line": 11,
+   "state": "stated",
+   "value": "864.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Tilefinch Tiles Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "950.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "528.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Waterproofing membrane 15L"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "176.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "336.00"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Porcelain floor tile 600x600 grey"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "7"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "48.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:26:02+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001209,
+  "name": "Qwen3.8 Flash",
+  "seconds": 16.74,
+  "tokens": {
+   "input": 3652,
+   "output": 1407,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0392,
+    0.0491,
+    0.9186,
+    0.0392
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd   Date   Wed 2 Dec 2026"
+  },
+  {
+   "box": [
+    0.0392,
+    0.0945,
+    0.9186,
+    0.0205
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 156   Due on   Fri 1 Jan 2027"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1232,
+    0.9186,
+    0.0291
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@tilefinch.example   Job no.   J-2403"
+  },
+  {
+   "box": [
+    0.6265,
+    0.1684,
+    0.3314,
+    0.0185
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "No.   TF-6648"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1828,
+    0.1279,
+    0.0269
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.6265,
+    0.203,
+    0.3314,
+    0.0212
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "P/O number   PO-7038"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2218,
+    0.2369,
+    0.0205
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2998,
+    0.9186,
+    0.0257
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Particulars   Qty   UoM   Price   Line amount",
+   "text": "Particulars   Qty UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3467,
+    0.9172,
+    0.0252
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Waterproofing membrane 15L   3   drum   176.00   528.00"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3893,
+    0.9174,
+    0.0284
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Porcelain floor tile 600x600 grey   7   m2   48.00   336.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4559,
+    0.9142,
+    0.035
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Pay by direct credit   Total before GST   864.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4969,
+    0.9142,
+    0.0289
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd   Goods & services tax   86.40"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5339,
+    0.9128,
+    0.037
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-134   TOTAL PAYABLE   950.40"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5647,
+    0.1265,
+    0.0205
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "A/c no.: 00005196"
+  },
+  {
+   "box": [
+    0.8561,
+    0.9589,
+    0.1206,
+    0.0205
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

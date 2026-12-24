@@ -1,0 +1,338 @@
+{
+ "fields": {
+  "abn": {
+   "line": 8,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 20,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 19,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "21-Dec-26"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "18.60"
+  },
+  "invoice_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "07-Dec-26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "V-4967"
+  },
+  "job_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7350"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "186.00"
+  },
+  "supplier_name": {
+   "line": 18,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "204.60"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "186.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "LED downlight 9W warm white"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "10"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "18.60"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:49:21+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00114,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.55,
+  "tokens": {
+   "input": 3632,
+   "output": 1266,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0267,
+    0.0392,
+    0.4868,
+    0.0314
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat   Invoice (tax)"
+  },
+  {
+   "box": [
+    0.0286,
+    0.0649,
+    0.1399,
+    0.0199
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Electrical"
+  },
+  {
+   "box": [
+    0.0287,
+    0.0841,
+    0.5441,
+    0.0293
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "Pty   Sold to Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0287,
+    0.1177,
+    0.5936,
+    0.025
+   ],
+   "n": 4,
+   "page": 1,
+   "second_look": "Ltd",
+   "text": "Ltd   J-2401"
+  },
+  {
+   "box": [
+    0.2957,
+    0.1294,
+    0.0719,
+    0.0131
+   ],
+   "n": 5,
+   "page": 1,
+   "second_look": "Job no.   J-2401",
+   "text": "Job no."
+  },
+  {
+   "box": [
+    0.2977,
+    0.1511,
+    0.3307,
+    0.0161
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "No.   V-4967"
+  },
+  {
+   "box": [
+    0.2957,
+    0.1759,
+    0.3429,
+    0.016
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "P/O number   PO-7350"
+  },
+  {
+   "box": [
+    0.0267,
+    0.1859,
+    0.1643,
+    0.0118
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "ABN 00 000 000 135"
+  },
+  {
+   "box": [
+    0.0267,
+    0.2001,
+    0.6264,
+    0.0165
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "accounts@voltwombat.example   Due on   21-Dec-26"
+  },
+  {
+   "box": [
+    0.2955,
+    0.2264,
+    0.3555,
+    0.0138
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Date   07-Dec-26"
+  },
+  {
+   "box": [
+    0.2895,
+    0.2904,
+    0.6737,
+    0.0193
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Product   Qty Unit   Price (ex)   Value"
+  },
+  {
+   "box": [
+    0.2895,
+    0.3224,
+    0.6716,
+    0.0209
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "LED downlight 9W warm white   10   each   18.60   186.00",
+   "text": "LED downlight 9W warm white   10 each   18.60   186.00"
+  },
+  {
+   "box": [
+    0.5606,
+    0.3704,
+    0.3964,
+    0.0193
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Total before GST   186.00"
+  },
+  {
+   "box": [
+    0.5626,
+    0.3983,
+    0.3963,
+    0.0203
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Goods & services tax   18.60"
+  },
+  {
+   "box": [
+    0.5606,
+    0.4271,
+    0.3964,
+    0.0251
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "TOTAL PAYABLE   204.60"
+  },
+  {
+   "box": [
+    0.2977,
+    0.5727,
+    0.1129,
+    0.0116
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Sales rep: Kylie"
+  },
+  {
+   "box": [
+    0.0266,
+    0.6873,
+    0.0966,
+    0.0149
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Remit to"
+  },
+  {
+   "box": [
+    0.0267,
+    0.718,
+    0.2136,
+    0.0116
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.0265,
+    0.7421,
+    0.1194,
+    0.0159
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "BSB: 000-125"
+  },
+  {
+   "box": [
+    0.0267,
+    0.7659,
+    0.1602,
+    0.0147
+   ],
+   "n": 20,
+   "page": 1,
+   "second_look": "A/c no.: 00004785",
+   "text": "А/c no.: 00004785"
+  },
+  {
+   "box": [
+    0.8111,
+    0.9709,
+    0.1561,
+    0.0161
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

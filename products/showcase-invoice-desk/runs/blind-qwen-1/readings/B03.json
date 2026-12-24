@@ -1,0 +1,345 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 170"
+  },
+  "account_number": {
+   "line": 19,
+   "state": "stated",
+   "value": "00005470"
+  },
+  "bsb": {
+   "line": 18,
+   "state": "stated",
+   "value": "000-140"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "16 Jan 2027"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "$182.70"
+  },
+  "invoice_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "17 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "DP-3388"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7040"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "$1,827.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Dabchick Paints Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "$1,999.70"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "$1,323.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Exterior acrylic grey 15L"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "7"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "$189.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "$504.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "Undercoat sealer 15L"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "$126.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:20:02+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001164,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.58,
+  "tokens": {
+   "input": 3542,
+   "output": 1346,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.3224,
+    0.0363,
+    0.3552,
+    0.0248
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.2875,
+    0.0669,
+    0.423,
+    0.0161
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 170 |accounts@dabchick.example"
+  },
+  {
+   "box": [
+    0.0534,
+    0.113,
+    0.7518,
+    0.0223
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Project / job   J-2401"
+  },
+  {
+   "box": [
+    0.5216,
+    0.1365,
+    0.2978,
+    0.0178
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Purchase Order   PO-7040"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1496,
+    0.0863,
+    0.0133
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Customer:"
+  },
+  {
+   "box": [
+    0.5214,
+    0.1593,
+    0.2959,
+    0.02
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Reference   DP-3388"
+  },
+  {
+   "box": [
+    0.0554,
+    0.17,
+    0.2094,
+    0.016
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.5216,
+    0.186,
+    0.3287,
+    0.0164
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Dated   17 Dec 2026"
+  },
+  {
+   "box": [
+    0.5216,
+    0.2091,
+    0.3286,
+    0.0176
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Due   16 Jan 2027"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2733,
+    0.8891,
+    0.0174
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Details   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3094,
+    0.8892,
+    0.0192
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Exterior acrylic grey 15L   7   drum   $189.00   $1,323.00"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3458,
+    0.8891,
+    0.0191
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Undercoat sealer 15L   4   drum   $126.00   $504.00"
+  },
+  {
+   "box": [
+    0.6056,
+    0.3994,
+    0.3391,
+    0.0254
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Total ex GST   $1,827.00"
+  },
+  {
+   "box": [
+    0.6078,
+    0.4293,
+    0.3373,
+    0.0251
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST amount   $182.70"
+  },
+  {
+   "box": [
+    0.5975,
+    0.4578,
+    0.3471,
+    0.0263
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Total inc GST   $1,999.70"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5376,
+    0.191,
+    0.0161
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Please pay by EFT to"
+  },
+  {
+   "box": [
+    0.0736,
+    0.5613,
+    0.1814,
+    0.0178
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5871,
+    0.1971,
+    0.0161
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "BSB number: 000-140"
+  },
+  {
+   "box": [
+    0.0739,
+    0.6105,
+    0.1745,
+    0.0148
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Account: 00005470"
+  },
+  {
+   "box": [
+    0.4209,
+    0.9622,
+    0.152,
+    0.016
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

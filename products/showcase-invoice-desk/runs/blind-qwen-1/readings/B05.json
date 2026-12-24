@@ -1,0 +1,312 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 121"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004511"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-119"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "23/12/2026"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$199.35"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "09/12/2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "IB/1902"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7023"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$1,993.50"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Ironbarkle Steel Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$2,192.85"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 8,
+    "state": "stated",
+    "value": "$1,728.00"
+   },
+   "description": {
+    "line": 8,
+    "state": "stated",
+    "value": "Reinforcing mesh SL82 sheet"
+   },
+   "quantity": {
+    "line": 8,
+    "state": "stated",
+    "value": "18"
+   },
+   "unit_price": {
+    "line": 8,
+    "state": "stated",
+    "value": "$96.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$265.50"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Lintel galvanised 100x100x6 2.4m"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$88.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:20:32+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001168,
+  "name": "Qwen3.8 Flash",
+  "seconds": 14.85,
+  "tokens": {
+   "input": 3546,
+   "output": 1354,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0534,
+    0.0347,
+    0.8912,
+    0.0336
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tax Invoice   Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.7617,
+    0.0622,
+    0.1849,
+    0.0238
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN: 00 000 000 121"
+  },
+  {
+   "box": [
+    0.7002,
+    0.0828,
+    0.2464,
+    0.0203
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@ironbarkle.example"
+  },
+  {
+   "box": [
+    0.0534,
+    0.1134,
+    0.2505,
+    0.019
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "To: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0678,
+    0.1613,
+    0.7906,
+    0.0218
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Reference   Dated   Due   Purchase Order   Project / job"
+  },
+  {
+   "box": [
+    0.0677,
+    0.1874,
+    0.7516,
+    0.0221
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "IB/1902   09/12/2026   23/12/2026   PO-7023   1-2404"
+  },
+  {
+   "box": [
+    0.0534,
+    0.2659,
+    0.8933,
+    0.0218
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Detalls   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3022,
+    0.8912,
+    0.0236
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Reinforcing mesh SL82 sheet   18   sheet   $96.00   $1,728.00"
+  },
+  {
+   "box": [
+    0.0513,
+    0.3401,
+    0.8953,
+    0.0218
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Lintel galvanised 100x100x6 2.4m   3   each   $88.50   $265.50"
+  },
+  {
+   "box": [
+    0.6035,
+    0.3924,
+    0.3472,
+    0.0262
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Total ex GST   $1,993.50"
+  },
+  {
+   "box": [
+    0.6098,
+    0.4243,
+    0.3389,
+    0.022
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST amount   $199.35"
+  },
+  {
+   "box": [
+    0.5954,
+    0.453,
+    0.3535,
+    0.0287
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Total inc GST   $2,192.85"
+  },
+  {
+   "box": [
+    0.076,
+    0.5318,
+    0.1294,
+    0.0165
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Direct deposit"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5581,
+    0.1807,
+    0.0131
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.076,
+    0.5812,
+    0.1951,
+    0.0148
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "BSB number: 000-119"
+  },
+  {
+   "box": [
+    0.076,
+    0.6047,
+    0.1704,
+    0.0148
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Account: 00004511"
+  },
+  {
+   "box": [
+    0.4209,
+    0.9635,
+    0.154,
+    0.0132
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

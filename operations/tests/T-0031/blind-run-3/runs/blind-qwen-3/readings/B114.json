@@ -1,0 +1,335 @@
+{
+ "fields": {
+  "abn": {
+   "line": 3,
+   "state": "stated",
+   "value": "00 000 000 170"
+  },
+  "account_number": {
+   "line": 20,
+   "state": "stated",
+   "value": "00005470"
+  },
+  "bsb": {
+   "line": 19,
+   "state": "stated",
+   "value": "000-140"
+  },
+  "due_date": {
+   "line": 5,
+   "state": "stated",
+   "value": "10/12/26"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$117.60"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "03/12/26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "DP-6334"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2430"
+  },
+  "po_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "PO-7030"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$1,176.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Dabchick Paints Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$1,293.60"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$1,176.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Interior low sheen white 15L"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "7"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$168.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:47:06+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001005,
+  "name": "Qwen3.8 Flash",
+  "seconds": 13.95,
+  "tokens": {
+   "input": 3690,
+   "output": 961,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0554,
+    0.0392,
+    0.8891,
+    0.0262
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Example Builder Pty Ltd   Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.064,
+    0.8912,
+    0.0189
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Accounts payable   accounts@dabchick.example"
+  },
+  {
+   "box": [
+    0.7762,
+    0.0828,
+    0.1684,
+    0.0189
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "ABN 00 000 000 170"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1352,
+    0.1992,
+    0.0203
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1788,
+    0.6242,
+    0.016
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Payable by: 10/12/26   Order ref: PO-7030"
+  },
+  {
+   "box": [
+    0.0534,
+    0.2064,
+    0.6078,
+    0.016
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Invoice #: DP-6334   Job code: J-2430"
+  },
+  {
+   "box": [
+    0.0554,
+    0.234,
+    0.2115,
+    0.0148
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Date of issue: 03/12/26"
+  },
+  {
+   "box": [
+    0.0637,
+    0.2904,
+    0.8728,
+    0.0196
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Goods / services   Qty U/M   Each   Ext. price",
+   "text": "Goods / services   Qty U/M   Each   Ext.price"
+  },
+  {
+   "box": [
+    0.0637,
+    0.3224,
+    0.8728,
+    0.0238
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Interior low sheen white 15L   7 drum   $168.00   $1,176.00"
+  },
+  {
+   "box": [
+    0.5441,
+    0.3687,
+    0.3924,
+    0.0242
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Goods total (ex GST)   $1,176.00"
+  },
+  {
+   "box": [
+    0.546,
+    0.3959,
+    0.3909,
+    0.025
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST 10%   $117.60"
+  },
+  {
+   "box": [
+    0.5462,
+    0.4273,
+    0.3901,
+    0.0247
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Balance due   $1,293.60"
+  },
+  {
+   "box": [
+    0.0534,
+    0.6294,
+    0.1684,
+    0.0131
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Customer code: EXB64"
+  },
+  {
+   "box": [
+    0.0554,
+    0.6482,
+    0.2197,
+    0.0131
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Deliver to: 27 Madeup Avenue"
+  },
+  {
+   "box": [
+    0.0534,
+    0.6641,
+    0.193,
+    0.0161
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Delivery docket: DD36165"
+  },
+  {
+   "box": [
+    0.0472,
+    0.8198,
+    0.0534,
+    0.0032
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "- --"
+  },
+  {
+   "box": [
+    0.0554,
+    0.8387,
+    0.3573,
+    0.0145
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Remittance slip: return with payment"
+  },
+  {
+   "box": [
+    0.0554,
+    0.8605,
+    0.8871,
+    0.0189
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd   Invoice #: DP-6334"
+  },
+  {
+   "box": [
+    0.0554,
+    0.885,
+    0.1192,
+    0.0149
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "BSB: 000-140"
+  },
+  {
+   "box": [
+    0.0554,
+    0.907,
+    0.1273,
+    0.0148
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Acc: 00005470"
+  },
+  {
+   "box": [
+    0.8111,
+    0.9709,
+    0.1561,
+    0.0161
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

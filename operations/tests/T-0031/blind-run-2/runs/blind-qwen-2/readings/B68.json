@@ -1,0 +1,324 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 128"
+  },
+  "account_number": {
+   "line": 19,
+   "state": "stated",
+   "value": "00004648"
+  },
+  "bsb": {
+   "line": 18,
+   "state": "stated",
+   "value": "000-122"
+  },
+  "due_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "03-Jan-27"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "15.60"
+  },
+  "invoice_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "20-Dec-26"
+  },
+  "invoice_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PC3022"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2406"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7024"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "156.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plinthworth Concrete Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "171.60"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "156.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Slab edge formwork"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "8"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "19.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:22:47+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001134,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.86,
+  "tokens": {
+   "input": 3600,
+   "output": 1264,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.2875,
+    0.0435,
+    0.4251,
+    0.0235
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Plinthworth Concrete Pty Ltd"
+  },
+  {
+   "box": [
+    0.4086,
+    0.0712,
+    0.1786,
+    0.016
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 128"
+  },
+  {
+   "box": [
+    0.3778,
+    0.0901,
+    0.2402,
+    0.016
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@plinthworth.example"
+  },
+  {
+   "box": [
+    0.4269,
+    0.1229,
+    0.1462,
+    0.0217
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "box": [
+    0.2156,
+    0.1599,
+    0.2341,
+    0.0148
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "For: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.2156,
+    0.1846,
+    0.5688,
+    0.0203
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Site job   J-2406",
+   "text": "Site job   3-2406"
+  },
+  {
+   "box": [
+    0.2156,
+    0.2108,
+    0.5667,
+    0.0145
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Customer PO   PO-7024"
+  },
+  {
+   "box": [
+    0.2155,
+    0.2335,
+    0.567,
+    0.0153
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Tax date   20-Dec-26"
+  },
+  {
+   "box": [
+    0.2177,
+    0.2543,
+    0.5668,
+    0.0163
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Doc. number   PC3022"
+  },
+  {
+   "box": [
+    0.2155,
+    0.2759,
+    0.569,
+    0.0183
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Terms: due   03-Jan-27"
+  },
+  {
+   "box": [
+    0.2156,
+    0.3182,
+    0.2074,
+    0.0176
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Slab edge formwork"
+  },
+  {
+   "box": [
+    0.2341,
+    0.3372,
+    0.5503,
+    0.0175
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "8 metre @ 19.50   156.00"
+  },
+  {
+   "box": [
+    0.2155,
+    0.3821,
+    0.5689,
+    0.0177
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Ex GST   156.00"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4112,
+    0.5667,
+    0.0161
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Add GST   15.60"
+  },
+  {
+   "box": [
+    0.2155,
+    0.44,
+    0.5691,
+    0.0211
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Inc GST   171.60"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4941,
+    0.1355,
+    0.0176
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Bank transfer"
+  },
+  {
+   "box": [
+    0.2156,
+    0.5159,
+    0.2382,
+    0.019
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Plinthworth Concrete Pty Ltd"
+  },
+  {
+   "box": [
+    0.2156,
+    0.5376,
+    0.1971,
+    0.019
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Branch (BSB): 000-122"
+  },
+  {
+   "box": [
+    0.2156,
+    0.561,
+    0.191,
+    0.016
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Account no: 00004648"
+  },
+  {
+   "box": [
+    0.8111,
+    0.9709,
+    0.1561,
+    0.0161
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

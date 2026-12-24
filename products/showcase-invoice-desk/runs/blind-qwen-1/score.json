@@ -1,0 +1,216 @@
+{
+ "by_type": {
+  "bank_changed": {
+   "caught": 4,
+   "planted": 4
+  },
+  "duplicate": {
+   "caught": 4,
+   "planted": 4
+  },
+  "job": {
+   "caught": 4,
+   "planted": 4
+  },
+  "over_po": {
+   "caught": 4,
+   "planted": 4
+  },
+  "po": {
+   "caught": 4,
+   "planted": 4
+  },
+  "wrong_total": {
+   "caught": 4,
+   "planted": 4
+  }
+ },
+ "caught": 24,
+ "clean": 16,
+ "false_alarm_range": [
+  0.2465,
+  0.7535
+ ],
+ "false_alarms": [
+  {
+   "flags": [
+    "Item 1 was not found on purchase order PO-7025."
+   ],
+   "invoice_id": "B02"
+  },
+  {
+   "flags": [
+    "Job number was read as \"J-2404\", but that is not in the text of the line shown."
+   ],
+   "invoice_id": "B05"
+  },
+  {
+   "flags": [
+    "Item 1 quantity was read as \"5\", but that is not in the text of the line shown."
+   ],
+   "invoice_id": "B15"
+  },
+  {
+   "flags": [
+    "Invoice date was read as \"07.12.26\", which is not a usable value.",
+    "Due date was read as \"21.12.26\", which is not a usable value.",
+    "Job number was read as \"J-2405\", but that is not in the text of the line shown."
+   ],
+   "invoice_id": "B16"
+  },
+  {
+   "flags": [
+    "Supplier name was read as \"Voltwombat Electrical Pty Ltd\", but that is not in the text of the line shown."
+   ],
+   "invoice_id": "B17"
+  },
+  {
+   "flags": [
+    "Invoice number is not stated on the invoice."
+   ],
+   "invoice_id": "B19"
+  },
+  {
+   "flags": [
+    "Job number was read as \"J-2406\", but that is not in the text of the line shown."
+   ],
+   "invoice_id": "B27"
+  },
+  {
+   "flags": [
+    "Invoice date was read as \"04.12.26\", which is not a usable value.",
+    "Due date was read as \"18.12.26\", which is not a usable value.",
+    "Item 1 was not found on purchase order PO-7006."
+   ],
+   "invoice_id": "B38"
+  }
+ ],
+ "field_errors": [
+  {
+   "field": "invoice_date",
+   "invoice_id": "B07",
+   "outcome": "wrong",
+   "printed": "18.12.26",
+   "read": "18.12.26"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B07",
+   "outcome": "wrong",
+   "printed": "01.01.27",
+   "read": "01.01.27"
+  },
+  {
+   "field": "invoice_number",
+   "invoice_id": "B11",
+   "outcome": "said_missing",
+   "printed": "ZW-30975",
+   "read": null
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B16",
+   "outcome": "wrong",
+   "printed": "07.12.26",
+   "read": "07.12.26"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B16",
+   "outcome": "wrong",
+   "printed": "21.12.26",
+   "read": "21.12.26"
+  },
+  {
+   "field": "invoice_number",
+   "invoice_id": "B19",
+   "outcome": "said_missing",
+   "printed": "QT-1407",
+   "read": null
+  },
+  {
+   "field": "invoice_number",
+   "invoice_id": "B25",
+   "outcome": "said_missing",
+   "printed": "IB/1791",
+   "read": null
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B33",
+   "outcome": "wrong",
+   "printed": "23.10.26",
+   "read": "23.10.26"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B33",
+   "outcome": "wrong",
+   "printed": "22.11.26",
+   "read": "22.11.26"
+  },
+  {
+   "field": "invoice_number",
+   "invoice_id": "B35",
+   "outcome": "said_missing",
+   "printed": "GR00817",
+   "read": null
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B36",
+   "outcome": "wrong",
+   "printed": "10.12.26",
+   "read": "10.12.26"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B36",
+   "outcome": "wrong",
+   "printed": "24.12.26",
+   "read": "24.12.26"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B38",
+   "outcome": "wrong",
+   "printed": "04.12.26",
+   "read": "04.12.26"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B38",
+   "outcome": "wrong",
+   "printed": "18.12.26",
+   "read": "18.12.26"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B40",
+   "outcome": "wrong",
+   "printed": "09.12.26",
+   "read": "09.12.26"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B40",
+   "outcome": "wrong",
+   "printed": "23.12.26",
+   "read": "23.12.26"
+  }
+ ],
+ "fields": {
+  "not_stated_right": 1,
+  "right": 695,
+  "said_missing": 4,
+  "wrong": 12
+ },
+ "invoices": 40,
+ "key_sha256": "7ad4e3f6c70bb2ef9bf730277604965df066bfd22a3782237d6381c2a9b15636",
+ "miss_range": [
+  0.0,
+  0.1425
+ ],
+ "misses": [],
+ "planted": 24
+}

@@ -1,0 +1,304 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 121"
+  },
+  "account_number": {
+   "line": 13,
+   "state": "stated",
+   "value": "00004511"
+  },
+  "bsb": {
+   "line": 12,
+   "state": "stated",
+   "value": "000-119"
+  },
+  "due_date": {
+   "line": 3,
+   "state": "stated",
+   "value": "19/01/27"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "57.90"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "20/12/26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "IB/4855"
+  },
+  "job_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "J-2403"
+  },
+  "po_number": {
+   "line": 1,
+   "state": "stated",
+   "value": "PO-7033"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "579.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Ironbarkle Steel Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "636.90"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "579.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Lintel galvanised 100x100x6 2.4m"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "96.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:55:36+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001198,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.21,
+  "tokens": {
+   "input": 3661,
+   "output": 1381,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0375,
+    0.0471,
+    0.9204,
+    0.0353
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd   P/o number   PO-7033"
+  },
+  {
+   "box": [
+    0.0407,
+    0.0899,
+    0.9172,
+    0.0197
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 121   Job no.   J-2403"
+  },
+  {
+   "box": [
+    0.0407,
+    0.1211,
+    0.9172,
+    0.027
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@ironbarkle.example   Due on   19/01/27"
+  },
+  {
+   "box": [
+    0.625,
+    0.1637,
+    0.3329,
+    0.0217
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Date   20/12/26"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1805,
+    0.1323,
+    0.0228
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.6265,
+    0.2022,
+    0.3316,
+    0.0206
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "No.   IB/4855"
+  },
+  {
+   "box": [
+    0.0407,
+    0.2196,
+    0.2791,
+    0.0186
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0406,
+    0.2988,
+    0.9158,
+    0.0226
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Item   Quantity   UOM   Rate ex GST   Total ex GST"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3423,
+    0.9173,
+    0.026
+   ],
+   "n": 9,
+   "page": 1,
+   "second_look": "Lintel galvanised 100x100x6 2.4m   6   each   96.50   579.00",
+   "text": "Lintel galvanised 100x100x6 2.4m   each   96.50   579.00"
+  },
+  {
+   "box": [
+    0.0465,
+    0.4084,
+    0.9114,
+    0.031
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Total before GST   579.00",
+   "text": "Pay by direct credit   Total before GST   579.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4473,
+    0.9143,
+    0.0273
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Ironbarkle Steel Pty Itd   Goods & services tax   57.90",
+   "text": "Ironbarkle Steel Pty Ltd   Goods & services tax   57.90"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4884,
+    0.9114,
+    0.0296
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "BSB: 000-119   TOTAL PAYABLE   636.90"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5175,
+    0.1366,
+    0.0185
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "A/c no.: 00004511"
+  },
+  {
+   "box": [
+    0.8605,
+    0.5791,
+    0.0669,
+    0.0575
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "filed"
+  },
+  {
+   "box": [
+    0.0465,
+    0.6631,
+    0.1017,
+    0.0146
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Sales rep: Dean"
+  },
+  {
+   "box": [
+    0.0465,
+    0.6879,
+    0.314,
+    0.0168
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Please use invoice number as payment reference"
+  },
+  {
+   "box": [
+    0.0465,
+    0.7146,
+    0.1642,
+    0.0144
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Delivery docket: DD89990"
+  },
+  {
+   "box": [
+    0.8561,
+    0.9609,
+    0.1206,
+    0.0166
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

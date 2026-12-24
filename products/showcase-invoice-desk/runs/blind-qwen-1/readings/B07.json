@@ -1,0 +1,334 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 18,
+   "state": "stated",
+   "value": "00004292"
+  },
+  "bsb": {
+   "line": 17,
+   "state": "stated",
+   "value": "000-128"
+  },
+  "due_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "01.01.27"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "$48.88"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "18.12.26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "GR00882"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7036"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "$488.80"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$537.68"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "$272.80"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Roof sheeting corrugated 0.42 BMT"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "11"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "$24.80"
+   }
+  },
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "$216.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Quad gutter 115mm 6m"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "$54.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:21:02+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001269,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.5,
+  "tokens": {
+   "input": 3592,
+   "output": 1553,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.2363,
+    0.0471,
+    0.447,
+    0.0432
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.2366,
+    0.0786,
+    0.4521,
+    0.0361
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000142 |accounts@gablemoor.example"
+  },
+  {
+   "box": [
+    0.0594,
+    0.1205,
+    0.6931,
+    0.0553
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Job Number   J-2404"
+  },
+  {
+   "box": [
+    0.496,
+    0.1424,
+    0.2761,
+    0.0273
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "PO Number   PO-7036"
+  },
+  {
+   "box": [
+    0.0664,
+    0.1869,
+    0.095,
+    0.0111
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Customer:"
+  },
+  {
+   "box": [
+    0.0656,
+    0.1647,
+    0.715,
+    0.0597
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Example Builder Pty Ltd   Invoice Number   GR00882"
+  },
+  {
+   "box": [
+    0.4981,
+    0.189,
+    0.2819,
+    0.0267
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice Date   18.12.26"
+  },
+  {
+   "box": [
+    0.5029,
+    0.21,
+    0.2803,
+    0.027
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Due Date   01.01.27"
+  },
+  {
+   "box": [
+    0.0786,
+    0.267,
+    0.8085,
+    0.0513
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Description   Qty   Unit   Unit price   Amount"
+  },
+  {
+   "box": [
+    0.0776,
+    0.3009,
+    0.8124,
+    0.0586
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Roof sheeting corrugated 0.42 BMT   11   metre   $24.80   $272.80"
+  },
+  {
+   "box": [
+    0.0814,
+    0.3364,
+    0.8109,
+    0.0576
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Quad gutter 115mm 6m   4   length   $54.00   $216.00"
+  },
+  {
+   "box": [
+    0.6188,
+    0.3895,
+    0.2771,
+    0.0265
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Subtotal   $488.80"
+  },
+  {
+   "box": [
+    0.5943,
+    0.4172,
+    0.3035,
+    0.0316
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST (10%)   $48.88"
+  },
+  {
+   "box": [
+    0.6483,
+    0.4457,
+    0.2544,
+    0.0253
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Total   $537.68"
+  },
+  {
+   "box": [
+    0.1169,
+    0.5474,
+    0.1788,
+    0.0225
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Our bank account"
+  },
+  {
+   "box": [
+    0.1209,
+    0.5703,
+    0.21,
+    0.0222
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.1208,
+    0.5957,
+    0.1358,
+    0.0232
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "BSB: 000-128"
+  },
+  {
+   "box": [
+    0.1226,
+    0.6108,
+    0.2676,
+    0.0295
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Account Number: 00004292"
+  },
+  {
+   "box": [
+    0.4566,
+    0.9358,
+    0.1691,
+    0.0254
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 2,
+   "state": "stated",
+   "value": "30 December 2026"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "17.36"
+  },
+  "invoice_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "30 November 2026"
+  },
+  "invoice_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "V-5197"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7005"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "173.60"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "190.96"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "173.60"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Double power point white"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "14"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "12.40"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:47:45+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00126,
+  "name": "Qwen3.8 Flash",
+  "seconds": 19.77,
+  "tokens": {
+   "input": 3640,
+   "output": 1520,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0375,
+    0.0471,
+    0.9203,
+    0.0412
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd   Date   30 November 2026"
+  },
+  {
+   "box": [
+    0.0392,
+    0.0903,
+    0.9186,
+    0.0228
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 135   Due on   30 December 2026"
+  },
+  {
+   "box": [
+    0.0407,
+    0.1232,
+    0.9174,
+    0.0257
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@voltwombat.example   Job no.   J-2405"
+  },
+  {
+   "box": [
+    0.6265,
+    0.1663,
+    0.3314,
+    0.0185
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "No.   V-5197"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1805,
+    0.1032,
+    0.025
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.625,
+    0.2005,
+    0.333,
+    0.022
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "PIO number   PO-7005",
+   "text": "P/O number   PO-7005"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2196,
+    0.2049,
+    0.0208
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0422,
+    0.3014,
+    0.9157,
+    0.021
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Description   Qty   Unit   Unit Price   Amoun",
+   "text": "Description   Qty   Unit   Unit Price   Amount"
+  },
+  {
+   "box": [
+    0.0422,
+    0.3422,
+    0.9157,
+    0.0281
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Double power point white   14   each   12.40   173.60"
+  },
+  {
+   "box": [
+    0.6483,
+    0.4085,
+    0.3096,
+    0.0248
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Total before GST   173.60"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4209,
+    0.1337,
+    0.0226
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Pay by direct credit"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4494,
+    0.9158,
+    0.0273
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd   Goods & services tax   17.36"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4867,
+    0.9157,
+    0.037
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-125   TOTAL PAYABLE   190.96"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5175,
+    0.109,
+    0.0226
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "A/c no.: 00004785"
+  },
+  {
+   "box": [
+    0.0451,
+    0.6631,
+    0.0799,
+    0.0166
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Sales rep: Sam"
+  },
+  {
+   "box": [
+    0.0451,
+    0.6879,
+    0.1424,
+    0.0185
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Deliver to: 91 Pretend Road"
+  },
+  {
+   "box": [
+    0.0451,
+    0.7121,
+    0.1206,
+    0.0191
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Customer code: EXB94"
+  },
+  {
+   "box": [
+    0.875,
+    0.9589,
+    0.1017,
+    0.0205
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

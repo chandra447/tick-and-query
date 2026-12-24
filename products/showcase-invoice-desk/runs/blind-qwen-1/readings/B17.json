@@ -1,0 +1,334 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 18,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 17,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "15 December 2026"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "14.88"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "1 December 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "V-2371"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7005"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "148.80"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "163.68"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "74.40"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "LED downlight 9W warm white"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "18.60"
+   }
+  },
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "74.40"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Double power point white"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "12.40"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:23:55+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00099,
+  "name": "Qwen3.8 Flash",
+  "seconds": 13.47,
+  "tokens": {
+   "input": 3528,
+   "output": 980,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.2156,
+    0.0363,
+    0.5667,
+    0.0219
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Itd"
+  },
+  {
+   "box": [
+    0.2361,
+    0.0682,
+    0.5257,
+    0.0132
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 135 |   accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.116,
+    0.7619,
+    0.0193
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Job ref   J-2405"
+  },
+  {
+   "box": [
+    0.5216,
+    0.1394,
+    0.306,
+    0.0147
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Your order no.   PO-7005"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1512,
+    0.0945,
+    0.0116
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Customer:"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1628,
+    0.7598,
+    0.0219
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Example Builder Pty Ltd   Inv #   V-2371"
+  },
+  {
+   "box": [
+    0.5216,
+    0.1875,
+    0.3963,
+    0.0131
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Date issued   1 December 2026"
+  },
+  {
+   "box": [
+    0.5215,
+    0.2121,
+    0.4087,
+    0.0147
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Pay by   15 December 2026"
+  },
+  {
+   "box": [
+    0.0575,
+    0.2757,
+    0.8851,
+    0.0154
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Item   Quantity   UOM   Rate   Line total"
+  },
+  {
+   "box": [
+    0.0575,
+    0.311,
+    0.885,
+    0.016
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "LED downlight 9W warm white   4   each   18.60   74.40"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3466,
+    0.8875,
+    0.0191
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Double power point white   6   each   12.40   74.40"
+  },
+  {
+   "box": [
+    0.5298,
+    0.401,
+    0.4149,
+    0.0178
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Sub-total ex GST   148.80"
+  },
+  {
+   "box": [
+    0.6838,
+    0.4315,
+    0.2609,
+    0.0178
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST   14.88"
+  },
+  {
+   "box": [
+    0.5524,
+    0.4593,
+    0.3922,
+    0.0218
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Amount payable   163.68"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5363,
+    0.1622,
+    0.0145
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Direct deposit"
+  },
+  {
+   "box": [
+    0.076,
+    0.564,
+    0.306,
+    0.0116
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.078,
+    0.5871,
+    0.1437,
+    0.0118
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "BSB: 000-125"
+  },
+  {
+   "box": [
+    0.076,
+    0.6088,
+    0.2177,
+    0.0135
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Acct No.: 00004785"
+  },
+  {
+   "box": [
+    0.4127,
+    0.9622,
+    0.1725,
+    0.0131
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "by_type": {
+  "bank_changed": {
+   "caught": 4,
+   "planted": 4
+  },
+  "duplicate": {
+   "caught": 4,
+   "planted": 4
+  },
+  "job": {
+   "caught": 4,
+   "planted": 4
+  },
+  "over_po": {
+   "caught": 4,
+   "planted": 4
+  },
+  "po": {
+   "caught": 4,
+   "planted": 4
+  },
+  "wrong_total": {
+   "caught": 4,
+   "planted": 4
+  }
+ },
+ "caught": 24,
+ "clean": 16,
+ "false_alarm_range": [
+  0.2465,
+  0.7535
+ ],
+ "false_alarms": [
+  {
+   "flags": [
+    "Invoice date was read as \"17 / 12 / 2026\", which is not a usable value.",
+    "Due date was read as \"24 / 12 / 2026\", which is not a usable value."
+   ],
+   "invoice_id": "B43"
+  },
+  {
+   "flags": [
+    "Invoice date was read as \"Mon 30 Nov 2026\", which is not a usable value.",
+    "Due date was read as \"Mon 14 Dec 2026\", which is not a usable value."
+   ],
+   "invoice_id": "B51"
+  },
+  {
+   "flags": [
+    "Supplier name was read as \"Ironbarkle Steel Pty Ltd\", but that is not in the text of the line shown.",
+    "Invoice date was read as \"15 / 12 / 2026\", which is not a usable value.",
+    "Due date was read as \"22 / 12 / 2026\", which is not a usable value."
+   ],
+   "invoice_id": "B64"
+  },
+  {
+   "flags": [
+    "Invoice date was read as \"Mon 7 Dec 2026\", which is not a usable value.",
+    "Due date was read as \"Mon 14 Dec 2026\", which is not a usable value."
+   ],
+   "invoice_id": "B69"
+  },
+  {
+   "flags": [
+    "Invoice date was read as \"Fri 4 Dec 2026\", which is not a usable value.",
+    "Due date was read as \"Fri 18 Dec 2026\", which is not a usable value."
+   ],
+   "invoice_id": "B73"
+  },
+  {
+   "flags": [
+    "Invoice date was read as \"14 / 12 / 2026\", which is not a usable value.",
+    "Due date was read as \"21 / 12 / 2026\", which is not a usable value."
+   ],
+   "invoice_id": "B74"
+  },
+  {
+   "flags": [
+    "Invoice date was read as \"Wed 2 Dec 2026\", which is not a usable value.",
+    "Due date was read as \"Fri 1 Jan 2027\", which is not a usable value."
+   ],
+   "invoice_id": "B78"
+  },
+  {
+   "flags": [
+    "Item 1 was not found on purchase order PO-7009."
+   ],
+   "invoice_id": "B80"
+  }
+ ],
+ "field_errors": [
+  {
+   "field": "invoice_date",
+   "invoice_id": "B43",
+   "outcome": "wrong",
+   "printed": "17 / 12 / 2026",
+   "read": "17 / 12 / 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B43",
+   "outcome": "wrong",
+   "printed": "24 / 12 / 2026",
+   "read": "24 / 12 / 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B51",
+   "outcome": "wrong",
+   "printed": "Mon 30 Nov 2026",
+   "read": "Mon 30 Nov 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B51",
+   "outcome": "wrong",
+   "printed": "Mon 14 Dec 2026",
+   "read": "Mon 14 Dec 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B57",
+   "outcome": "wrong",
+   "printed": "Mon 14 Dec 2026",
+   "read": "Mon 14 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B57",
+   "outcome": "wrong",
+   "printed": "Mon 28 Dec 2026",
+   "read": "Mon 28 Dec 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B60",
+   "outcome": "wrong",
+   "printed": "Sun 20 Dec 2026",
+   "read": "Sun 20 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B60",
+   "outcome": "wrong",
+   "printed": "Sun 3 Jan 2027",
+   "read": "Sun 3 Jan 2027"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B64",
+   "outcome": "wrong",
+   "printed": "15 / 12 / 2026",
+   "read": "15 / 12 / 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B64",
+   "outcome": "wrong",
+   "printed": "22 / 12 / 2026",
+   "read": "22 / 12 / 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B67",
+   "outcome": "wrong",
+   "printed": "Mon 7 Dec 2026",
+   "read": "Mon 7 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B67",
+   "outcome": "wrong",
+   "printed": "Mon 14 Dec 2026",
+   "read": "Mon 14 Dec 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B69",
+   "outcome": "wrong",
+   "printed": "Mon 7 Dec 2026",
+   "read": "Mon 7 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B69",
+   "outcome": "wrong",
+   "printed": "Mon 14 Dec 2026",
+   "read": "Mon 14 Dec 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B70",
+   "outcome": "wrong",
+   "printed": "Mon 21 Dec 2026",
+   "read": "Mon 21 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B70",
+   "outcome": "wrong",
+   "printed": "Mon 28 Dec 2026",
+   "read": "Mon 28 Dec 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B73",
+   "outcome": "wrong",
+   "printed": "Fri 4 Dec 2026",
+   "read": "Fri 4 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B73",
+   "outcome": "wrong",
+   "printed": "Fri 18 Dec 2026",
+   "read": "Fri 18 Dec 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B74",
+   "outcome": "wrong",
+   "printed": "14 / 12 / 2026",
+   "read": "14 / 12 / 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B74",
+   "outcome": "wrong",
+   "printed": "21 / 12 / 2026",
+   "read": "21 / 12 / 2026"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B77",
+   "outcome": "wrong",
+   "printed": "06 / 12 / 2026",
+   "read": "06 / 12 / 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B77",
+   "outcome": "wrong",
+   "printed": "05 / 01 / 2027",
+   "read": "05 / 01 / 2027"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B78",
+   "outcome": "wrong",
+   "printed": "Wed 2 Dec 2026",
+   "read": "Wed 2 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B78",
+   "outcome": "wrong",
+   "printed": "Fri 1 Jan 2027",
+   "read": "Fri 1 Jan 2027"
+  },
+  {
+   "field": "invoice_date",
+   "invoice_id": "B79",
+   "outcome": "wrong",
+   "printed": "Wed 2 Dec 2026",
+   "read": "Wed 2 Dec 2026"
+  },
+  {
+   "field": "due_date",
+   "invoice_id": "B79",
+   "outcome": "wrong",
+   "printed": "Wed 9 Dec 2026",
+   "read": "Wed 9 Dec 2026"
+  }
+ ],
+ "fields": {
+  "not_stated_right": 1,
+  "right": 685,
+  "wrong": 26
+ },
+ "invoices": 40,
+ "key_sha256": "8eaa3964cc5eacf0dc4b763277f4c42fe9f3a8c2bb7d59ce6e7a3ec32107a43b",
+ "miss_range": [
+  0.0,
+  0.1425
+ ],
+ "misses": [],
+ "planted": 24
+}

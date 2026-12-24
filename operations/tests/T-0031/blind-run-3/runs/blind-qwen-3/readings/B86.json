@@ -1,0 +1,383 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 170"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00005470"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-140"
+  },
+  "due_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "Sat 2 Jan 2027"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "256.20"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "Thu 3 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 1,
+   "state": "stated",
+   "value": "DP-6206"
+  },
+  "job_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "PO-7010"
+  },
+  "subtotal": {
+   "line": 11,
+   "state": "stated",
+   "value": "2,562.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Dabchick Paints Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "2,818.20"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "1,890.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Exterior acrylic grey 15L"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "10"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "189.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "672.00"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Interior low sheen white 15L"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "168.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:51:58+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00139,
+  "name": "Qwen3.8 Flash",
+  "seconds": 19.61,
+  "tokens": {
+   "input": 3759,
+   "output": 1758,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0407,
+    0.0513,
+    0.9186,
+    0.037
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd   Invoice #   DP-6206"
+  },
+  {
+   "box": [
+    0.0392,
+    0.0902,
+    0.9188,
+    0.0248
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 170   Job code   J-2405"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1232,
+    0.9201,
+    0.0273
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@dabchick.example   Order ref   PO-7010"
+  },
+  {
+   "box": [
+    0.6249,
+    0.1656,
+    0.333,
+    0.0241
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Payable by   Sat 2 Jan 2027"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1847,
+    0.1192,
+    0.0208
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.6264,
+    0.2025,
+    0.3315,
+    0.0221
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Date of issue   Thu 3 Dec 2026"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2218,
+    0.2049,
+    0.0205
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2933,
+    0.9187,
+    0.0315
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Item   Quantity   UOM   Rate ex GST   Total ex GST"
+  },
+  {
+   "box": [
+    0.0392,
+    0.345,
+    0.9186,
+    0.0287
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Exterior acrylic grey 15L   10   drum   189.00   1,890.00"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3899,
+    0.9187,
+    0.0313
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Interior low sheen white 15L   4   drum   168.00   672.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4538,
+    0.9157,
+    0.037
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Goods total (ex GST)   2,562.00",
+   "text": "Pay by direct credit   Goods total (ex GST)   2,562.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4948,
+    0.9143,
+    0.031
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd   GST 10%   256.20"
+  },
+  {
+   "box": [
+    0.045,
+    0.5337,
+    0.9128,
+    0.0351
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-140   Balance due   2,818.20"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5647,
+    0.0916,
+    0.0205
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Acc: 00005470"
+  },
+  {
+   "box": [
+    0.0451,
+    0.6631,
+    0.0901,
+    0.0187
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Terms: as agreed"
+  },
+  {
+   "box": [
+    0.0436,
+    0.6896,
+    0.0684,
+    0.0191
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Sales rep: Jo"
+  },
+  {
+   "box": [
+    0.0451,
+    0.7146,
+    0.1177,
+    0.0185
+   ],
+   "n": 17,
+   "page": 1,
+   "second_look": "Customer code:   : EXB86",
+   "text": "Customer code: EXB86"
+  },
+  {
+   "box": [
+    0.0378,
+    0.8869,
+    0.2238,
+    0.0187
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Risk passes on delivery; title passes on payment in full."
+  },
+  {
+   "box": [
+    0.0392,
+    0.9035,
+    0.2587,
+    0.0125
+   ],
+   "n": 19,
+   "page": 1,
+   "second_look": "Shortages or damage must be notified within five business days.",
+   "text": "Shortades or damade must be notified within five business davs."
+  },
+  {
+   "box": [
+    0.0377,
+    0.917,
+    0.2022,
+    0.0197
+   ],
+   "n": 20,
+   "page": 1,
+   "second_look": "estocking charges may apply to returned goods",
+   "text": "Restocking charges may apply to returned goods."
+  },
+  {
+   "box": [
+    0.0378,
+    0.9343,
+    0.189,
+    0.0144
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Interest may be charged on overdue accounts."
+  },
+  {
+   "box": [
+    0.0392,
+    0.9484,
+    0.1468,
+    0.015
+   ],
+   "n": 22,
+   "page": 1,
+   "second_look": "ank you for your business. E&(",
+   "text": "Thank you for your business. E&OE."
+  },
+  {
+   "box": [
+    0.8692,
+    0.9589,
+    0.1076,
+    0.0186
+   ],
+   "n": 23,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

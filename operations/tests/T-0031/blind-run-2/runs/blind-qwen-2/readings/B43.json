@@ -1,0 +1,304 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 156"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00005196"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-134"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "24 / 12 / 2026"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "43.30"
+  },
+  "invoice_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "17 / 12 / 2026"
+  },
+  "invoice_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "TF-6199"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PO-7018"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "433.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Tilefinch Tiles Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "476.30"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "374.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Wall tile 300x600 gloss white"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "11"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "34.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "59.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "Tile adhesive 20kg"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "2"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "29.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:14:30+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001275,
+  "name": "Qwen3.8 Flash",
+  "seconds": 18.88,
+  "tokens": {
+   "input": 3644,
+   "output": 1549,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0472,
+    0.0347,
+    0.3881,
+    0.0265
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd"
+  },
+  {
+   "box": [
+    0.0493,
+    0.0698,
+    0.3963,
+    0.0132
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 156 accounts@tilefinch.example"
+  },
+  {
+   "box": [
+    0.0595,
+    0.1047,
+    0.616,
+    0.016
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "EFT: Tilefinch Tiles Pty Ltd | Branch (BSB): 000-134 | Account no: 00005196"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1538,
+    0.15,
+    0.018
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1846,
+    0.3676,
+    0.0148
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2208,
+    0.6572,
+    0.0149
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Terms: due   Doc. number   Site job"
+  },
+  {
+   "box": [
+    0.0575,
+    0.2413,
+    0.6694,
+    0.0161
+   ],
+   "n": 7,
+   "page": 1,
+   "second_look": "24 / 12 / 2026   TF-6199   1-2405",
+   "text": "24 / 12 / 2026   TF-6199   J-2405"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2759,
+    0.4005,
+    0.0106
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Tax date   Customer PO"
+  },
+  {
+   "box": [
+    0.0595,
+    0.298,
+    0.384,
+    0.0132
+   ],
+   "n": 9,
+   "page": 1,
+   "second_look": "17 / 12/2026   PO-7018",
+   "text": "17 / 12 / 2026   PO-7018"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3587,
+    0.8892,
+    0.018
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Particulars   Qty UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3895,
+    0.8891,
+    0.0189
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Wall tile 300x600 gloss white   11   m2   34.00   374.00"
+  },
+  {
+   "box": [
+    0.0554,
+    0.4211,
+    0.8892,
+    0.0212
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "Tile adhesive 20kg   2   bag   29.50   59.00",
+   "text": "Tile adhesive 20kg   2 bag   29.50   59.00"
+  },
+  {
+   "box": [
+    0.577,
+    0.4694,
+    0.3655,
+    0.0205
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Ex GST   433.00"
+  },
+  {
+   "box": [
+    0.5789,
+    0.4971,
+    0.3636,
+    0.0189
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Add GST   43.30"
+  },
+  {
+   "box": [
+    0.5748,
+    0.5262,
+    0.3677,
+    0.0233
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Inc GST   476.30"
+  },
+  {
+   "box": [
+    0.8214,
+    0.9724,
+    0.1458,
+    0.0131
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

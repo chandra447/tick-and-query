@@ -1,0 +1,312 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004758"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "3 January 2027"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$135.86"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "4 December 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "V-2243"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7015"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$1,358.60"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$1,494.46"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 8,
+    "state": "stated",
+    "value": "$1,185.00"
+   },
+   "description": {
+    "line": 8,
+    "state": "stated",
+    "value": "Switchboard 24 pole flush"
+   },
+   "quantity": {
+    "line": 8,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 8,
+    "state": "stated",
+    "value": "$395.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$173.60"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Double power point white"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "14"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$12.40"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:29:16+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000945,
+  "name": "Qwen3.8 Flash",
+  "seconds": 12.79,
+  "tokens": {
+   "input": 3527,
+   "output": 886,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0534,
+    0.0376,
+    0.8912,
+    0.0307
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tax Invoice   Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.7351,
+    0.0682,
+    0.2074,
+    0.0147
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN: 00 000 000 135"
+  },
+  {
+   "box": [
+    0.6591,
+    0.0887,
+    0.2854,
+    0.0145
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@voltwombat.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1176,
+    0.269,
+    0.0147
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "To: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0739,
+    0.1668,
+    0.8009,
+    0.015
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Reference   Dated   Due   Purchase Order   Project / job"
+  },
+  {
+   "box": [
+    0.0698,
+    0.1933,
+    0.7578,
+    0.0147
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "V-2243   4 December 2026 3 January 2027   PO-7015   J-2404"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2698,
+    0.8871,
+    0.0165
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Details   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3052,
+    0.8871,
+    0.0204
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Switchboard 24 pole flush   3   each   $395.00   $1,185.00"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3413,
+    0.8893,
+    0.0223
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Double power point white   14   each   $12.40   $173.60"
+  },
+  {
+   "box": [
+    0.5913,
+    0.3953,
+    0.3533,
+    0.0249
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Total ex GST   $1,358.60"
+  },
+  {
+   "box": [
+    0.5975,
+    0.4257,
+    0.3471,
+    0.0207
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST amount   $135.86"
+  },
+  {
+   "box": [
+    0.5729,
+    0.4564,
+    0.3717,
+    0.0233
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Total inc GST   $1,494.46"
+  },
+  {
+   "box": [
+    0.076,
+    0.5318,
+    0.2259,
+    0.0165
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Please pay by EFT to"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5581,
+    0.2505,
+    0.0148
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd"
+  },
+  {
+   "box": [
+    0.076,
+    0.5828,
+    0.232,
+    0.0131
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "BSB number: 000-125"
+  },
+  {
+   "box": [
+    0.076,
+    0.6047,
+    0.2012,
+    0.0148
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Account: 00004758"
+  },
+  {
+   "box": [
+    0.4086,
+    0.9622,
+    0.1807,
+    0.016
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

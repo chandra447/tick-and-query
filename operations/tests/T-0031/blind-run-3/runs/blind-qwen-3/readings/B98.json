@@ -1,0 +1,317 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 114"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00004374"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-116"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "27.12.2026"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "347.80"
+  },
+  "invoice_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "13.12.2026"
+  },
+  "invoice_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "ZW-33652"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7032"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "3,478.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "3,825.80"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "2,560.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Hot water unit 315L electric"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "2"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "1,280.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "828.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "Copper pipe 20mm x 6m"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "9"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "92.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:55:53+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001493,
+  "name": "Qwen3.8 Flash",
+  "seconds": 22.83,
+  "tokens": {
+   "input": 3669,
+   "output": 2006,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0464,
+    0.0405,
+    0.6613,
+    0.0337
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  {
+   "box": [
+    0.0465,
+    0.0772,
+    0.4029,
+    0.0186
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": "ABN 00 000 000 114 accounts@zedwater.example",
+   "text": "ABN 00.000 000 114 accounts@zedwater.example"
+  },
+  {
+   "box": [
+    0.0607,
+    0.1076,
+    0.7322,
+    0.0239
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "EFT: Zedwater Plumbing Supplies Pty Ltd | BSB code: 000-116 | Account number: 00004374"
+  },
+  {
+   "box": [
+    0.0484,
+    0.1573,
+    0.5353,
+    0.0267
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.0485,
+    0.1893,
+    0.3625,
+    0.0221
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0649,
+    0.2238,
+    0.6525,
+    0.0193
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Please payby   Your PO   Your job",
+   "text": "Please pay by   Your PO   Your job"
+  },
+  {
+   "box": [
+    0.063,
+    0.2455,
+    0.6505,
+    0.0234
+   ],
+   "n": 7,
+   "page": 1,
+   "second_look": "27.12.2026   PO-7032   3-2408",
+   "text": "27.12.2026   PO-7032   J-2408"
+  },
+  {
+   "box": [
+    0.065,
+    0.2803,
+    0.3456,
+    0.015
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Our ref..   Raised.",
+   "text": "Our ref   Raised"
+  },
+  {
+   "box": [
+    0.063,
+    0.302,
+    0.3985,
+    0.0178
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "ZW-33652   13.12.2026"
+  },
+  {
+   "box": [
+    0.063,
+    0.3605,
+    0.87,
+    0.0219
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Description   Qty Unit   Unit Price   Amount"
+  },
+  {
+   "box": [
+    0.063,
+    0.3923,
+    0.8679,
+    0.0219
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Hot water unit 315L electric   2 each   1,280.00   2,560.00"
+  },
+  {
+   "box": [
+    0.065,
+    0.4227,
+    0.866,
+    0.025
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "Copper pipe 20mm x 6m   9 length   92.00   828.00",
+   "text": "Copper pipe 20mm x 6m   9   length   92.00   828.00"
+  },
+  {
+   "box": [
+    0.5772,
+    0.4694,
+    0.3537,
+    0.0177
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Net amount   3,478.00"
+  },
+  {
+   "box": [
+    0.5772,
+    0.4971,
+    0.3537,
+    0.0174
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST   347.80"
+  },
+  {
+   "box": [
+    0.5772,
+    0.5259,
+    0.3558,
+    0.0209
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Gross amount   3,825.80"
+  },
+  {
+   "box": [
+    0.0627,
+    0.7196,
+    0.2283,
+    0.0158
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Deliver to: 112 Invented Parade"
+  },
+  {
+   "box": [
+    0.815,
+    0.9606,
+    0.1545,
+    0.0162
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

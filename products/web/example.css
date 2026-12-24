@@ -1,0 +1,303 @@
+.exampleIntro {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 5vw;
+  align-items: end;
+  padding: clamp(36px, 5vw, 80px) 0 40px;
+}
+.example .enquiry {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 5vw;
+  padding: clamp(24px, 4vw, 56px) 0;
+}
+.workflow {
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  overflow: hidden;
+  background: white;
+}
+.switcher {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  background: #24134e;
+  color: white;
+  padding: 18px 3%;
+}
+.switcher > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.switcher button {
+  border: 1px solid #aaa0c2;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-weight: 650;
+}
+.switcher button[aria-pressed="true"] {
+  background: var(--butter);
+  color: var(--ink);
+}
+.workflow ol {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.25fr;
+}
+.workflow li {
+  padding: 32px 9%;
+}
+.workflow li + li {
+  border-left: 1px solid var(--line);
+}
+.workflow li:last-child {
+  background: #eee9fc;
+}
+.example .workflow h2 {
+  font-size: clamp(24px, 2.25vw, 36px);
+  margin-bottom: 14px;
+}
+.example .workflow p {
+  font-size: 17px;
+}
+.access {
+  padding: clamp(56px, 7vw, 104px) 0;
+}
+.wiring {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  margin-top: 34px;
+}
+.wiring ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 28px;
+}
+.wiring li {
+  position: relative;
+  padding: 16px 0;
+  border-block: 1px solid var(--ink);
+  line-height: 1.4;
+  font-size: 17px;
+}
+.wiring li > * {
+  display: block;
+}
+.wiring em {
+  font-style: normal;
+  font-weight: 650;
+  color: var(--iris);
+  margin-top: 8px;
+}
+.wiring li::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 56px;
+  border-top: 2px dashed var(--iris);
+}
+.wiring .agent + ul li::after {
+  left: auto;
+  right: 100%;
+}
+.agent {
+  background: #24134e;
+  color: white;
+  padding: 28px 26px;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+.home .agent p {
+  font-size: 17px;
+}
+.agent strong {
+  font-size: 26px;
+  letter-spacing: -0.04em;
+}
+.agent b {
+  color: var(--butter);
+}
+.wrong {
+  background: var(--butter);
+  border-radius: 16px;
+  padding: clamp(24px, 4vw, 54px);
+  margin-bottom: clamp(20px, 3vw, 44px);
+}
+.wrong > p {
+  margin-top: 18px;
+}
+.home .wrong > .limits {
+  font-size: 16px;
+  max-width: 80ch;
+  margin-top: 28px;
+}
+.picker {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 4vw;
+  margin-top: 32px;
+  align-items: start;
+}
+.triggers button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 15px 14px;
+  border-top: 1px solid var(--ink);
+  font-weight: 650;
+  font-size: 19px;
+  line-height: 1.3;
+}
+.triggers button:last-child {
+  border-bottom: 1px solid var(--ink);
+}
+.triggers button:hover {
+  text-decoration: underline;
+}
+.triggers button[aria-pressed="true"],
+.question button[aria-pressed="true"] {
+  background: #24134e;
+  color: white;
+}
+.run {
+  background: white;
+  padding: clamp(18px, 2.4vw, 32px);
+}
+.run ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.run li {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 12px;
+  padding: 9px 0;
+  line-height: 1.4;
+  animation: arrive 0.3s both;
+}
+.run li:nth-child(2) {
+  animation-delay: 0.25s;
+}
+.run li:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.run li:nth-child(n + 4) {
+  animation-delay: 0.75s;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+  }
+}
+.run li span {
+  font-weight: 650;
+}
+.run .halt {
+  background: #24134e;
+  color: white;
+  margin: 6px -12px;
+  padding: 14px 12px;
+  font-size: clamp(18px, 1.6vw, 22px);
+  font-weight: 650;
+}
+.run .halt span {
+  color: var(--butter);
+  font-size: 16px;
+  line-height: 1.7;
+}
+.run .held {
+  color: #585362;
+}
+.home .run p {
+  font-size: 17px;
+  margin-top: 14px;
+}
+.question {
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 20px;
+}
+.question h3 {
+  font-size: clamp(20px, 1.8vw, 26px);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+.question > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.question button {
+  border: 1px solid var(--ink);
+  border-radius: 7px;
+  padding: 11px 15px;
+  font-weight: 650;
+}
+@media (max-width: 800px) {
+  .exampleIntro,
+  .example .enquiry,
+  .picker,
+  .wiring,
+  .workflow ol {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .workflow ol {
+    gap: 0;
+  }
+  .workflow li {
+    padding: 20px;
+  }
+  .workflow li + li {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .triggers button {
+    padding: 13px 10px;
+    font-size: 17px;
+  }
+  .wiring {
+    gap: 28px;
+  }
+  .wiring ul {
+    gap: 0;
+  }
+  .wiring li + li {
+    border-top: 0;
+  }
+  .wiring li::after {
+    display: none;
+  }
+  .agent {
+    position: relative;
+  }
+  .agent::before,
+  .agent::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    height: 28px;
+    border-left: 2px dashed var(--iris);
+  }
+  .agent::before {
+    bottom: 100%;
+  }
+  .agent::after {
+    top: 100%;
+  }
+}

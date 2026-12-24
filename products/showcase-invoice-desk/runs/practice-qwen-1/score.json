@@ -1,0 +1,49 @@
+{
+ "by_type": {
+  "bank_changed": {
+   "caught": 1,
+   "planted": 1
+  },
+  "duplicate": {
+   "caught": 1,
+   "planted": 1
+  },
+  "job": {
+   "caught": 1,
+   "planted": 1
+  },
+  "over_po": {
+   "caught": 1,
+   "planted": 1
+  },
+  "po": {
+   "caught": 1,
+   "planted": 1
+  },
+  "wrong_total": {
+   "caught": 1,
+   "planted": 1
+  }
+ },
+ "caught": 6,
+ "clean": 3,
+ "false_alarm_range": [
+  0.0,
+  0.7076
+ ],
+ "false_alarms": [],
+ "field_errors": [],
+ "fields": {
+  "not_stated_right": 1,
+  "right": 166,
+  "unreadable_right": 1
+ },
+ "invoices": 9,
+ "key_sha256": "375abe9aef8af45ddce8f09b1d61483b7479adfb934bac0cc7b468b0d9a6acfe",
+ "miss_range": [
+  0.0,
+  0.4593
+ ],
+ "misses": [],
+ "planted": 6
+}

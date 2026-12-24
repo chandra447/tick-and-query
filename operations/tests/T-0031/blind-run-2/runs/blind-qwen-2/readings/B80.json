@@ -1,0 +1,325 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 163"
+  },
+  "account_number": {
+   "line": 19,
+   "state": "stated",
+   "value": "00005333"
+  },
+  "bsb": {
+   "line": 18,
+   "state": "stated",
+   "value": "000-137"
+  },
+  "due_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "10-Dec-26"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "$43.68"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "03-Dec-26"
+  },
+  "invoice_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PQ4228"
+  },
+  "job_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7009"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "$436.80"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plasterquoll Linings Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "$480.48"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "$436.80"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Wet area bd 2400 x 1200 x 10mm"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "14"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "$31.20"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:26:35+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001207,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.57,
+  "tokens": {
+   "input": 3725,
+   "output": 1379,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.3389,
+    0.1059,
+    0.3279,
+    0.021
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd"
+  },
+  {
+   "box": [
+    0.4347,
+    0.1294,
+    0.1404,
+    0.0118
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 163"
+  },
+  {
+   "box": [
+    0.4074,
+    0.1453,
+    0.1949,
+    0.0102
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@plasterquoll.example"
+  },
+  {
+   "box": [
+    0.306,
+    0.17,
+    0.3918,
+    0.016
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.2729,
+    0.1962,
+    0.193,
+    0.0116
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "For: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.2709,
+    0.2179,
+    0.464,
+    0.0149
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Your PO   PO-7009"
+  },
+  {
+   "box": [
+    0.271,
+    0.2369,
+    0.4659,
+    0.0116
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Raised   03-Dec-26"
+  },
+  {
+   "box": [
+    0.2688,
+    0.2553,
+    0.4681,
+    0.0155
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Your job   J-2401"
+  },
+  {
+   "box": [
+    0.2709,
+    0.2746,
+    0.4659,
+    0.0132
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Our ref   PQ4228"
+  },
+  {
+   "box": [
+    0.271,
+    0.2936,
+    0.4678,
+    0.0116
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Pleasepay by   10-Dec-26",
+   "text": "Pleasepayby   10-Dec-26"
+  },
+  {
+   "box": [
+    0.2671,
+    0.3253,
+    0.2904,
+    0.0148
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Wet area bd 2400 x 1200 x 10mm"
+  },
+  {
+   "box": [
+    0.2827,
+    0.3429,
+    0.4582,
+    0.0134
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "14 sheet @   $31.20   $436.80",
+   "text": "14 sheet @ $31.20   $436.80"
+  },
+  {
+   "box": [
+    0.267,
+    0.3792,
+    0.4757,
+    0.0134
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Net amount   $436.80"
+  },
+  {
+   "box": [
+    0.2651,
+    0.4026,
+    0.4776,
+    0.0131
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST   $43.68"
+  },
+  {
+   "box": [
+    0.2651,
+    0.4255,
+    0.4816,
+    0.0181
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Gross amount   $480.48"
+  },
+  {
+   "box": [
+    0.2651,
+    0.4753,
+    0.115,
+    0.0131
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Bank transfer"
+  },
+  {
+   "box": [
+    0.2632,
+    0.4941,
+    0.191,
+    0.0147
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd"
+  },
+  {
+   "box": [
+    0.2632,
+    0.5145,
+    0.1404,
+    0.0116
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "BSB code: 000-137"
+  },
+  {
+   "box": [
+    0.2612,
+    0.5318,
+    0.2047,
+    0.0147
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Account number: 00005333"
+  },
+  {
+   "box": [
+    0.7914,
+    0.8953,
+    0.1345,
+    0.0147
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

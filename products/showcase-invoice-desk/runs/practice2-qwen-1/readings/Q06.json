@@ -1,0 +1,301 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 107"
+  },
+  "account_number": {
+   "line": 17,
+   "state": "stated",
+   "value": "00004237"
+  },
+  "bsb": {
+   "line": 16,
+   "state": "stated",
+   "value": "000-113"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "3 Jan 2027"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "168.00"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "4 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "QT-1500"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "PO-7100"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "1,680.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Quollbrook Timber Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$1,848.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "1,680.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "LVL beam 240x45x6000"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "10"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "168.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:06:58+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001016,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.26,
+  "tokens": {
+   "input": 3563,
+   "output": 1025,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0823,
+    0.0706,
+    0.3991,
+    0.0352
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Quollbrook Timber Pty Ltd"
+  },
+  {
+   "box": [
+    0.0853,
+    0.1333,
+    0.737,
+    0.0297
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 107   TAX INVOICE"
+  },
+  {
+   "box": [
+    0.0846,
+    0.1628,
+    0.2594,
+    0.025
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@quollbrook.example"
+  },
+  {
+   "box": [
+    0.0885,
+    0.2111,
+    0.3727,
+    0.0294
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Bill to: Tallowgum Homes (made-up builder)"
+  },
+  {
+   "box": [
+    0.0908,
+    0.2591,
+    0.239,
+    0.0206
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice number: QT-1500"
+  },
+  {
+   "box": [
+    0.0926,
+    0.2831,
+    0.2315,
+    0.0226
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Invoice date: 4 Dec 2026"
+  },
+  {
+   "box": [
+    0.0952,
+    0.3124,
+    0.1964,
+    0.0161
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Due date: 3 Jan 2027"
+  },
+  {
+   "box": [
+    0.0952,
+    0.3387,
+    0.125,
+    0.016
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "PO: PO-7100"
+  },
+  {
+   "box": [
+    0.0971,
+    0.3628,
+    0.1173,
+    0.017
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Job: J-2408"
+  },
+  {
+   "box": [
+    0.101,
+    0.3939,
+    0.7641,
+    0.037
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Description   Qty   Unit price   Amount"
+  },
+  {
+   "box": [
+    0.1012,
+    0.4259,
+    0.756,
+    0.0335
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "LVL beam 240x45x6000   10   168.00   1,680.00"
+  },
+  {
+   "box": [
+    0.5972,
+    0.4824,
+    0.2759,
+    0.0207
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Subtotal   1,680.00"
+  },
+  {
+   "box": [
+    0.5992,
+    0.5087,
+    0.258,
+    0.0219
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST 10%   168.00"
+  },
+  {
+   "box": [
+    0.5992,
+    0.5349,
+    0.3016,
+    0.0233
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Total   $1,848.00"
+  },
+  {
+   "box": [
+    0.1122,
+    0.6202,
+    0.216,
+    0.025
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Pay by bank transfer"
+  },
+  {
+   "box": [
+    0.1151,
+    0.6524,
+    0.121,
+    0.0165
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "BSB: 000-113"
+  },
+  {
+   "box": [
+    0.1151,
+    0.6744,
+    0.256,
+    0.0174
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Account number: 00004237"
+  },
+  {
+   "box": [
+    0.1303,
+    0.91,
+    0.3701,
+    0.0268
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Made-up invoice for a demonstration. Not a real business."
+  }
+ ]
+}

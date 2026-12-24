@@ -1,0 +1,286 @@
+.block,
+.audit h1 {
+  margin-top: clamp(48px, 6vw, 92px);
+}
+.block {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(32px, 5vw, 72px);
+  scroll-margin: 16px;
+  overflow-wrap: anywhere;
+}
+.block h2 {
+  font-size: clamp(36px, 4.5vw, 68px);
+  max-width: 24ch;
+}
+.block small {
+  display: block;
+  color: var(--iris);
+  margin-bottom: 18px;
+  font-weight: 650;
+}
+.block p,
+.batch > p,
+.audit p,
+.outcome p {
+  max-width: 69ch;
+  margin: 16px 0;
+  line-height: 1.5;
+}
+.block h3 {
+  font-size: clamp(24px, 2.4vw, 36px);
+  letter-spacing: -0.045em;
+  margin-top: 36px;
+}
+.block a,
+.privacyLink,
+.audit nav a,
+.viewer a {
+  color: var(--iris);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.privacyLink {
+  display: block;
+  font-size: 14px;
+  margin-top: 18px;
+  max-width: 41ch;
+}
+.split,
+.difficult,
+.audit article {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 6vw;
+}
+.split {
+  grid-template-columns: 1fr 1fr;
+}
+.choices {
+  margin-top: 28px;
+}
+.choices button,
+.practice {
+  display: flex;
+  width: 100%;
+  padding: 16px 10px;
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
+  text-align: left;
+  gap: 12px;
+}
+.choices button[aria-pressed="true"],
+.audit section button:hover {
+  background: #fff275;
+  color: #19142e;
+}
+.example {
+  background: #ede9f9;
+  display: grid;
+  grid-template-columns: 42% 1fr;
+  gap: 24px;
+  padding: 22px;
+  align-items: center;
+  border-radius: 12px;
+}
+.example h3 {
+  font-size: 24px;
+  margin: 0;
+}
+.example p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+.example p:nth-child(even) {
+  font-weight: 700;
+}
+.example img,
+.annotated img {
+  display: block;
+  width: 100%;
+}
+.photo {
+  box-shadow: 0 6px 18px #19142e22;
+  cursor: zoom-in;
+}
+.example .MuiButton-root {
+  margin-top: 12px;
+}
+.batch {
+  margin-top: 64px;
+}
+.batch > p {
+  margin: 26px 10px;
+}
+.batch details {
+  padding-inline: 10px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding-block: 14px;
+}
+details {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+}
+.answer,
+textarea {
+  display: block;
+  width: 100%;
+  font: inherit;
+  margin-block: 8px;
+}
+.outcome,
+.target {
+  background: #fff6a4;
+  padding: 18px;
+  border-left: 4px solid #19142e;
+}
+.outcome {
+  margin-top: 18px;
+  overflow-wrap: anywhere;
+}
+.results table {
+  border-collapse: collapse;
+  text-align: left;
+  width: 100%;
+  table-layout: fixed;
+  margin: 32px 0;
+}
+.results td,
+.results th {
+  padding: 20px 12px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.results td b {
+  display: block;
+  font-size: clamp(18px, 2vw, 32px);
+  letter-spacing: -0.04em;
+}
+.results td span {
+  font-size: 14px;
+}
+.evidenceLink,
+.email {
+  display: inline-block;
+  font-size: clamp(18px, 2vw, 28px);
+  font-weight: 650;
+  margin: 20px 0;
+}
+.contact {
+  padding-bottom: 64px;
+}
+.audit nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.audit article {
+  border-top: 1px solid var(--line);
+  padding-block: 18px;
+}
+.audit article img {
+  height: auto;
+  display: block;
+  max-width: 100%;
+  margin-top: 8px;
+}
+.audit section button,
+.viewer button {
+  min-width: 58px;
+  padding: 10px;
+  background: #ebe5fc;
+  color: #32198b;
+  font-weight: 650;
+  margin: 2px;
+  border-radius: 5px;
+}
+.audit article p {
+  margin: 4px 0;
+}
+.viewer {
+  padding: 0 22px 24px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.viewer p {
+  margin: 12px 0;
+}
+.annotated {
+  position: relative;
+}
+.annotated i {
+  position: absolute;
+  outline: 2px solid;
+}
+.audit h3 {
+  margin-bottom: 18px;
+}
+.review dd {
+  font-weight: bold;
+}
+.review dl div {
+  margin: 8px 0;
+}
+@media (max-width: 800px) {
+  .split,
+  .difficult,
+  .audit article {
+    display: block;
+  }
+  .example {
+    margin-top: 18px;
+    display: block;
+  }
+  .photo {
+    width: 54%;
+    display: block;
+    margin: 0 auto 22px;
+  }
+  .practice {
+    flex-direction: column;
+  }
+  .results table,
+  .results tbody,
+  .results tr,
+  .results td,
+  .results th {
+    display: block;
+  }
+  .results tr {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .results th,
+  .results td {
+    padding: 10px 0;
+    font-size: 14px;
+  }
+  .results tr th:first-child {
+    grid-column: 1/-1;
+  }
+  .results td span {
+    font-size: 13px;
+  }
+  .results td b {
+    font-size: 16px;
+  }
+  .audit h1 {
+    font-size: 42px;
+  }
+  .audit article > div + div {
+    margin-top: 14px;
+  }
+  .review .actions {
+    flex-wrap: wrap;
+  }
+  .MuiDialog-root .MuiDialog-paper {
+    margin: 12px;
+    width: calc(100% - 24px);
+  }
+  .audit nav {
+    gap: 14px;
+  }
+}

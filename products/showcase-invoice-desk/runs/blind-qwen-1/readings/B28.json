@@ -1,0 +1,279 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 128"
+  },
+  "account_number": {
+   "line": 15,
+   "state": "stated",
+   "value": "00004648"
+  },
+  "bsb": {
+   "line": 14,
+   "state": "stated",
+   "value": "000-122"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "24 December 2026"
+  },
+  "gst": {
+   "line": 10,
+   "state": "stated",
+   "value": "$48.00"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "24 November 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PC1918"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7024"
+  },
+  "subtotal": {
+   "line": 9,
+   "state": "stated",
+   "value": "$480.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plinthworth Concrete Pty Ltd"
+  },
+  "total": {
+   "line": 11,
+   "state": "stated",
+   "value": "$528.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 8,
+    "state": "stated",
+    "value": "$480.00"
+   },
+   "description": {
+    "line": 8,
+    "state": "stated",
+    "value": "Pump hire boom 28m"
+   },
+   "quantity": {
+    "line": 8,
+    "state": "stated",
+    "value": "2"
+   },
+   "unit_price": {
+    "line": 8,
+    "state": "stated",
+    "value": "$240.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:27:13+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001087,
+  "name": "Qwen3.8 Flash",
+  "seconds": 14.73,
+  "tokens": {
+   "input": 3484,
+   "output": 1201,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0534,
+    0.0376,
+    0.8891,
+    0.0307
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tax Invoice   Plinthworth Concrete Pty Ltd"
+  },
+  {
+   "box": [
+    0.729,
+    0.0669,
+    0.2136,
+    0.0174
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN: 00 000 000 128"
+  },
+  {
+   "box": [
+    0.6612,
+    0.0858,
+    0.2834,
+    0.0174
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@plinthworth.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1163,
+    0.271,
+    0.0174
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "To: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0678,
+    0.1656,
+    0.8071,
+    0.0165
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Reference   Dated   Due   Purchase Order   Project / job"
+  },
+  {
+   "box": [
+    0.0718,
+    0.1932,
+    0.7558,
+    0.0149
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "PC1918   24 November 2026 24 December 2026 PO-7024   J-2408"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2688,
+    0.8891,
+    0.0176
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Details   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3048,
+    0.8893,
+    0.0198
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Pump hire boom 28m   2   hour   $240.00   $480.00"
+  },
+  {
+   "box": [
+    0.5933,
+    0.3585,
+    0.3515,
+    0.0243
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Total ex GST   $480.00"
+  },
+  {
+   "box": [
+    0.5975,
+    0.3886,
+    0.3475,
+    0.0236
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "GST amount   $48.00"
+  },
+  {
+   "box": [
+    0.5728,
+    0.4182,
+    0.3719,
+    0.0241
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Total inc GST   $528.00"
+  },
+  {
+   "box": [
+    0.076,
+    0.4956,
+    0.154,
+    0.0161
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Direct deposit"
+  },
+  {
+   "box": [
+    0.078,
+    0.5218,
+    0.2423,
+    0.0118
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Plinthworth Concrete Pty Ltd"
+  },
+  {
+   "box": [
+    0.076,
+    0.5451,
+    0.23,
+    0.0145
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "BSB number: 000-122"
+  },
+  {
+   "box": [
+    0.076,
+    0.5682,
+    0.2012,
+    0.0147
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Account: 00004648"
+  },
+  {
+   "box": [
+    0.4086,
+    0.9622,
+    0.1807,
+    0.016
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

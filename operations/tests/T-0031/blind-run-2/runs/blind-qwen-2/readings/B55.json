@@ -1,0 +1,269 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 107"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00004273"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-113"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "18.12.2026"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "$89.40"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "4.12.2026"
+  },
+  "invoice_number": {
+   "line": 1,
+   "state": "stated",
+   "value": "QT-2258"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "PO-7001"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$894.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Quollbrook Timber Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "$983.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$894.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Structural ply 2400x1200x17"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "12"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$74.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:19:07+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00111,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.26,
+  "tokens": {
+   "input": 3620,
+   "output": 1207,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0407,
+    0.0491,
+    0.9187,
+    0.0374
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Quollbrook Timber Pty Ltd   No.   QT-2258"
+  },
+  {
+   "box": [
+    0.0378,
+    0.087,
+    0.9218,
+    0.028
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 107   P/O number   PO-7001"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1211,
+    0.9215,
+    0.0288
+   ],
+   "n": 3,
+   "page": 1,
+   "second_look": "accounts@quollbrook.example   Job no.   v-240",
+   "text": "accounts@quollbrook.example   Job no.   J-2401"
+  },
+  {
+   "box": [
+    0.625,
+    0.1642,
+    0.3343,
+    0.0249
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Date   4.12.2026"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1828,
+    0.1032,
+    0.0246
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.6264,
+    0.1983,
+    0.333,
+    0.0284
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Due on   18.12.2026"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2196,
+    0.2122,
+    0.0227
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2975,
+    0.9201,
+    0.0252
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Particulars   Qty   UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3428,
+    0.9201,
+    0.027
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Structural ply 2400x1200x17   12   sheet   $74.50   $894.00"
+  },
+  {
+   "box": [
+    0.6483,
+    0.4082,
+    0.3112,
+    0.0276
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Total before GST   $894.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4209,
+    0.1366,
+    0.025
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Pay by direct credit"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4476,
+    0.9142,
+    0.0308
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Quollbrook Timber Pty Ltd   Goods & services tax   $89.40"
+  },
+  {
+   "box": [
+    0.0435,
+    0.4858,
+    0.9144,
+    0.0359
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-113   TOTAL PAYABLE   $983.40"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5191,
+    0.1105,
+    0.0191
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "A/c no.: 00004273"
+  },
+  {
+   "box": [
+    0.8779,
+    0.9609,
+    0.0988,
+    0.0166
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

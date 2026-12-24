@@ -1,0 +1,404 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 21,
+   "state": "stated",
+   "value": "00004922"
+  },
+  "bsb": {
+   "line": 20,
+   "state": "stated",
+   "value": "000-128"
+  },
+  "due_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "Wed 23 Dec 2026"
+  },
+  "gst": {
+   "line": 16,
+   "state": "stated",
+   "value": "$67.12"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "Wed 16 Dec 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "GR03076"
+  },
+  "job_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "PO-7036"
+  },
+  "subtotal": {
+   "line": 15,
+   "state": "stated",
+   "value": "$671.20"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 17,
+   "state": "stated",
+   "value": "$738.32"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "$347.20"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Corro roofing .42BMT"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "14"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "$24.80"
+   }
+  },
+  {
+   "amount": {
+    "line": 14,
+    "state": "stated",
+    "value": "$324.00"
+   },
+   "description": {
+    "line": 13,
+    "state": "stated",
+    "value": "Quad gutter 115mm 6m"
+   },
+   "quantity": {
+    "line": 14,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 14,
+    "state": "stated",
+    "value": "$54.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:51:41+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000946,
+  "name": "Qwen3.8 Flash",
+  "seconds": 16.64,
+  "tokens": {
+   "input": 2368,
+   "output": 1257,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.275,
+    0.0413,
+    0.4528,
+    0.0255
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.3889,
+    0.0727,
+    0.2167,
+    0.0138
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 142"
+  },
+  {
+   "box": [
+    0.35,
+    0.0884,
+    0.2889,
+    0.0177
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@gablemoor.example"
+  },
+  {
+   "box": [
+    0.2528,
+    0.1198,
+    0.4917,
+    0.0255
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.2139,
+    0.1552,
+    0.3222,
+    0.0196
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "For: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.2139,
+    0.1806,
+    0.5751,
+    0.0237
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Our ref   GR03076",
+   "text": "our ref   GR03076"
+  },
+  {
+   "box": [
+    0.2111,
+    0.2043,
+    0.5778,
+    0.0216
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Raised   Wed 16 Dec 2026"
+  },
+  {
+   "box": [
+    0.2139,
+    0.227,
+    0.5754,
+    0.0226
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Your PO   PO-7036",
+   "text": "Your Po   PO-7036"
+  },
+  {
+   "box": [
+    0.2138,
+    0.2513,
+    0.5751,
+    0.0201
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Your job   J-2404"
+  },
+  {
+   "box": [
+    0.2139,
+    0.2731,
+    0.575,
+    0.0216
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Please pay by   Wed 23 Dec 2026"
+  },
+  {
+   "box": [
+    0.2139,
+    0.3163,
+    0.25,
+    0.0196
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Corro roofing .42BMT"
+  },
+  {
+   "box": [
+    0.2333,
+    0.3337,
+    0.5557,
+    0.0223
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "14 metre @ $24.80   $24.80   $347.20",
+   "text": "14 metre e $24.80   $347.20"
+  },
+  {
+   "box": [
+    0.2139,
+    0.3674,
+    0.25,
+    0.0196
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Quad gutter 115mm 6m"
+  },
+  {
+   "box": [
+    0.2333,
+    0.3848,
+    0.5557,
+    0.0202
+   ],
+   "n": 14,
+   "page": 1,
+   "second_look": "6 length e   $54.00   $324.00",
+   "text": "6 length e $54.00   $324.00"
+  },
+  {
+   "box": [
+    0.2139,
+    0.4276,
+    0.5753,
+    0.0249
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Net amount   $671.20"
+  },
+  {
+   "box": [
+    0.2167,
+    0.4554,
+    0.5724,
+    0.0223
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "GST   $67.12"
+  },
+  {
+   "box": [
+    0.2167,
+    0.487,
+    0.5723,
+    0.024
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Gross amount   $738.32"
+  },
+  {
+   "box": [
+    0.2139,
+    0.5442,
+    0.1528,
+    0.0177
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Bank transfer"
+  },
+  {
+   "box": [
+    0.2139,
+    0.5678,
+    0.2889,
+    0.0177
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.2139,
+    0.5894,
+    0.1972,
+    0.0157
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "BSB code: 000-128"
+  },
+  {
+   "box": [
+    0.2167,
+    0.611,
+    0.275,
+    0.0138
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Account number: 00004922"
+  },
+  {
+   "box": [
+    0.2167,
+    0.8271,
+    0.1972,
+    0.0118
+   ],
+   "n": 22,
+   "page": 1,
+   "text": "Customer code: EXB10"
+  },
+  {
+   "box": [
+    0.2167,
+    0.8468,
+    0.1306,
+    0.0118
+   ],
+   "n": 23,
+   "page": 1,
+   "text": "Trade account"
+  },
+  {
+   "box": [
+    0.2167,
+    0.8644,
+    0.1583,
+    0.0118
+   ],
+   "n": 24,
+   "page": 1,
+   "text": "Sales rep: Kylie"
+  },
+  {
+   "box": [
+    0.7944,
+    0.9745,
+    0.175,
+    0.0118
+   ],
+   "n": 25,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

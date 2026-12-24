@@ -1,0 +1,324 @@
+{
+ "fields": {
+  "abn": {
+   "line": 8,
+   "state": "stated",
+   "value": "00 000 000 163"
+  },
+  "account_number": {
+   "line": 19,
+   "state": "stated",
+   "value": "00005333"
+  },
+  "bsb": {
+   "line": 18,
+   "state": "stated",
+   "value": "000-137"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "10-Dec-26"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "22.80"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "03-Dec-26"
+  },
+  "invoice_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "PQ5980"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2406"
+  },
+  "po_number": {
+   "line": null,
+   "state": "not_stated",
+   "value": null
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "228.00"
+  },
+  "supplier_name": {
+   "line": 17,
+   "state": "stated",
+   "value": "Plasterquoll Linings Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "250.80"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "228.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Joint compound 20kg"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "6"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "38.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:54:07+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.00104,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.84,
+  "tokens": {
+   "input": 3620,
+   "output": 1057,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0287,
+    0.0389,
+    0.4457,
+    0.0252
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Plasterquoll   Tax Invoice"
+  },
+  {
+   "box": [
+    0.0284,
+    0.0629,
+    0.1055,
+    0.0224
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Linings"
+  },
+  {
+   "box": [
+    0.0287,
+    0.0841,
+    0.5462,
+    0.0263
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "Pty   Sold to Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0287,
+    0.1148,
+    0.0472,
+    0.0189
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Ltd"
+  },
+  {
+   "box": [
+    0.2998,
+    0.1247,
+    0.3348,
+    0.0166
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Doc. number   PQ5980"
+  },
+  {
+   "box": [
+    0.2956,
+    0.151,
+    0.3574,
+    0.0148
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Tax date   03-Dec-26"
+  },
+  {
+   "box": [
+    0.2956,
+    0.1756,
+    0.3266,
+    0.0151
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Site job   J-2406"
+  },
+  {
+   "box": [
+    0.0267,
+    0.1846,
+    0.1643,
+    0.0119
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "ABN 00 000 000 163"
+  },
+  {
+   "box": [
+    0.0267,
+    0.2003,
+    0.6264,
+    0.0148
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "accounts@plasterquoll.example   Terms: due   10-Dec-26"
+  },
+  {
+   "box": [
+    0.2894,
+    0.2903,
+    0.6718,
+    0.0183
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Description   Qty Unit   Unit Price   Amount"
+  },
+  {
+   "box": [
+    0.2895,
+    0.3219,
+    0.6718,
+    0.0198
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Joint compound 20kg   6   bucket   38.00   228.00",
+   "text": "Joint compound 20kg   6 bucket   38.00   228.00"
+  },
+  {
+   "box": [
+    0.5606,
+    0.369,
+    0.3964,
+    0.0178
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Ex GST   228.00"
+  },
+  {
+   "box": [
+    0.5606,
+    0.3968,
+    0.3963,
+    0.0203
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Add GST   22.80"
+  },
+  {
+   "box": [
+    0.5604,
+    0.4271,
+    0.3966,
+    0.0223
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Inc GST   250.80"
+  },
+  {
+   "box": [
+    0.2977,
+    0.5712,
+    0.1869,
+    0.0118
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Delivery docket: DD97419"
+  },
+  {
+   "box": [
+    0.0286,
+    0.6856,
+    0.0886,
+    0.0153
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Remit to"
+  },
+  {
+   "box": [
+    0.0287,
+    0.7165,
+    0.2136,
+    0.0132
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd"
+  },
+  {
+   "box": [
+    0.0267,
+    0.7412,
+    0.2012,
+    0.0147
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Branch (BSB): 000-137"
+  },
+  {
+   "box": [
+    0.0287,
+    0.7659,
+    0.191,
+    0.0118
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Account no: 00005333"
+  },
+  {
+   "box": [
+    0.8214,
+    0.9724,
+    0.1458,
+    0.0131
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

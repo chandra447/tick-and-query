@@ -1,0 +1,290 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 121"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004511"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-119"
+  },
+  "due_date": {
+   "line": 5,
+   "state": "stated",
+   "value": "12-11-2026"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "194.40"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "13-10-2026"
+  },
+  "invoice_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "IB/1633"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2406"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7003"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "1,944.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Ironbarkle Steel Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "2,138.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "1,944.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Universal beam 200UB25 6m"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "486.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:28:11+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000914,
+  "name": "Qwen3.8 Flash",
+  "seconds": 11.84,
+  "tokens": {
+   "input": 3522,
+   "output": 820,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0534,
+    0.0288,
+    0.3429,
+    0.0235
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.0624,
+    0.1663,
+    0.0118
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 121"
+  },
+  {
+   "box": [
+    0.0534,
+    0.1127,
+    0.8915,
+    0.0285
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Tax invoice no:   IB/1633"
+  },
+  {
+   "box": [
+    0.5831,
+    0.1379,
+    0.3636,
+    0.0164
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Issued:   13-10-2026"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1612,
+    0.8912,
+    0.0206
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Bill to: Example Builder Pty Ltd   Payment due:   12-11-2026"
+  },
+  {
+   "box": [
+    0.0534,
+    0.1846,
+    0.8914,
+    0.0218
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "accounts@ironbarkle.example   P.O.:   PO-7003"
+  },
+  {
+   "box": [
+    0.5829,
+    0.2137,
+    0.3637,
+    0.0178
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Job:   J-2406"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2906,
+    0.8912,
+    0.0176
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Goods supplied   Qty   Unit   Price ex GST   Ext."
+  },
+  {
+   "box": [
+    0.0554,
+    0.327,
+    0.8912,
+    0.0189
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Universal beam 200UB25 6m   4   each   486.00   1,944.00"
+  },
+  {
+   "box": [
+    0.6899,
+    0.3819,
+    0.2568,
+    0.0195
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Net   1,944.00"
+  },
+  {
+   "box": [
+    0.6426,
+    0.4108,
+    0.3022,
+    0.0186
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Plus GST   194.40"
+  },
+  {
+   "box": [
+    0.6037,
+    0.4402,
+    0.341,
+    0.025
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "TOTAL DUE   2,138.40"
+  },
+  {
+   "box": [
+    0.076,
+    0.5159,
+    0.154,
+    0.0147
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Our bank account"
+  },
+  {
+   "box": [
+    0.0719,
+    0.5435,
+    0.1704,
+    0.0132
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Ironbarkle Steel Pty Ltd"
+  },
+  {
+   "box": [
+    0.0719,
+    0.5669,
+    0.1725,
+    0.0145
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Bank BSB: 000-119"
+  },
+  {
+   "box": [
+    0.076,
+    0.59,
+    0.1294,
+    0.0147
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "A/C: 00004511"
+  },
+  {
+   "box": [
+    0.4292,
+    0.9635,
+    0.1417,
+    0.0132
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

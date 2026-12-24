@@ -1,0 +1,357 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 170"
+  },
+  "account_number": {
+   "line": 19,
+   "state": "stated",
+   "value": "00005470"
+  },
+  "bsb": {
+   "line": 18,
+   "state": "stated",
+   "value": "000-140"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "13/01/27"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "100.80"
+  },
+  "invoice_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "14/12/26"
+  },
+  "invoice_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "DP-6027"
+  },
+  "job_number": {
+   "line": 8,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "PO-7020"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "1,008.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Dabchick Paints Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "1,108.80"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "1,008.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Undercoat sealer 15L"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "8"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "126.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:52:18+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000915,
+  "name": "Qwen3.8 Flash",
+  "seconds": 12.41,
+  "tokens": {
+   "input": 3644,
+   "output": 784,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.3101,
+    0.0435,
+    0.3799,
+    0.0235
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.3984,
+    0.0741,
+    0.1992,
+    0.0131
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 170"
+  },
+  {
+   "box": [
+    0.3758,
+    0.093,
+    0.2464,
+    0.0131
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@dabchick.example"
+  },
+  {
+   "box": [
+    0.4066,
+    0.125,
+    0.1848,
+    0.0191
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.2156,
+    0.1599,
+    0.269,
+    0.016
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "For: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.2154,
+    0.186,
+    0.5689,
+    0.0195
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Payable by   13/01/27"
+  },
+  {
+   "box": [
+    0.2155,
+    0.2104,
+    0.5669,
+    0.0152
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Order ref   PO-7020"
+  },
+  {
+   "box": [
+    0.2135,
+    0.2339,
+    0.5688,
+    0.0147
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Job code   J-2404"
+  },
+  {
+   "box": [
+    0.2156,
+    0.2555,
+    0.5669,
+    0.0152
+   ],
+   "n": 9,
+   "page": 1,
+   "second_look": "Invoice#   DP-6027",
+   "text": "Invoice #   DP-6027"
+  },
+  {
+   "box": [
+    0.2156,
+    0.2774,
+    0.5688,
+    0.0178
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Date of issue   14/12/26"
+  },
+  {
+   "box": [
+    0.2156,
+    0.3182,
+    0.2464,
+    0.0161
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Undercoat sealer 15L"
+  },
+  {
+   "box": [
+    0.2361,
+    0.337,
+    0.5484,
+    0.0223
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "8 drum @ 126.00   1,008.00"
+  },
+  {
+   "box": [
+    0.2156,
+    0.3819,
+    0.5689,
+    0.0211
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Goods total (ex GST)   1,008.00"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4098,
+    0.5688,
+    0.0176
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST 10%   100.80"
+  },
+  {
+   "box": [
+    0.2176,
+    0.4387,
+    0.5648,
+    0.0251
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Balance due   1,108.80"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4941,
+    0.152,
+    0.0176
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Bank transfer"
+  },
+  {
+   "box": [
+    0.2177,
+    0.5159,
+    0.2218,
+    0.019
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Dabchick Paints Pty Ltd"
+  },
+  {
+   "box": [
+    0.2177,
+    0.5406,
+    0.1335,
+    0.0147
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "BSB: 000-140"
+  },
+  {
+   "box": [
+    0.2156,
+    0.5624,
+    0.1458,
+    0.0147
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Acc: 00005470"
+  },
+  {
+   "box": [
+    0.2177,
+    0.8282,
+    0.1951,
+    0.0135
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Received in good order:"
+  },
+  {
+   "box": [
+    0.2177,
+    0.8474,
+    0.117,
+    0.0103
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Trade account"
+  },
+  {
+   "box": [
+    0.2177,
+    0.8647,
+    0.1273,
+    0.0132
+   ],
+   "n": 22,
+   "page": 1,
+   "text": "Sales rep: Kylie"
+  },
+  {
+   "box": [
+    0.7947,
+    0.9709,
+    0.1725,
+    0.0161
+   ],
+   "n": 23,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

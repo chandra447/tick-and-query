@@ -1,0 +1,290 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 114"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004374"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-116"
+  },
+  "due_date": {
+   "line": 5,
+   "state": "stated",
+   "value": "12 January 2027"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "256.00"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "13 December 2026"
+  },
+  "invoice_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "ZW-30418"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2401"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7022"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "2,560.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "2,816.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "2,560.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Hot water unit 315L electric"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "2"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "1,280.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:26:43+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001272,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.62,
+  "tokens": {
+   "input": 3513,
+   "output": 1585,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0554,
+    0.0276,
+    0.5565,
+    0.0262
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.061,
+    0.1745,
+    0.0131
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 114"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1129,
+    0.8893,
+    0.0253
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Inv #:   ZW-30418"
+  },
+  {
+   "box": [
+    0.5852,
+    0.138,
+    0.3594,
+    0.0176
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Date issued:   13 December 2026"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1582,
+    0.8891,
+    0.0237
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Bill to: Example Builder Pty Ltd   Pay by:   12 January 2027"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1846,
+    0.8891,
+    0.0208
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "accounts@zedwater.example   Your order no.:   PO-7022"
+  },
+  {
+   "box": [
+    0.585,
+    0.2117,
+    0.3596,
+    0.0184
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Job ref:   J-2401"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2906,
+    0.8912,
+    0.0176
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Item   Quantity   UOM   Rate   Line total"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3241,
+    0.8891,
+    0.0247
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Hot water unit 315L electric   2   each   1,280.00   2,560.00"
+  },
+  {
+   "box": [
+    0.5667,
+    0.3805,
+    0.378,
+    0.0238
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Sub-total ex GST   2,560.00"
+  },
+  {
+   "box": [
+    0.6756,
+    0.4098,
+    0.269,
+    0.019
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST   256.00"
+  },
+  {
+   "box": [
+    0.5667,
+    0.4402,
+    0.3779,
+    0.0236
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Amount payable   2,816.00"
+  },
+  {
+   "box": [
+    0.076,
+    0.5159,
+    0.1684,
+    0.0147
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Our bank account"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5435,
+    0.2834,
+    0.0147
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Zedwater Plumbing Supplies Pty Ltd"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5669,
+    0.1294,
+    0.0145
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "BSB: 000-116"
+  },
+  {
+   "box": [
+    0.0739,
+    0.59,
+    0.1828,
+    0.0147
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Acct No.: 00004374"
+  },
+  {
+   "box": [
+    0.423,
+    0.9622,
+    0.152,
+    0.0131
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+@font-face {
+  font-family: "DM Sans Variable";
+  src: url("@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+main,
+.review {
+  font:
+    16px/1.45 "DM Sans Variable",
+    sans-serif;
+  color: var(--ink, #191822);
+  --line: #dcdad2;
+  font-variant-numeric: tabular-nums;
+}
+main {
+  background: var(--paper);
+  --gutter: max(5vw, calc((100vw - 1230px) / 2));
+  padding: 0 var(--gutter);
+}
+button,
+a {
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+a:hover,
+.bar button:hover {
+  text-decoration: underline;
+}
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+/* Open at the top of the page. Scrolling rolls it up into the mark. */
+.pill {
+  position: fixed;
+  z-index: 5;
+  top: 11px;
+  right: var(--gutter);
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 4px;
+  border-radius: 28px;
+  background: #fffefa;
+  box-shadow:
+    0 0 0 1px #24134e1f,
+    0 10px 28px -12px #24134e66;
+  font-size: 16px;
+}
+.pillToggle {
+  position: relative;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+.pillToggle > span {
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.3, 0.8, 0.3, 1);
+}
+.pill[data-open] .pillToggle > span {
+  transform: rotate(-1turn);
+}
+.pillToggle svg {
+  display: block;
+  width: 48px;
+  height: 48px;
+  fill: #19142e;
+}
+.pillToggle svg path + path {
+  fill: #4825a8;
+}
+.pillToggle b {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+}
+.pillLinks {
+  display: grid;
+  grid-template-columns: 0fr;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    grid-template-columns 0.55s cubic-bezier(0.3, 0.8, 0.3, 1),
+    grid-template-rows 0.45s cubic-bezier(0.3, 0.8, 0.3, 1),
+    opacity 0.3s,
+    visibility 0s 0.45s;
+}
+.pill[data-open] .pillLinks {
+  grid-template-columns: 1fr;
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
+}
+.pillLinks > div {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.pillLinks a {
+  position: relative;
+  padding: 12px 17px;
+  border-radius: 24px;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+.pillLinks a:hover {
+  text-decoration: none;
+}
+.pillLinks a:focus-visible {
+  outline-offset: -3px;
+}
+.pillLinks a[data-lit] {
+  color: #fffcf5;
+}
+.glide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 24px;
+  background: #3a0ca3;
+}
+.pill b {
+  background: var(--butter);
+  color: var(--ink);
+  border-radius: 9px;
+  padding: 1px 7px;
+  font-size: 14px;
+}
+.pillLinks b {
+  margin-left: 6px;
+}
+@media (max-width: 800px) {
+  .pill[data-open] .pillLinks,
+  .pillLinks {
+    position: absolute;
+    top: 64px;
+    right: 0;
+    width: 230px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0fr;
+    border-radius: 22px;
+    background: #fffefa;
+    box-shadow:
+      0 0 0 1px #24134e1f,
+      0 18px 40px -14px #24134e88;
+  }
+  .pill[data-open] .pillLinks {
+    grid-template-rows: 1fr;
+  }
+  .pillLinks > div {
+    flex-direction: column;
+    min-height: 0;
+    border-radius: 22px;
+  }
+  .pillLinks a {
+    padding: 14px 20px;
+    font-size: 18px;
+  }
+}
+footer {
+  margin: 80px calc(-1 * var(--gutter)) 0;
+  padding: clamp(48px, 6vw, 88px) var(--gutter) 0;
+  background: #24134e;
+  color: #fffcf5;
+}
+.footerLinks {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.35fr 0.8fr 1.3fr;
+  gap: 40px 32px;
+}
+.footerLinks strong {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  font:
+    600 22px/1.35 "Noto Sans Telugu",
+    sans-serif;
+}
+.footerLinks > div > p {
+  margin-top: 10px;
+  max-width: 22ch;
+  color: #d9d0ee;
+}
+footer .footerLinks h2 {
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 1.8;
+  color: var(--butter);
+}
+.footerLinks ul {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.footerLinks li {
+  padding: 5px 0;
+  font-size: 16px;
+}
+.footerLinks a {
+  display: inline-block;
+  overflow-wrap: anywhere;
+}
+footer a:focus-visible,
+footer button:focus-visible,
+footer textarea:focus-visible {
+  outline: 3px solid var(--butter);
+  outline-offset: 3px;
+}
+footer .footerEnd {
+  max-width: none;
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid #5b4b86;
+  font-size: 14px;
+  color: #d9d0ee;
+}
+/* The mark rolls along the name and stops at the end: three turns, no slipping. */
+.wordmark {
+  position: relative;
+  overflow: hidden;
+  margin: 24px calc(-1 * var(--gutter)) 0;
+  padding: 14vw 3vw 0;
+  background: linear-gradient(#24134e, #4b27ab 42%, #9a78f2 78%, #d9ccff);
+  color: #160a33;
+}
+.wordmark span {
+  display: block;
+  font:
+    600 13.1vw/1.12 "Noto Sans Telugu",
+    sans-serif;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  text-align: center;
+  margin-bottom: -1.2vw;
+}
+.wordmark img {
+  position: absolute;
+  width: 11vw;
+  height: 11vw;
+  top: 4vw;
+  left: 86vw;
+}
+@media (max-width: 900px) {
+  .footerLinks {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footerLinks > div:first-child,
+  .footerLinks > div:last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+button:focus-visible,
+a:focus-visible,
+#demo:focus-visible {
+  outline: 3px solid #da5800;
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+blockquote {
+  margin: 0;
+}
+header,
+.identity,
+.actions,
+.bar,
+.steps button {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+header {
+  justify-content: space-between;
+}
+header {
+  height: 78px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  font-size: 14px;
+}
+.identity strong {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #19142e;
+  font:
+    600 22px/1.35 "Noto Sans Telugu",
+    sans-serif;
+  white-space: nowrap;
+}
+.identity span {
+  border-left: 1px solid var(--line);
+  padding-left: 18px;
+  font-weight: 500;
+}
+header > a {
+  border: 1px solid;
+  padding: 9px 15px;
+  border-radius: 7px;
+}
+h1,
+h2,
+h3 {
+  font-weight: 620;
+  line-height: 1.01;
+  letter-spacing: -0.065em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(48px, 5.1vw, 76px);
+}
+.actions {
+  margin-top: 24px;
+  font-size: 16px;
+  font-weight: 650;
+  gap: 23px;
+}
+@media (max-width: 800px) {
+  main {
+    padding: 0 5vw;
+  }
+  footer {
+    margin-top: 48px;
+  }
+  header {
+    min-height: 76px;
+    height: auto;
+    gap: 4px;
+    flex-wrap: wrap;
+    padding-block: 8px;
+    font-size: 12px;
+  }
+  .identity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    line-height: 1.2;
+  }
+  .identity span {
+    border: 0;
+    padding-left: 41px;
+  }
+  header > a {
+    padding: 7px;
+  }
+  @media (max-width: 355px) {
+    header > a {
+      max-width: 72px;
+      text-align: center;
+      line-height: 1.15;
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 135"
+  },
+  "account_number": {
+   "line": 13,
+   "state": "stated",
+   "value": "00004785"
+  },
+  "bsb": {
+   "line": 12,
+   "state": "stated",
+   "value": "000-125"
+  },
+  "due_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "25/12/26"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "355.50"
+  },
+  "invoice_date": {
+   "line": 3,
+   "state": "stated",
+   "value": "18/12/26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "V-3191"
+  },
+  "job_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "PO-7015"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "3,555.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Voltwombat Electrical Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "3,910.50"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "3,555.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Switchboard 24 pole flush"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "9"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "395.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:13:43+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001648,
+  "name": "Qwen3.8 Flash",
+  "seconds": 28.07,
+  "tokens": {
+   "input": 3615,
+   "output": 2353,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0375,
+    0.0471,
+    0.9219,
+    0.0412
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd   Terms: due   25/12/26"
+  },
+  {
+   "box": [
+    0.0392,
+    0.0898,
+    0.9187,
+    0.0233
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 135   Customer PO   PO-7015"
+  },
+  {
+   "box": [
+    0.0407,
+    0.1232,
+    0.9172,
+    0.0251
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@voltwombat.example   Tax date   18/12/26"
+  },
+  {
+   "box": [
+    0.6264,
+    0.1639,
+    0.3317,
+    0.022
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Site job   J-2404"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1804,
+    0.0931,
+    0.0231
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "box": [
+    0.6264,
+    0.201,
+    0.33,
+    0.021
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Doc. number   V-3191"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2196,
+    0.2035,
+    0.0186
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0407,
+    0.2994,
+    0.9172,
+    0.0237
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Particulars   Qty   UoM   Price   Line amoun",
+   "text": "Particulars   Qty   UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3426,
+    0.9172,
+    0.0273
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Switchboard 24 pole flush   9   each   395.00   3,555.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4086,
+    0.9128,
+    0.0349
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Pay by direct credit   EX GST   3,555.00",
+   "text": "Pay by direct credit   Ex GST   3,555.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4475,
+    0.9157,
+    0.0292
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Voltwombat Electrical Pty Ltd   Add GST   355.50"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4867,
+    0.9159,
+    0.0397
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Branch (BSB): 000-125   Inc GST   3,910.50"
+  },
+  {
+   "box": [
+    0.0436,
+    0.5175,
+    0.1352,
+    0.0185
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Account no: 00004785"
+  },
+  {
+   "box": [
+    0.875,
+    0.9589,
+    0.1017,
+    0.0205
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

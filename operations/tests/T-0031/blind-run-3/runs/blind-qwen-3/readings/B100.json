@@ -1,0 +1,335 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 156"
+  },
+  "account_number": {
+   "line": 19,
+   "state": "stated",
+   "value": "00007741"
+  },
+  "bsb": {
+   "line": 18,
+   "state": "stated",
+   "value": "000-134"
+  },
+  "due_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "02-Jan-27"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "$11.80"
+  },
+  "invoice_date": {
+   "line": 10,
+   "state": "stated",
+   "value": "19-Dec-26"
+  },
+  "invoice_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "TF-8203"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PO-7018"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "$118.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Tilefinch Tiles Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "$129.80"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "$118.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Tile adhesive 20kg"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "$29.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:42:30+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001314,
+  "name": "Qwen3.8 Flash",
+  "seconds": 21.93,
+  "tokens": {
+   "input": 3615,
+   "output": 1641,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.3388,
+    0.0435,
+    0.3203,
+    0.0235
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd"
+  },
+  {
+   "box": [
+    0.4066,
+    0.0741,
+    0.1807,
+    0.0147
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 156"
+  },
+  {
+   "box": [
+    0.3922,
+    0.0916,
+    0.2136,
+    0.0145
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@tilefinch.example"
+  },
+  {
+   "box": [
+    0.4147,
+    0.1233,
+    0.1706,
+    0.0209
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.2156,
+    0.1599,
+    0.2341,
+    0.0148
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "For: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.2136,
+    0.1844,
+    0.573,
+    0.0221
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Job code   J-2405",
+   "text": "Job code   1-2405"
+  },
+  {
+   "box": [
+    0.2135,
+    0.2077,
+    0.573,
+    0.0178
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice #   TF-8203"
+  },
+  {
+   "box": [
+    0.2155,
+    0.2302,
+    0.5713,
+    0.0202
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Payable by   02-Jan-27"
+  },
+  {
+   "box": [
+    0.2156,
+    0.254,
+    0.571,
+    0.0182
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Order ref   PO-7018"
+  },
+  {
+   "box": [
+    0.2155,
+    0.2742,
+    0.5711,
+    0.0214
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Date of issue   19-Dec-26"
+  },
+  {
+   "box": [
+    0.2156,
+    0.3169,
+    0.1951,
+    0.0203
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Tile adhesive 20kg"
+  },
+  {
+   "box": [
+    0.2341,
+    0.337,
+    0.5504,
+    0.0208
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "4 bag @ $29.50   $118.00"
+  },
+  {
+   "box": [
+    0.2156,
+    0.3807,
+    0.5688,
+    0.0193
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Goods total (ex GST)   $118.00"
+  },
+  {
+   "box": [
+    0.2155,
+    0.4099,
+    0.5689,
+    0.0203
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST 10%   $11.80"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4388,
+    0.5688,
+    0.0234
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Balance due   $129.80"
+  },
+  {
+   "box": [
+    0.2156,
+    0.4941,
+    0.1355,
+    0.0176
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Bank transfer"
+  },
+  {
+   "box": [
+    0.2156,
+    0.5159,
+    0.1766,
+    0.019
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd"
+  },
+  {
+   "box": [
+    0.2155,
+    0.5404,
+    0.1172,
+    0.0152
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "BSB: 000-134"
+  },
+  {
+   "box": [
+    0.2156,
+    0.5624,
+    0.1273,
+    0.0147
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Acc: 00007741"
+  },
+  {
+   "box": [
+    0.2177,
+    0.8282,
+    0.1273,
+    0.0135
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Terms: as agreed"
+  },
+  {
+   "box": [
+    0.8111,
+    0.9709,
+    0.1561,
+    0.0161
+   ],
+   "n": 21,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

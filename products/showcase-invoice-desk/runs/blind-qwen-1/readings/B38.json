@@ -1,0 +1,290 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 16,
+   "state": "stated",
+   "value": "00004922"
+  },
+  "bsb": {
+   "line": 15,
+   "state": "stated",
+   "value": "000-128"
+  },
+  "due_date": {
+   "line": 5,
+   "state": "stated",
+   "value": "18.12.26"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$36.00"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "04.12.26"
+  },
+  "invoice_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "GR01142"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7006"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$360.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 12,
+   "state": "stated",
+   "value": "$396.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$360.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Ridge cap, 2.4 m lengths"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "10"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$36.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:29:29+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.000864,
+  "name": "Qwen3.8 Flash",
+  "seconds": 11.44,
+  "tokens": {
+   "input": 3500,
+   "output": 721,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0554,
+    0.0288,
+    0.4168,
+    0.025
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.0554,
+    0.061,
+    0.1745,
+    0.0131
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 142"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1147,
+    0.8871,
+    0.0235
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Invoice Number:   GR01142"
+  },
+  {
+   "box": [
+    0.5832,
+    0.138,
+    0.3614,
+    0.0177
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Invoice Date:   04.12.26"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1612,
+    0.8893,
+    0.0195
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Bill to: Example Builder Pty Ltd   Due Date:   18.12.26"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1846,
+    0.8892,
+    0.0206
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "accounts@gablemoor.example   PO Number:   PO-7006"
+  },
+  {
+   "box": [
+    0.5852,
+    0.2122,
+    0.3594,
+    0.0175
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Job Number:   J-2408"
+  },
+  {
+   "box": [
+    0.0574,
+    0.2903,
+    0.8894,
+    0.0193
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Description   Qty   Unit   Unit price   Amount"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3255,
+    0.8891,
+    0.0192
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Ridge cap, 2.4 m lengths   10   length   $36.00   $360.00"
+  },
+  {
+   "box": [
+    0.6468,
+    0.3821,
+    0.2978,
+    0.0163
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Subtotal   $360.00"
+  },
+  {
+   "box": [
+    0.6242,
+    0.411,
+    0.3206,
+    0.018
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "GST (10%)   $36.00"
+  },
+  {
+   "box": [
+    0.6756,
+    0.4399,
+    0.2692,
+    0.0242
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Total   $396.00"
+  },
+  {
+   "box": [
+    0.0759,
+    0.5157,
+    0.1315,
+    0.0165
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Direct deposit"
+  },
+  {
+   "box": [
+    0.076,
+    0.5435,
+    0.2094,
+    0.0147
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.076,
+    0.5669,
+    0.1273,
+    0.0145
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "BSB: 000-128"
+  },
+  {
+   "box": [
+    0.0739,
+    0.59,
+    0.2567,
+    0.0132
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Account Number: 00004922"
+  },
+  {
+   "box": [
+    0.423,
+    0.9622,
+    0.152,
+    0.0131
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

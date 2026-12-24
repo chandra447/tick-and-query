@@ -1,0 +1,284 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00004922"
+  },
+  "bsb": {
+   "line": 12,
+   "state": "stated",
+   "value": "000-128"
+  },
+  "due_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "18 January 2027"
+  },
+  "gst": {
+   "line": 11,
+   "state": "stated",
+   "value": "$43.20"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "19 December 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "GR03246"
+  },
+  "job_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "PO-7031"
+  },
+  "subtotal": {
+   "line": 10,
+   "state": "stated",
+   "value": "$432.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "$475.20"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$432.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Quad gutter 115mm 6m"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "8"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$54.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:44:35+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001168,
+  "name": "Qwen3.8 Flash",
+  "seconds": 18.26,
+  "tokens": {
+   "input": 3624,
+   "output": 1329,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0392,
+    0.0472,
+    0.9172,
+    0.0351
+   ],
+   "n": 1,
+   "page": 1,
+   "second_look": "Gablemoor Roofing Pty Itd   Terms: due   18 January   2027",
+   "text": "Gablemoor Roofing Pty Ltd   Terms: due   18 January 2027"
+  },
+  {
+   "box": [
+    0.0378,
+    0.0902,
+    0.9201,
+    0.0248
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": "ABN 00 000 000 142   site job   J-2405",
+   "text": "ABN 00 000 000 142   Site job   J-2405"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1191,
+    0.9172,
+    0.0267
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@gablemoor.example   Customer PO   PO-7031"
+  },
+  {
+   "box": [
+    0.6264,
+    0.1638,
+    0.3315,
+    0.0215
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Tax date   19 December 2026"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1805,
+    0.1134,
+    0.0208
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "box": [
+    0.6249,
+    0.2003,
+    0.3331,
+    0.0225
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Doc. number   GR03246"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2196,
+    0.2805,
+    0.0208
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2995,
+    0.9172,
+    0.021
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "Goods / services   ety   U/M   Each   Ext. price",
+   "text": "Goods / services   Qty   U/M   Each   Ext. price"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3428,
+    0.9172,
+    0.0249
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Quad gutter 115mm 6m   8   length   $54.00   $432.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4063,
+    0.9143,
+    0.0396
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Pay by direct credit   Ex GST   $432.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4473,
+    0.9143,
+    0.0311
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Gablemoor Roofing Pty Ltd   Add GST   $43.20",
+   "text": "Gablemoor Roofing Pty Itd   Add GST   $43.20"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4842,
+    0.1701,
+    0.0209
+   ],
+   "n": 12,
+   "page": 1,
+   "second_look": "Branch (BSB): 000-128",
+   "text": "Branch (BSB) : 000-128"
+  },
+  {
+   "box": [
+    0.6541,
+    0.4918,
+    0.3025,
+    0.0266
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Inc GST   $475.20"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5191,
+    0.1613,
+    0.0168
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Account no: 00004922"
+  },
+  {
+   "box": [
+    0.0465,
+    0.6612,
+    0.1366,
+    0.0144
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Customer code: EXB87"
+  },
+  {
+   "box": [
+    0.8561,
+    0.9609,
+    0.1206,
+    0.0166
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

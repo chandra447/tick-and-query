@@ -1,0 +1,314 @@
+{
+ "fields": {
+  "abn": {
+   "line": 7,
+   "state": "stated",
+   "value": "00 000 000 156"
+  },
+  "account_number": {
+   "line": 18,
+   "state": "stated",
+   "value": "00005196"
+  },
+  "bsb": {
+   "line": 17,
+   "state": "stated",
+   "value": "000-134"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "24-Dec-26"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "$62.40"
+  },
+  "invoice_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "10-Dec-26"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "TF-6168"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2406"
+  },
+  "po_number": {
+   "line": 5,
+   "state": "stated",
+   "value": "PO-7008"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "$624.00"
+  },
+  "supplier_name": {
+   "line": 16,
+   "state": "stated",
+   "value": "Tilefinch Tiles Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "$686.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "$624.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Porcelain floor tile 600x600 grey"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "13"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "$48.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:25:10+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001197,
+  "name": "Qwen3.8 Flash",
+  "seconds": 17.31,
+  "tokens": {
+   "input": 3735,
+   "output": 1355,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.1344,
+    0.0838,
+    0.39,
+    0.0268
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tilefinch   TAX INVOICE"
+  },
+  {
+   "box": [
+    0.1345,
+    0.1047,
+    0.0565,
+    0.0145
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "Tiles"
+  },
+  {
+   "box": [
+    0.1326,
+    0.1215,
+    0.4351,
+    0.0209
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "Pty   Sold to Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.1306,
+    0.1453,
+    0.0409,
+    0.0145
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Ltd"
+  },
+  {
+   "box": [
+    0.3489,
+    0.1553,
+    0.2671,
+    0.0134
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Order ref   PO-7008"
+  },
+  {
+   "box": [
+    0.3489,
+    0.1742,
+    0.2652,
+    0.0149
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Invoice #   TF-6168"
+  },
+  {
+   "box": [
+    0.1267,
+    0.1932,
+    0.4796,
+    0.0146
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "ABN 00 000 000 156   Job code   J-2406"
+  },
+  {
+   "box": [
+    0.1248,
+    0.2122,
+    0.5049,
+    0.0145
+   ],
+   "n": 8,
+   "page": 1,
+   "second_look": "-   accounts@tilefinch.example   Date of issue   10-Dec-26",
+   "text": "accounts@tilefinch.example   Date of issue   10-Dec-26"
+  },
+  {
+   "box": [
+    0.347,
+    0.2324,
+    0.2827,
+    0.0147
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Payable by   24-Dec-26"
+  },
+  {
+   "box": [
+    0.3392,
+    0.2876,
+    0.5283,
+    0.0118
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Particulars   Qty UoM   Price Line amount"
+  },
+  {
+   "box": [
+    0.3392,
+    0.3137,
+    0.5283,
+    0.0134
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Porcelain floor tile 600x600 grey   13   m2   $48.00   $624.00",
+   "text": "Porcelain floor tile 600x600 grey   13 m2   $48.00   $624.00"
+  },
+  {
+   "box": [
+    0.5575,
+    0.3503,
+    0.3119,
+    0.0145
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Goods total (ex GST)   $624.00"
+  },
+  {
+   "box": [
+    0.5574,
+    0.3721,
+    0.3139,
+    0.0148
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST 10%   $62.40"
+  },
+  {
+   "box": [
+    0.5575,
+    0.3952,
+    0.3178,
+    0.0177
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Balance due   $686.40"
+  },
+  {
+   "box": [
+    0.0955,
+    0.6381,
+    0.0858,
+    0.0145
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Remit to"
+  },
+  {
+   "box": [
+    0.0911,
+    0.6639,
+    0.1706,
+    0.0195
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Tilefinch Tiles Pty Ltd"
+  },
+  {
+   "box": [
+    0.0894,
+    0.6903,
+    0.1099,
+    0.0155
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "BSB: 000-134"
+  },
+  {
+   "box": [
+    0.0867,
+    0.7108,
+    0.1211,
+    0.0207
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "Acc: 00005196"
+  },
+  {
+   "box": [
+    0.788,
+    0.8776,
+    0.1335,
+    0.0255
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

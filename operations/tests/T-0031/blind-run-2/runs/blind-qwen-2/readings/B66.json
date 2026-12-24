@@ -1,0 +1,272 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "00004922"
+  },
+  "bsb": {
+   "line": 3,
+   "state": "stated",
+   "value": "000-182"
+  },
+  "due_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "21/12/26"
+  },
+  "gst": {
+   "line": 13,
+   "state": "stated",
+   "value": "22.32"
+  },
+  "invoice_date": {
+   "line": 7,
+   "state": "stated",
+   "value": "07/12/26"
+  },
+  "invoice_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "GR01653"
+  },
+  "job_number": {
+   "line": 7,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 9,
+   "state": "stated",
+   "value": "PO-7036"
+  },
+  "subtotal": {
+   "line": 12,
+   "state": "stated",
+   "value": "223.20"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 14,
+   "state": "stated",
+   "value": "245.52"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "223.20"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Roof sheeting corrugated 0.42 BMT"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "9"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "24.80"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:22:13+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001189,
+  "name": "Qwen3.8 Flash",
+  "seconds": 16.35,
+  "tokens": {
+   "input": 3625,
+   "output": 1372,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0493,
+    0.0347,
+    0.4825,
+    0.0265
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.0493,
+    0.0698,
+    0.4189,
+    0.0132
+   ],
+   "n": 2,
+   "page": 1,
+   "second_look": "ABN 00 000 000 142   • accounts@gablemoor.example",
+   "text": "ABN 00 000 000 142 accounts@gablemoor.example"
+  },
+  {
+   "box": [
+    0.0595,
+    0.1047,
+    0.6694,
+    0.016
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "EFT: Gablemoor Roofing Pty Ltd | BSB code: 000-182 | Account number: 00004922"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1524,
+    0.5339,
+    0.0194
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "TAX INVOICE / STATEMENT OF SUPPLY"
+  },
+  {
+   "box": [
+    0.0472,
+    0.1846,
+    0.3676,
+    0.0148
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Attention: Accounts, Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2195,
+    0.655,
+    0.0146
+   ],
+   "n": 6,
+   "page": 1,
+   "second_look": "Please pay by   Your job   Raised",
+   "text": "Please payby   Your job   Raised"
+  },
+  {
+   "box": [
+    0.0573,
+    0.2411,
+    0.684,
+    0.0167
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "21/12/26   J-2404   07/12/26"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2761,
+    0.3635,
+    0.0104
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Our ref   Your PO"
+  },
+  {
+   "box": [
+    0.0595,
+    0.2977,
+    0.3841,
+    0.0137
+   ],
+   "n": 9,
+   "page": 1,
+   "second_look": "GRO1653   PO-7036",
+   "text": "GR01653   PO-7036"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3585,
+    0.8893,
+    0.0184
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Particulars   Qty UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3895,
+    0.8871,
+    0.0218
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Roof sheeting corrugated 0.42 BMT   9   metre   24.80   223.20",
+   "text": "Roof sheeting corrugated 0.42 BMT   9 metre   24.80   223.20"
+  },
+  {
+   "box": [
+    0.577,
+    0.4373,
+    0.3636,
+    0.0193
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Net amount   223.20"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4664,
+    0.3615,
+    0.0192
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "GST   22.32"
+  },
+  {
+   "box": [
+    0.5791,
+    0.4953,
+    0.3636,
+    0.0195
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Gross amount   245.52"
+  },
+  {
+   "box": [
+    0.8214,
+    0.9724,
+    0.1458,
+    0.0131
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

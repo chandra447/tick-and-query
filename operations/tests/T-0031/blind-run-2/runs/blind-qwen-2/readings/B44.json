@@ -1,0 +1,303 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 163"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00008815"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-642"
+  },
+  "due_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "16/01/27"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "50.20"
+  },
+  "invoice_date": {
+   "line": 4,
+   "state": "stated",
+   "value": "17/12/26"
+  },
+  "invoice_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "PQ3701"
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7019"
+  },
+  "subtotal": {
+   "line": 11,
+   "state": "stated",
+   "value": "502.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Plasterquoll Linings Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "552.20"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "312.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "Wet area board 10mm 2400x1200"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "10"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "31.20"
+   }
+  },
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "190.00"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Joint compound 20kg"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "5"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "38.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:14:49+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001284,
+  "name": "Qwen3.8 Flash",
+  "seconds": 18.8,
+  "tokens": {
+   "input": 3665,
+   "output": 1562,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0375,
+    0.0471,
+    0.9219,
+    0.0412
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd   Due on   16/01/27"
+  },
+  {
+   "box": [
+    0.0407,
+    0.0942,
+    0.9158,
+    0.0211
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 163   No.   PQ3701"
+  },
+  {
+   "box": [
+    0.0407,
+    0.1232,
+    0.9172,
+    0.0267
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@plasterquoll.example   Job no.   J-2408"
+  },
+  {
+   "box": [
+    0.6265,
+    0.1677,
+    0.3315,
+    0.0199
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Date   17/12/26"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1847,
+    0.1265,
+    0.025
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Invoice (tax)"
+  },
+  {
+   "box": [
+    0.6265,
+    0.2051,
+    0.3314,
+    0.019
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "P/O number   PO-7019"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2218,
+    0.2355,
+    0.0187
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0422,
+    0.2931,
+    0.9172,
+    0.0314
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Particulars   Qty   UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0422,
+    0.345,
+    0.9158,
+    0.0308
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Wet area board 10mm 2400x1200   10   sheet   31.20   312.00"
+  },
+  {
+   "box": [
+    0.0407,
+    0.3881,
+    0.9172,
+    0.0287
+   ],
+   "n": 10,
+   "page": 1,
+   "second_look": "Joint compound 20kg   bucket   38.00   190.00",
+   "text": "Joint compound 20kg   5   bucket   38.00   190.00"
+  },
+  {
+   "box": [
+    0.0451,
+    0.4553,
+    0.9144,
+    0.0355
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Pay by direct credit   Total before GST   502.00"
+  },
+  {
+   "box": [
+    0.0465,
+    0.4969,
+    0.9128,
+    0.0267
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Plasterquoll Linings Pty Ltd   Goods & services tax   50.20"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5339,
+    0.9129,
+    0.0374
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-642   TOTAL PAYABLE   552.20"
+  },
+  {
+   "box": [
+    0.0451,
+    0.5647,
+    0.1265,
+    0.0205
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "A/c no.: 00008815"
+  },
+  {
+   "box": [
+    0.8488,
+    0.624,
+    0.0901,
+    0.0599
+   ],
+   "n": 15,
+   "page": 1,
+   "second_look": "filed D",
+   "text": "filed I"
+  },
+  {
+   "box": [
+    0.8561,
+    0.9589,
+    0.1221,
+    0.0205
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

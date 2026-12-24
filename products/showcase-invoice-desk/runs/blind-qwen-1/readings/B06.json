@@ -1,0 +1,279 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 149"
+  },
+  "account_number": {
+   "line": 15,
+   "state": "stated",
+   "value": "00005059"
+  },
+  "bsb": {
+   "line": 14,
+   "state": "stated",
+   "value": "000-131"
+  },
+  "due_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "1 January 2027"
+  },
+  "gst": {
+   "line": 10,
+   "state": "stated",
+   "value": "$156.00"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "2 December 2026"
+  },
+  "invoice_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "SK-2931"
+  },
+  "job_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "J-2404"
+  },
+  "po_number": {
+   "line": 6,
+   "state": "stated",
+   "value": "PO-7007"
+  },
+  "subtotal": {
+   "line": 9,
+   "state": "stated",
+   "value": "$1,560.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Skipperoo Waste Hire Pty Ltd"
+  },
+  "total": {
+   "line": 11,
+   "state": "stated",
+   "value": "$1,716.00"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 8,
+    "state": "stated",
+    "value": "$1,560.00"
+   },
+   "description": {
+    "line": 8,
+    "state": "stated",
+    "value": "Skip bin 6m3 mixed waste"
+   },
+   "quantity": {
+    "line": 8,
+    "state": "stated",
+    "value": "3"
+   },
+   "unit_price": {
+    "line": 8,
+    "state": "stated",
+    "value": "$520.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:20:46+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001162,
+  "name": "Qwen3.8 Flash",
+  "seconds": 15.93,
+  "tokens": {
+   "input": 3546,
+   "output": 1341,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.1247,
+    0.0417,
+    0.8213,
+    0.0576
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Tax Invoice   Skipperoo Waste Hire Pty Ltd"
+  },
+  {
+   "box": [
+    0.7486,
+    0.0964,
+    0.1933,
+    0.0223
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN: 00 000 000 149"
+  },
+  {
+   "box": [
+    0.6974,
+    0.1131,
+    0.2442,
+    0.0234
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@skipperoo.example"
+  },
+  {
+   "box": [
+    0.1191,
+    0.114,
+    0.2509,
+    0.0277
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "To: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.1337,
+    0.1649,
+    0.7367,
+    0.0439
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Reference   Dated   Due   Purchase Order   Project / job"
+  },
+  {
+   "box": [
+    0.1274,
+    0.1884,
+    0.698,
+    0.0461
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "SK-2931   2 December 2026 1 January 2027 PO-7007   J-2404"
+  },
+  {
+   "box": [
+    0.108,
+    0.2634,
+    0.8171,
+    0.0476
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Details   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.1038,
+    0.2974,
+    0.8193,
+    0.05
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Skip bin 6m3 mixed waste   3   each   $520.00   $1,560.00"
+  },
+  {
+   "box": [
+    0.5957,
+    0.3721,
+    0.3215,
+    0.0291
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Total ex GST   $1,560.00"
+  },
+  {
+   "box": [
+    0.5968,
+    0.4005,
+    0.3204,
+    0.0299
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "GST amount   $156.00"
+  },
+  {
+   "box": [
+    0.5729,
+    0.4274,
+    0.3443,
+    0.0304
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Total inc GST   $1,716.00"
+  },
+  {
+   "box": [
+    0.1074,
+    0.4777,
+    0.1657,
+    0.0237
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Payment details"
+  },
+  {
+   "box": [
+    0.1075,
+    0.5026,
+    0.2325,
+    0.0244
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Skipperoo Waste Hire Pty Ltd"
+  },
+  {
+   "box": [
+    0.1034,
+    0.5228,
+    0.2153,
+    0.029
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "BSB number: 000-131"
+  },
+  {
+   "box": [
+    0.1017,
+    0.5473,
+    0.1873,
+    0.0229
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Account: 00005059"
+  },
+  {
+   "box": [
+    0.3801,
+    0.9401,
+    0.1649,
+    0.0208
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

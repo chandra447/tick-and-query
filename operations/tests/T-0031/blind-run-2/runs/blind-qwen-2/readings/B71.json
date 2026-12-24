@@ -1,0 +1,291 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 107"
+  },
+  "account_number": {
+   "line": 14,
+   "state": "stated",
+   "value": "00004237"
+  },
+  "bsb": {
+   "line": 13,
+   "state": "stated",
+   "value": "000-113"
+  },
+  "due_date": {
+   "line": 1,
+   "state": "stated",
+   "value": "28-Dec-26"
+  },
+  "gst": {
+   "line": 12,
+   "state": "stated",
+   "value": "$255.50"
+  },
+  "invoice_date": {
+   "line": 6,
+   "state": "stated",
+   "value": "21-Dec-26"
+  },
+  "invoice_number": {
+   "line": 2,
+   "state": "stated",
+   "value": "QT-2385"
+  },
+  "job_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "J-2408"
+  },
+  "po_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "PO-7011"
+  },
+  "subtotal": {
+   "line": 11,
+   "state": "stated",
+   "value": "$2,555.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Quollbrook Timber Pty Ltd"
+  },
+  "total": {
+   "line": 13,
+   "state": "stated",
+   "value": "$2,810.50"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 9,
+    "state": "stated",
+    "value": "$1,512.00"
+   },
+   "description": {
+    "line": 9,
+    "state": "stated",
+    "value": "LVL beam 240x45x6000"
+   },
+   "quantity": {
+    "line": 9,
+    "state": "stated",
+    "value": "9"
+   },
+   "unit_price": {
+    "line": 9,
+    "state": "stated",
+    "value": "$168.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 10,
+    "state": "stated",
+    "value": "$1,043.00"
+   },
+   "description": {
+    "line": 10,
+    "state": "stated",
+    "value": "Structural ply 2400x1200x17"
+   },
+   "quantity": {
+    "line": 10,
+    "state": "stated",
+    "value": "14"
+   },
+   "unit_price": {
+    "line": 10,
+    "state": "stated",
+    "value": "$74.50"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-24T02:23:45+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001319,
+  "name": "Qwen3.8 Flash",
+  "seconds": 19.34,
+  "tokens": {
+   "input": 3663,
+   "output": 1638,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.0392,
+    0.0491,
+    0.9186,
+    0.0333
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Quollbrook Timber Pty Ltd   Payable by   28-Dec-26"
+  },
+  {
+   "box": [
+    0.0392,
+    0.0882,
+    0.9201,
+    0.025
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 107   Invoice #   QT-2385"
+  },
+  {
+   "box": [
+    0.0378,
+    0.1211,
+    0.9201,
+    0.0267
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "accounts@quollbrook.example   Order ref   PO-7011"
+  },
+  {
+   "box": [
+    0.6249,
+    0.1658,
+    0.3329,
+    0.0195
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Job code   J-2408"
+  },
+  {
+   "box": [
+    0.0392,
+    0.1805,
+    0.1177,
+    0.0208
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "TAX INVOICE"
+  },
+  {
+   "box": [
+    0.625,
+    0.2028,
+    0.3329,
+    0.0194
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Date of issue   21-Dec-26"
+  },
+  {
+   "box": [
+    0.0378,
+    0.2196,
+    0.1962,
+    0.0208
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Invoice to: Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.0392,
+    0.2977,
+    0.9187,
+    0.023
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Particulars   Qty   UoM   Price   Line amount"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3428,
+    0.9201,
+    0.027
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "LVL beam 240x45x6000   9   each   $168.00   $1,512.00"
+  },
+  {
+   "box": [
+    0.0392,
+    0.3879,
+    0.9186,
+    0.025
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Structural ply 2400x1200x17   14   sheet   $74.50   $1,043.00"
+  },
+  {
+   "box": [
+    0.0436,
+    0.4537,
+    0.9157,
+    0.035
+   ],
+   "n": 11,
+   "page": 1,
+   "second_look": "Goods total (ex GST)   $2,555.00",
+   "text": "Pay by direct credit   Goods total (ex GST)   $2,555.00"
+  },
+  {
+   "box": [
+    0.0465,
+    0.4966,
+    0.9113,
+    0.0229
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Quollbrook Timber Pty Ltd   GST 10%   $255.50"
+  },
+  {
+   "box": [
+    0.0465,
+    0.5339,
+    0.9128,
+    0.031
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "BSB: 000-113   Balance due   $2,810.50"
+  },
+  {
+   "box": [
+    0.0465,
+    0.5624,
+    0.0828,
+    0.0167
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "Acc: 00004237"
+  },
+  {
+   "box": [
+    0.8823,
+    0.9609,
+    0.0959,
+    0.0186
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}

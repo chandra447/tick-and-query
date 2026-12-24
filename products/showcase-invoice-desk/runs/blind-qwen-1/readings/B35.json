@@ -1,0 +1,345 @@
+{
+ "fields": {
+  "abn": {
+   "line": 2,
+   "state": "stated",
+   "value": "00 000 000 142"
+  },
+  "account_number": {
+   "line": 19,
+   "state": "stated",
+   "value": "00004922"
+  },
+  "bsb": {
+   "line": 18,
+   "state": "stated",
+   "value": "000-128"
+  },
+  "due_date": {
+   "line": 9,
+   "state": "stated",
+   "value": "22 Dec 2026"
+  },
+  "gst": {
+   "line": 14,
+   "state": "stated",
+   "value": "78.40"
+  },
+  "invoice_date": {
+   "line": 8,
+   "state": "stated",
+   "value": "8 Dec 2026"
+  },
+  "invoice_number": {
+   "line": null,
+   "state": "not_stated",
+   "value": null
+  },
+  "job_number": {
+   "line": 3,
+   "state": "stated",
+   "value": "J-2405"
+  },
+  "po_number": {
+   "line": 4,
+   "state": "stated",
+   "value": "PO-7062"
+  },
+  "subtotal": {
+   "line": 13,
+   "state": "stated",
+   "value": "784.00"
+  },
+  "supplier_name": {
+   "line": 1,
+   "state": "stated",
+   "value": "Gablemoor Roofing Pty Ltd"
+  },
+  "total": {
+   "line": 15,
+   "state": "stated",
+   "value": "862.40"
+  }
+ },
+ "lines": [
+  {
+   "amount": {
+    "line": 11,
+    "state": "stated",
+    "value": "352.00"
+   },
+   "description": {
+    "line": 11,
+    "state": "stated",
+    "value": "Roof insulation blanket R1.8"
+   },
+   "quantity": {
+    "line": 11,
+    "state": "stated",
+    "value": "4"
+   },
+   "unit_price": {
+    "line": 11,
+    "state": "stated",
+    "value": "88.00"
+   }
+  },
+  {
+   "amount": {
+    "line": 12,
+    "state": "stated",
+    "value": "432.00"
+   },
+   "description": {
+    "line": 12,
+    "state": "stated",
+    "value": "Quad gutter 115mm 6m"
+   },
+   "quantity": {
+    "line": 12,
+    "state": "stated",
+    "value": "8"
+   },
+   "unit_price": {
+    "line": 12,
+    "state": "stated",
+    "value": "54.00"
+   }
+  }
+ ],
+ "read_by": {
+  "at": "2026-12-23T08:28:46+00:00",
+  "id": "opencode-go/qwen3.8-flash",
+  "kind": "model",
+  "list_price_usd": 0.001011,
+  "name": "Qwen3.8 Flash",
+  "seconds": 13.75,
+  "tokens": {
+   "input": 3536,
+   "output": 1023,
+   "reasoning": 0
+  }
+ },
+ "source_lines": [
+  {
+   "box": [
+    0.308,
+    0.0363,
+    0.386,
+    0.0248
+   ],
+   "n": 1,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.2998,
+    0.0669,
+    0.4004,
+    0.0174
+   ],
+   "n": 2,
+   "page": 1,
+   "text": "ABN 00 000 000 142 |accounts@gablemoor.example"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1129,
+    0.7475,
+    0.0223
+   ],
+   "n": 3,
+   "page": 1,
+   "text": "TAX INVOICE   Project/ job   J-2405"
+  },
+  {
+   "box": [
+    0.5277,
+    0.1364,
+    0.2917,
+    0.018
+   ],
+   "n": 4,
+   "page": 1,
+   "text": "Purchase Order   PO-7062"
+  },
+  {
+   "box": [
+    0.0554,
+    0.1497,
+    0.0842,
+    0.0131
+   ],
+   "n": 5,
+   "page": 1,
+   "text": "Customer:"
+  },
+  {
+   "box": [
+    0.5215,
+    0.1611,
+    0.302,
+    0.0165
+   ],
+   "n": 6,
+   "page": 1,
+   "text": "Reference   GR00817"
+  },
+  {
+   "box": [
+    0.0554,
+    0.17,
+    0.1992,
+    0.016
+   ],
+   "n": 7,
+   "page": 1,
+   "text": "Example Builder Pty Ltd"
+  },
+  {
+   "box": [
+    0.5216,
+    0.186,
+    0.3163,
+    0.0147
+   ],
+   "n": 8,
+   "page": 1,
+   "text": "Dated   8 Dec 2026"
+  },
+  {
+   "box": [
+    0.5214,
+    0.2106,
+    0.3267,
+    0.0149
+   ],
+   "n": 9,
+   "page": 1,
+   "text": "Due   22 Dec 2026"
+  },
+  {
+   "box": [
+    0.0554,
+    0.2733,
+    0.8912,
+    0.0174
+   ],
+   "n": 10,
+   "page": 1,
+   "text": "Details   No.   Unit   Each   Value"
+  },
+  {
+   "box": [
+    0.0554,
+    0.3092,
+    0.8893,
+    0.0182
+   ],
+   "n": 11,
+   "page": 1,
+   "text": "Roof insulation blanket R1.8   4   roll   88.00   352.00"
+  },
+  {
+   "box": [
+    0.0575,
+    0.3459,
+    0.8871,
+    0.0203
+   ],
+   "n": 12,
+   "page": 1,
+   "text": "Quad gutter 115mm 6m   8   length   54.00   432.00"
+  },
+  {
+   "box": [
+    0.6117,
+    0.4006,
+    0.3329,
+    0.0211
+   ],
+   "n": 13,
+   "page": 1,
+   "text": "Total ex GST   784.00"
+  },
+  {
+   "box": [
+    0.618,
+    0.4315,
+    0.3266,
+    0.0179
+   ],
+   "n": 14,
+   "page": 1,
+   "text": "GST amount   78.40"
+  },
+  {
+   "box": [
+    0.5995,
+    0.4572,
+    0.3476,
+    0.0275
+   ],
+   "n": 15,
+   "page": 1,
+   "text": "Total inc GST   862.40"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5376,
+    0.1211,
+    0.0147
+   ],
+   "n": 16,
+   "page": 1,
+   "text": "Direct deposit"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5624,
+    0.1971,
+    0.0147
+   ],
+   "n": 17,
+   "page": 1,
+   "text": "Gablemoor Roofing Pty Ltd"
+  },
+  {
+   "box": [
+    0.0739,
+    0.5871,
+    0.1889,
+    0.0147
+   ],
+   "n": 18,
+   "page": 1,
+   "text": "BSB number: 000-128"
+  },
+  {
+   "box": [
+    0.076,
+    0.6105,
+    0.1643,
+    0.0131
+   ],
+   "n": 19,
+   "page": 1,
+   "text": "Account: 00004922"
+  },
+  {
+   "box": [
+    0.4292,
+    0.9635,
+    0.1396,
+    0.0118
+   ],
+   "n": 20,
+   "page": 1,
+   "text": "Made-up invoice"
+  }
+ ]
+}
